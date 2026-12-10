@@ -1,15 +1,162 @@
 {
- "generated_at": "2026-12-09T05:17:21+00:00",
+ "generated_at": "2026-12-10T09:10:59+00:00",
  "window_days": 4,
  "counts": {
-  "raw": 402,
-  "relevant": 29,
-  "new_today": 24,
-  "emitted": 24,
-  "expired_today": 5,
+  "raw": 218,
+  "relevant": 25,
+  "new_today": 7,
+  "emitted": 20,
+  "expired_today": 0,
   "liveness_checked": 60
  },
  "jobs": [
+  {
+   "title": "Developer II - SAP Basis, RISE with SAP",
+   "company": "UST",
+   "location": "KA, IN",
+   "remote": false,
+   "posted_at": "2026-12-09",
+   "apply_url": "https://usource.ripplehire.com/candidate/?token=2mJNe4zQcKCCUU6nHe9U&lang=en&source=INDEED&ref=INDEED#detail/job/69515",
+   "listing_url": "https://in.indeed.com/viewjob?jk=a03a8e3d1859cf6b",
+   "job_type": "",
+   "salary": "",
+   "description": "**Role description**  \n\n\nWe are looking for an experienced **SAP Basis Consultant** with strong expertise in SAP system administration, SAP HANA, and incident management. The ideal candidate should have hands\\-on experience in SAP Basis operations, SAP RISE/ECS environments, and cloud\\-based SAP infrastructure.\n\n\n### **Key Responsibilities**\n\n\n* Perform daily monitoring and maintenance of SAP systems to ensure optimal performance and availability.\n* Manage SAP transports, client copies, system refreshes, kernel upgrades, and HANA revision upgrades.\n* Handle SAP application start/stop activities and system parameter changes.\n* Monitor incident queues, assign tickets within the team, and resolve P3/P4 incidents.\n* Support SAP HANA database administration and troubleshooting.\n* Coordinate with SAP vendors for outages, maintenance activities, system refreshes, and operational issues.\n* Make operational decisions to ensure system stability and business continuity.\n* Communicate effectively with business stakeholders and technical teams.\n\n### **Required Skills \\& Experience**\n\n\n* Strong hands\\-on experience in **SAP Basis administration and SAP HANA**.\n* Experience working in **SAP RISE/ECS environments**.\n* Good understanding of **Microsoft Azure** cloud infrastructure.\n* Working knowledge of **SAP Solution Manager**.\n* Experience in **incident management, troubleshooting, and ticket handling**.\n* Strong communication, coordination, and problem\\-solving skills.\n\n### **Good to Have**\n\n\n* Knowledge of **SAP Convergent Mediation (CM)** and **SAP Convergent Charging (CC)**.\n\n### **Key Skills**\n\n\n**SAP Basis \\| SAP HANA \\| SAP RISE/ECS \\| Azure \\| SAP Solution Manager \\| Incident Management \\| System Administration**\n\n  \n\n**Skills**  \n\nSAP Basis, SAP HANA, Incident Management,RISE with SAP\n\n **About UST**  \n\nUST is a global digital transformation solutions provider. For more than 20 years, UST has worked side by side with the world’s best companies to make a real impact through transformation. Powered by technology, inspired by people and led by purpose, UST partners with their clients from design to operation. With deep domain expertise and a future\\-proof philosophy, UST embeds innovation and agility into their clients’ organizations. With over 30,000 employees in 30 countries, UST builds for boundless impact—touching billions of lives in the process.",
+   "query": "SAP Convergent Charging",
+   "id": "b93ce4fa12ab31b5",
+   "region": "India",
+   "sources": [
+    "indeed"
+   ],
+   "first_seen": "2026-12-10",
+   "repost_count": 0
+  },
+  {
+   "title": "SAP BRIM Functional Consultant",
+   "company": "NovBliss",
+   "location": "",
+   "remote": false,
+   "posted_at": "",
+   "apply_url": "https://www.linkedin.com/jobs/view/4498376645",
+   "listing_url": "https://www.linkedin.com/jobs/view/4498376645",
+   "job_type": "fulltime",
+   "salary": "",
+   "description": "Key Responsibilities\n * Configure rating in SAP Convergent Charging, including charge plans, price plans, and rate tables.\n* Drive pricing logic for event\\-based and high\\-volume billing scenarios.\n* Support re\\-rating, controlled charge adjustments, and the handling of rating exceptions.\n* Define inbound integration of consumption items and billable items from upstream platforms into Convergent Charging and Convergent Invoicing.\n* Configure Convergent Invoicing, including billable item classes, billing, invoicing, and invoice output.\n* Contribute to the integration of invoicing results with FI\\-CA, including contract accounts, posting, and accounting transfer, in collaboration with the FI\\-CA team.\n* Prepare functional specifications for RICEFW objects (enhancements, forms, interfaces) and coordinate their development.\n* Support data migration, unit testing, integration testing, and user acceptance testing (UAT).\n* Analyze defects, troubleshoot issues, and support their resolution.\n* Support template rollouts to additional countries or business units.\n\n\n Must\\-Have Skills \\& Experience\n * 5\\+ years of SAP BRIM experience, including at least one full\\-cycle implementation.\n* Hands\\-on configuration experience in:\n* **Convergent Charging (CC):** \n Charge plans, price plans, and rate plans.\n* **Convergent Invoicing (CI):** \n Billable items and invoicing.\n* Deep expertise in at least one of the above areas, with solid working knowledge of the other.\n* Good understanding of the billable item process and its integration with FI\\-CA.\n* Experience working on event\\-based or high\\-volume billing platforms.\n* Strong functional specification, documentation, and testing skills.\n* Very good English communication skills.",
+   "query": "SAP BRIM",
+   "id": "9a7e30ffd4d1f576",
+   "region": "Other",
+   "sources": [
+    "linkedin"
+   ],
+   "first_seen": "2026-12-10",
+   "repost_count": 0
+  },
+  {
+   "title": "SAP BRIM CM",
+   "company": "NexZenTek Solutions Inc",
+   "location": "",
+   "remote": true,
+   "posted_at": "",
+   "apply_url": "https://www.linkedin.com/jobs/view/4499367186",
+   "listing_url": "https://www.linkedin.com/jobs/view/4499367186",
+   "job_type": "contract",
+   "salary": "",
+   "description": "**VISA: USC, GC, EAD\\-GC** \n\n\n\n\n\n\n\n\n\n**Looking for SAP BRIM CM** \n\n\n\n\n**Location Dublin, OH or remote** \n\n\n\n\n\n\n\n\n\n**Manager note:** \n\n\n\n\n Must have Strong hands\\-on exp on Mediation Zone (MZ)\n \n\n\n\n Have foundational Knowledge of MZ \\& Core concept required of SAP BRIM Convergent Mediation (CM) role",
+   "query": "SAP BRIM",
+   "id": "ed137b89cfe59888",
+   "region": "US",
+   "sources": [
+    "linkedin"
+   ],
+   "first_seen": "2026-12-10",
+   "repost_count": 0
+  },
+  {
+   "title": "Senior SAP S/4HANA Finance (FICO) Solution Architect – L3",
+   "company": "Green Dream Earth",
+   "location": "TS, IN",
+   "remote": false,
+   "posted_at": "2026-12-09",
+   "apply_url": "http://in.indeed.com/job/senior-sap-s4hana-finance-fico-solution-architect-l3-82c0db09e11fb8bd",
+   "listing_url": "https://in.indeed.com/viewjob?jk=82c0db09e11fb8bd",
+   "job_type": "",
+   "salary": "",
+   "description": "Job Title: Senior SAP S/4HANA Finance (FICO) Solution Architect – L3\n\n**Experience:** 8–12 Years  \n**Role Type:** Senior Consultant / Technical\\-Functional Lead\n\nJob Summary\n\nWe are looking for an experienced Senior SAP S/4HANA Finance (FICO) Consultant to lead and deliver end\\-to\\-end SAP S/4HANA Finance implementations for global clients. The candidate will be responsible for solution architecture, functional design, configuration, integrations, data migration, deployment, and post\\-go\\-live support.\n\nThe ideal candidate should have strong expertise in SAP FI modules, particularly General Ledger, Accounts Payable, Accounts Receivable, Asset Accounting, Credit Management, Cash Management, and Banking, along with hands\\-on experience in SAP BTP Integration Suite and external payment integrations.\n\nKey Responsibilities\n\n* Lead and deliver full lifecycle SAP S/4HANA Finance implementations.\n* Drive solution design, configuration, and deployment of FI\\-GL, FI\\-AP, FI\\-AR, Asset Accounting, Bank Accounting, and Cash Management.\n* Design and implement Credit Management, Collections, and Dispute Management solutions.\n* Integrate SAP Finance with CO, MM, SD, and other SAP modules.\n* Design and manage integrations with external banking systems, payment gateways, customer portals, and third\\-party applications.\n* Develop and manage integrations using SAP BTP Integration Suite (CPI), APIs, IDocs, AIF, OData, and SOAP services.\n* Implement payment solutions, including Direct Debit, SEPA, card tokenization, and open\\-banking integrations.\n* Lead Fit\\-to\\-Standard workshops, requirement gathering, solution design, and gap analysis.\n* Manage data migration, reconciliation, cutover planning, and post\\-go\\-live support.\n* Leverage SAP Fiori, CDS Views, and Embedded Analytics for financial reporting and KPI dashboards.\n* Ensure compliance with IFRS, local GAAP, statutory, regulatory, and public\\-sector financial requirements.\n* Lead UAT, user training, stakeholder management, and project documentation.\n* Collaborate with technical and functional teams to deliver enhancements and custom developments.\n* Follow SAP Activate methodology and Agile/Hybrid project delivery practices.\n\nRequired Skills \\& Qualifications\n\n* Minimum 8 years of hands\\-on SAP FI/FICO experience.\n* At least 4 end\\-to\\-end SAP S/4HANA Finance implementation projects.\n* Strong expertise in:\n* SAP FI\\-GL, FI\\-AP, FI\\-AR\n* Asset Accounting\n* Bank Accounting and Cash Management\n* Credit Management\n* Collections and Dispute Management\n* Strong experience with SAP BTP Integration Suite / Cloud Integration (CPI).\n* Hands\\-on knowledge of IDoc, AIF, REST APIs, OData, and SOAP integrations.\n* Experience integrating SAP with banking platforms, payment gateways, and external financial systems.\n* Practical exposure to Direct Debit, SEPA, card tokenization, and open\\-banking APIs.\n* Knowledge of IFRS, local GAAP, and public\\-sector financial compliance.\n* Experience in large\\-scale data migration, system performance optimization, and cutover management.\n* Knowledge of SAP Fiori, CDS Views, Embedded Analytics, and SAP S/4HANA migration tools.\n* Strong understanding of SAP Activate and Agile/Hybrid implementation methodologies.\n* Excellent communication, analytical, leadership, and client\\-facing skills.\n* Bachelor's degree in Finance, Accounting, Information Technology, or a related discipline.\n\nPreferred Qualifications\n\n* SAP S/4HANA Finance / FICO certification.\n* Experience with SAP S/4HANA Public Cloud and Private Cloud editions.\n* Exposure to SAP BRIM, Subscription Billing, CPQ, and Revenue Accounting.\n* Experience with integration monitoring, exception handling, and cloud\\-based SAP landscapes.\n* Experience leading global implementation teams and client workshops.\n* Strong stakeholder management and business transformation experience.\n\nPay: ₹3,000,000\\.00 \\- ₹3,500,000\\.00 per year\n\nWork Location: In person",
+   "query": "SAP BRIM",
+   "id": "8b430d3aa29a50e7",
+   "region": "India",
+   "sources": [
+    "indeed"
+   ],
+   "first_seen": "2026-12-10",
+   "repost_count": 0
+  },
+  {
+   "title": "SAP FICO Sr. Consultant (L3)",
+   "company": "EduRun Group",
+   "location": "Hyderabad, Telangana, India",
+   "remote": false,
+   "posted_at": "",
+   "apply_url": "https://www.linkedin.com/jobs/view/4497934954",
+   "listing_url": "https://www.linkedin.com/jobs/view/4497934954",
+   "job_type": "fulltime",
+   "salary": "",
+   "description": "**SAP FICO Sr. Consultant (L3\\)** \n\n\n\n\n**Experience:** \n 10\\+ Years (Mandatory)\n \n\n\n\n**Location:** \n Hyderabad / All NDBS Locations\n \n\n\n\n**Notice Period:** \n Immediate Joiners Preferred\n \n\n\n\n**Employment Type:** \n Full\\-Time\n \n\n\n\n**Shift:** \n General Shift\n \n\n\n\n  \n\n\n\n\n\n**Job Summary** \n\n\n\n\n We are seeking an experienced\n **SAP FICO Sr. Consultant (L3\\)** \n with strong expertise in\n **SAP S/4HANA Finance** \n and a minimum of\n **10 years of SAP FICO experience** \n . The ideal candidate must have completed\n **at least 4 End\\-to\\-End SAP S/4HANA Finance Implementations** \n and possess strong functional and integration knowledge across finance processes.\n \n\n\n\n  \n\n\n\n\n\n**Key Responsibilities** \n\n\n\n* Lead SAP S/4HANA Finance implementation projects from requirement gathering to go\\-live.\n* Configure and support FI\\-GL, FI\\-AP, FI\\-AR, Asset Accounting, Credit Management, Cash Management, and Bank Accounting.\n* Work closely with CO, MM, SD, and technical teams for seamless integration.\n* Execute data migration, cutover planning, deployment, and hypercare support activities.\n* Conduct Fit\\-to\\-Standard workshops, requirement analysis, and solution design sessions.\n* Support financial reporting and analytics using CDS Views, Embedded Analytics, and Fiori applications.\n* Lead UAT, user training, documentation, and client workshops.\n* Coordinate with stakeholders and business users to ensure successful project delivery.\n\n\n\n  \n\n\n\n\n\n**Required Skills** \n\n\n\n* 10\\+ years of SAP FICO consulting experience.\n* Minimum 4 End\\-to\\-End SAP S/4HANA Finance Implementations (Mandatory).\n* Expertise in:\n* SAP FI\\-GL\n* SAP FI\\-AP\n* SAP FI\\-AR\n* Asset Accounting\n* Credit Management\n* Cash Management\n* Bank Communication\n* Collections \\& Dispute Management\n* Experience with SAP BTP Integration Suite (CPI).\n* Hands\\-on experience with IDoc, AIF, OData, and SOAP Services.\n* Experience with payment integrations, SEPA, Direct Debit, and Open Banking APIs.\n* Strong understanding of IFRS, Local GAAP, and Finance Compliance.\n* Knowledge of SAP Activate Methodology and Agile project delivery.\n\n\n\n  \n\n\n\n\n\n**Preferred Qualifications** \n\n\n\n* SAP S/4HANA FI/FICO Certification.\n* Experience in SAP Public Cloud and Private Cloud environments.\n* Exposure to SAP BRIM, Subscription Billing, CPQ, and Revenue Accounting.\n* Excellent communication and stakeholder management skills.\n\n\n\n  \n\n\n\n\n\n**Mandatory Screening Criteria** \n\n\n\n\n ✅ 10\\+ Years SAP FICO Experience\n \n\n\n\n ✅ 4 End\\-to\\-End SAP S/4HANA Finance Implementations\n \n\n\n\n ✅ SAP S/4HANA Finance Expertise\n \n\n\n\n ✅ Immediate Joiners Preferred",
+   "query": "SAP FICA",
+   "id": "ddaa1b092c143b37",
+   "region": "India",
+   "sources": [
+    "linkedin"
+   ],
+   "first_seen": "2026-12-10",
+   "repost_count": 0
+  },
+  {
+   "title": "SAP BRIM Convergent Invoicing (CI) Consultant",
+   "company": "Deloitte",
+   "location": "Multiple (5): KA, IN, Bengaluru, Karnataka, India, Chennai, Tamil Nadu, India, Pune Division, Maharashtra, India …",
+   "remote": false,
+   "posted_at": "2026-12-09",
+   "apply_url": "https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-FY27-Consulting-EP-SAP-BRIM-Convergent-Invoicing-CI-Consultant/376589",
+   "listing_url": "https://in.indeed.com/viewjob?jk=8d33c1234333015c",
+   "job_type": "",
+   "salary": "",
+   "description": "**Enterprise Performance**\n\n  \n\n  \n\n\n\nOur Enterprise Performance team is at the forefront of enterprise technology, working across finance, supply chain, and IT operations to support the delivery of holistic performance improvement and digital transformation. We support Deloitte client service teams of strategic advisors and architects, differentiated by our industry depth to help collaborate with leading insights providers and leverage your experience in strategy, process design, technology enablement, and operational services to enable the heart of business solutions\n\n\n**Position Summary:**\n\n  \n\n**Level: SAP BRIM Convergent Invoicing Consultant**\n\n\nAs an experienced Consultant at Deloitte Consulting, you will be responsible for individually delivering high\\-quality work products within due timelines. Need\\-basis you will be mentoring and/or directing junior team members/liaising with onsite/offshore teams to understand the functional requirements.\n\n  \n\n  \n\n\n\n**Work you’ll do:**\n\n\nAs an SAP BRIM CI Consultant, you will develop programs across all RICEFW components and process areas, ensuring high\\-quality deliverables in line with our CMMI\\-certified standards. Responsibilities include reviewing functional specifications, preparing technical documentation, translating requirements into efficient code, and performing thorough technical and functional unit testing. You will be accountable for maintaining comprehensive documentation throughout the build phase and actively participating in review processes, including self and peer reviews.\n\n  \n\n\n* Collaborate with functional teams for issue resolution\n  \n* Track timesheets accurately\n  \n* Use project management tools as trained\n  \n* Capture minutes of meetings (MOM) during technical reviews\n  \n* Demonstrate strong attention to detail and commitment to quality\n  \n* Work effectively within structured, process\\-driven environments\n\n  \n\n**The Team:**\n\n\nDeloitte’s SAP Service Line is among the world’s largest, with 8,000 global practitioners and over 1,700 SAP implementation projects completed. More than half our consultants have 10\\+ years of experience, and Deloitte has been an SAP Global Partner — Services since 1989\\. We offer a full range of SAP services, from business case development to deployment, supported by nine solution centers and proprietary accelerators that enhance project delivery. Our CMMI Level 5 and SAS 70\\-certified practice covers S4 Hana, BRIM, NetWeaver, BO, Development, BASIS \\& Infrastructure, and serves all functional areas and industry sectors.\n\n  \n\n  \n\n\n\n**Qualifications:**\n\n\n**Must have Skills:**\n\n  \n\n\n* 4\\-6 years of hands\\-on Experience in SAP BRIM CI\n  \n* Hands\\-on configuration of SAP Convergent Invoicing, including Billable Items, Billing Process, Invoicing Process and Invoice Document creation\n  \n* Configure invoice grouping, aggregation, consolidation and splitting based on business requirements\n  \n* Configure Billing Document and Invoice Document layout, output, and printing using Adobe Forms and Output Management.\n  \n* Hands\\-on experience on E\\-invoicing.\n  \n* Configure Dunning, Payment Processing, Clearing, Returns and Write\\-offs\n  \n* Configure taxes, tax determination and integration with tax engines\n  \n* Setting up Contract Accounts, Business Partners, Document Reversals, Credit/Debit Memos and Invoice Corrections\n  \n* Handle Revenue Accounting and Posting, including integration with FI\\-GL\n  \n* Integration experience with SAP CC, SOM, CM and FI\\-CA is required\n  \n* Configure inbound Billable Item transfer from SAP CC, SOM and third\\-party systems\n  \n* Understanding of the end\\-to\\-end BRIM Order\\-to\\-Cash flow for subscription and usage\\-based billing\n  \n* Hands\\-on experience with BRF\\+ for derivations and rule definitions\n  \n* Knowledge of SAP S/4HANA integration, including SAP Billing and Revenue Innovation Management on S/4HANA\n  \n* Knowledge of Revenue Accounting and Reporting (RAR) integration is a plus\n\n  \n\n**Good to have skills.**\n\n  \n\n\n* SAP BRIM Certified.\n  \n* Awareness of current industry trends and developments\n  \n* Exposure to SAP Joule and AI tools like Claude, Copilot etc., including experience applying AI in day\\-to\\-day delivery activities.\n\n  \n\n**Education:**\n\n  \n\n\n* BE/B.Tech/M.C.A./M.Sc (CS) degree or equivalent from accredited university\n\n  \n\n**Location:**\n\n  \n\n\n* Bengaluru/Hyderabad/Pune/Chennai\n  \n\n\n\\#EPOrganicNovFY27 \\#EPOrganicNovFY27SAP  \n\n  \n\n\n\n**Our purpose**  \n\n  \n\nDeloitte’s purpose is to make an impact that matters for our people, clients, and communities. At Deloitte, purpose is synonymous with how we work every day. It defines who we are. Our purpose comes through in our work with clients that enables impact and value in their organizations, as well as through our own investments, commitments, and actions across areas that help drive positive outcomes for our communities.\n**Our people and culture**  \n\n  \n\nOur inclusive culture empowers our people to be who they are, contribute their unique perspectives, and make a difference individually and collectively. It enables us to leverage different ways of thinking, ideas and perspectives, and bring more creativity and innovation to help solve our clients’ most complex challenges. This makes Deloitte one of the most rewarding places to work.\n**Professional development**  \n\n  \n\nAt Deloitte, professionals have the opportunity to work with some of the best and discover what works best for them. Here, we prioritize professional growth, offering diverse learning and networking opportunities to help accelerate careers and enhance leadership skills. Our state\\-of\\-the\\-art DU: The Leadership Center in India, located in Hyderabad, represents a tangible symbol of our commitment to the holistic growth and development of our people. Explore DU: The Leadership Center in India.\n**Benefits to help you thrive**  \n\n  \n\nAt Deloitte, we know that great people make a great organization. Our comprehensive rewards program helps us deliver a disti",
+   "query": "SAP BRIM",
+   "id": "277f4a3bcfff9865",
+   "region": "India",
+   "sources": [
+    "indeed"
+   ],
+   "locations": [
+    "KA, IN",
+    "Bengaluru, Karnataka, India",
+    "Chennai, Tamil Nadu, India",
+    "Pune Division, Maharashtra, India",
+    "Hyderabad, Telangana, India"
+   ],
+   "first_seen": "2026-12-10",
+   "repost_count": 0
+  },
+  {
+   "title": "SAP FICO Consultant",
+   "company": "Ashra Technologies Pvt Ltd",
+   "location": "TS, IN",
+   "remote": false,
+   "posted_at": "2026-12-10",
+   "apply_url": "http://in.indeed.com/job/sap-fico-consultant-9c0f6129249dcf68",
+   "listing_url": "https://in.indeed.com/viewjob?jk=9c0f6129249dcf68",
+   "job_type": "fulltime",
+   "salary": "",
+   "description": "Lead and deliver 4 end\\-to\\-end SAP S/4HANA Finance implementations for global clients. You will be responsible for solution design, configuration, integration, and deployment of core Finance processes, ensuring best practices and business value.\n\nKey Responsibilities\n\n* Lead and execute full lifecycle SAP S/4HANA FI implementations.\n* Own the end\\-to\\-end design and configuration of core finance modules: FI\\-GL, FI\\-AP, FI\\-AR, Asset Accounting, Bank Accounting, and Cash Management.• Integrate FI with other modules (CO, MM, SD, etc.).\n* Architect and deliver robust integrations between S/4HANA Finance and external systems (e.g., payment gateways, banks, customer portals).\n* Manage data migration, cutover, and post\\-go\\-live support.\n* Conduct Fit\\-to\\-Standard and Delta Design workshops, balancing statutory, regulatory, and performance requirements.\n* Establish KPI dashboards using Embedded Analytics, CDS views, and Fiori.\n* Advise clients on SAP best practices, innovations, and digital transformation.\n* Provide expertise in SAP Fiori apps, S/4HANA Data Migration tools, and cloud\\-specific functionalities.\n* Lead user training, UAT, and prepare project documentation.\n* Collaborate with technical teams for enhancements, interfaces, and custom developments.\n\nRequired Skills \\& Experience\n\n* 8 years of hands\\-on SAP FI experience, with at least 4 end\\-to\\-end S/4HANA implementations.\n* Deep expertise in SAP S/4HANA Finance—FI\\-AR, Credit Management, Collections \\& Dispute, Cash Management, Bank Communication.• Proven track record designing API\\- and event\\-driven integrations via SAP BTP Integration Suite / Cloud Integration (CPI), IDoc/AIF, OData \\& SOAP services.\n* Hands\\-on experience with payment integrations (Direct Debit, SEPA, card tokenization, open\\-banking APIs).\n* Solid grasp of IFRS / local GAAP and public\\-sector finance compliance.\n* Demonstrated ability to tune system performance and lead large\\-scale data migrations.\n* Experience with SAP Activate methodology and Agile or hybrid delivery.\n* Excellent communication, analytical, and problem\\-solving skills.\n* Bachelor’s degree in Finance, Accounting or related field.\n\nPreferred Qualifications\n\n* SAP S/4HANA certification (FI or FICO).\n* Experience with SAP Public Cloud and Private Cloud editions.\n* Exposure to SAP BRIM, Subscription Billing, CPQ, or Revenue Accounting.\n* Experience in Integration Monitoring and Exception Handling for public\\-cloud landscapes.\n* Strong client\\-facing and stakeholder management skills.\n* Ability to lead workshops and training sessions.\n* Proactive, self\\-driven, and adaptable to new technologies.\n\nPay: ₹443,000\\.00 \\- ₹2,800,000\\.00 per year\n\nExperience:\n\n* SAP FICO: 9 years (Required)\n* Private Cloud: 2 years (Required)\n* SAP S/4HANA: 2 years (Required)\n\nWork Location: In person",
+   "query": "SAP BRIM",
+   "id": "246e2fb7403d33d4",
+   "region": "India",
+   "sources": [
+    "indeed"
+   ],
+   "first_seen": "2026-12-10",
+   "repost_count": 0
+  },
   {
    "title": "Sap BRIM FICA+Convergent Invoicing Consultant_8-16yrs_Pan India",
    "company": "Wipro",
@@ -18,7 +165,7 @@
    "posted_at": "2026-12-08",
    "apply_url": "https://www.linkedin.com/jobs/view/4496854648",
    "listing_url": "https://www.linkedin.com/jobs/view/4496854648",
-   "job_type": "fulltime",
+   "job_type": "",
    "salary": "",
    "description": "Job description:\n   \n\n  \n\n\n**Required Skills \\& Experience** \n\n\n\n* **7–10 years** \n of overall SAP experience with\n **strong hands‑on expertise in SAP BRIM FI‑CA** \n .\n* Proven experience in\n **SAP FI‑CA configuration** \n within BRIM landscapes.\n* Strong understanding of:\n+ Payments \\& Collections\n+ Dunning \\& Account Maintenance\n+ Open Item Management and Clearing\n+ Reconciliation and FI‑GL integration\n\n* Exposure to\n **high‑volume billing and revenue processing environments** \n .\n* Experience working in\n **support and enhancement projects** \n with global stakeholders.\n* Strong analytical, problem‑solving, and communication skills.\n\n\n\n**Good to Have** \n\n\n\n\n  \n \n\n\n* Exposure to\n **SAP BRIM components** \n such as\n **Convergent Invoicing (CI), Convergent Charging (CC), SAP SOM, or SAP CM** \n .\n* Experience in\n **hospitality, travel, e‑commerce, or digital platforms** \n billing landscapes.\n* SAP BRIM / FI‑CA\n **certification** \n is an added advantage.\n* Experience working in\n **GCC or global delivery models** \n .\n\n\n\n  \n   \n\n  \n\n\n\n\n Profile description:\n   \n\n  \n\n\n**Role Overview** \n\n\n\n\n We are looking for an experienced\n **SAP BRIM FI‑CA Consultant** \n to support the global billing and revenue management landscape. The role involves configuring and supporting\n **SAP Financial Contract Accounting (FI‑CA)** \n within the\n **SAP BRIM (Billing and Revenue Innovation Management)** \n framework, ensuring accurate financial processing, collections, and revenue accounting for high‑volume, complex transactions.\n \n\n\n\n**Key Responsibilities** \n\n\n\n* Lead and support\n **SAP BRIM FI‑CA** \n configuration and enhancements across the\n **Usage‑to‑Cash** \n lifecycle.\n* Configure and manage\n **FI‑CA processes** \n including:\n+ Contract Accounts Receivable \\& Payable\n+ Payments, returns, refunds, reversals, and resets\n+ Dunning, write‑offs, instalment plans, disputes, and promise‑to‑pay\n\n* Ensure seamless\n **integration of FI‑CA with Convergent Invoicing (CI), Convergent Charging (CC), and FI‑GL** \n .\n* Handle\n **month‑end and year‑end activities** \n , reconciliation key closure, and mass processing jobs.\n* Support\n **incident management, root‑cause analysis, and production support** \n in a high‑volume billing environment.\n* Work closely with\n **business stakeholders, integration teams, and technical teams** \n to deliver stable and scalable solutions.\n* Prepare\n **functional specifications, configuration documents, test scenarios, and end‑user documentation** \n .\n* Support audits and ensure\n **regulatory and financial compliance** \n across EMEA, UK, and US jurisdictions where applicable.\n* Participate in\n **UAT, go‑live support, and post‑production stabilisation** \n activities.",
    "query": "SAP BRIM",
@@ -31,58 +178,18 @@
    "repost_count": 0
   },
   {
-   "title": "Developer II - Enterprise Solutions - SAP Basis Consultant",
-   "company": "UST",
-   "location": "KA, IN",
-   "remote": false,
-   "posted_at": "2026-12-08",
-   "apply_url": "https://usource.ripplehire.com/candidate/?token=2mJNe4zQcKCCUU6nHe9U&lang=en&source=INDEED&ref=INDEED#detail/job/69515",
-   "listing_url": "https://in.indeed.com/viewjob?jk=a03a8e3d1859cf6b",
-   "job_type": "",
-   "salary": "",
-   "description": "**Role description**  \n\n\nWe are looking for an experienced **SAP Basis Consultant** with strong expertise in SAP system administration, SAP HANA, and incident management. The ideal candidate should have hands\\-on experience in SAP Basis operations, SAP RISE/ECS environments, and cloud\\-based SAP infrastructure.\n\n\n### **Key Responsibilities**\n\n\n* Perform daily monitoring and maintenance of SAP systems to ensure optimal performance and availability.\n* Manage SAP transports, client copies, system refreshes, kernel upgrades, and HANA revision upgrades.\n* Handle SAP application start/stop activities and system parameter changes.\n* Monitor incident queues, assign tickets within the team, and resolve P3/P4 incidents.\n* Support SAP HANA database administration and troubleshooting.\n* Coordinate with SAP vendors for outages, maintenance activities, system refreshes, and operational issues.\n* Make operational decisions to ensure system stability and business continuity.\n* Communicate effectively with business stakeholders and technical teams.\n\n### **Required Skills \\& Experience**\n\n\n* Strong hands\\-on experience in **SAP Basis administration and SAP HANA**.\n* Experience working in **SAP RISE/ECS environments**.\n* Good understanding of **Microsoft Azure** cloud infrastructure.\n* Working knowledge of **SAP Solution Manager**.\n* Experience in **incident management, troubleshooting, and ticket handling**.\n* Strong communication, coordination, and problem\\-solving skills.\n\n### **Good to Have**\n\n\n* Knowledge of **SAP Convergent Mediation (CM)** and **SAP Convergent Charging (CC)**.\n\n### **Key Skills**\n\n\n**SAP Basis \\| SAP HANA \\| SAP RISE/ECS \\| Azure \\| SAP Solution Manager \\| Incident Management \\| System Administration**\n\n  \n\n**Skills**  \n\nSAP Basis, SAP HANA, Incident Management,RISE with SAP\n\n **About UST**  \n\nUST is a global digital transformation solutions provider. For more than 20 years, UST has worked side by side with the world’s best companies to make a real impact through transformation. Powered by technology, inspired by people and led by purpose, UST partners with their clients from design to operation. With deep domain expertise and a future\\-proof philosophy, UST embeds innovation and agility into their clients’ organizations. With over 30,000 employees in 30 countries, UST builds for boundless impact—touching billions of lives in the process.",
-   "query": "SAP Convergent Charging",
-   "id": "e7184203493967a0",
-   "region": "India",
-   "sources": [
-    "indeed"
-   ],
-   "first_seen": "2026-12-09",
-   "repost_count": 0
-  },
-  {
    "title": "SAP IS-Utilities Billing & Invoicing Consultant",
    "company": "TuTeck Technologies",
    "location": "Kolkata, West Bengal, India",
    "remote": false,
-   "posted_at": "",
+   "posted_at": "2026-12-08",
    "apply_url": "https://www.linkedin.com/jobs/view/4499846228",
    "listing_url": "https://www.linkedin.com/jobs/view/4499846228",
-   "job_type": "fulltime",
+   "job_type": "",
    "salary": "",
-   "description": "**Job Description – SAP IS\\-U Billing \\& Invoicing Consultant** \n\n\n\n\n Location \\- Kolkata\n \n\n\n\n  \n\n\n\n\n\n We are looking for an experienced SAP IS\\-U Billing \\& Invoicing Consultant with 8–10 years of experience in SAP Utilities. The ideal candidate should have strong functional expertise in SAP IS\\-U Billing and Invoicing, including billing configuration, rate determination, tariff management, invoice generation, and end\\-to\\-end Meter\\-to\\-Cash processes.\n \n\n\n\n The candidate will be responsible for supporting SAP IS\\-U implementation, enhancement, and production support activities while ensuring accurate and efficient billing operations.\n \n\n\n\n**Key Responsibilities** \n\n\n\n* Support SAP IS\\-U implementation, enhancement, and production support activities.\n* Configure and maintain SAP IS\\-U Billing and Invoicing processes.\n* Handle billing schema configuration, rate determination, and tariff management.\n* Manage periodic billing, move\\-in/move\\-out billing, and final billing processes.\n* Support invoice generation, invoicing, and customer billing activities.\n* Analyze business requirements and translate them into functional specifications.\n* Perform billing simulations, monitor billing runs, and resolve billing exceptions.\n* Troubleshoot billing\\-related issues and production incidents.\n* Work closely with Device Management, Customer Service, and FI\\-CA teams to support end\\-to\\-end Meter\\-to\\-Cash processes.\n* Conduct impact analysis for regulatory and business changes.\n* Participate in SIT, UAT, testing, and production deployment activities.\n* Coordinate with cross\\-functional teams to ensure seamless integration across SAP Utilities modules.\n\n\n\n**Required Skills \\& Qualifications** \n\n\n\n* 8–10 years of relevant experience in SAP IS\\-U.\n* Strong hands\\-on experience in SAP IS\\-U Billing and Invoicing.\n* Good understanding of SAP Utilities business processes.\n* Experience in billing schema configuration and rate determination.\n* Knowledge of tariff configuration and billing procedures.\n* Experience in periodic, interim, move\\-in, move\\-out, and final billing.\n* Hands\\-on experience in invoice generation and invoicing processes.\n* Strong understanding of the end\\-to\\-end Meter\\-to\\-Cash cycle.\n* Experience in billing simulations, troubleshooting, and production support.\n* Ability to prepare functional specifications and perform impact analysis.\n* Experience in SIT, UAT, and production deployment.\n\n\n\n**Preferred Skills** \n\n\n\n* Knowledge of SAP IS\\-U Device Management and Customer Service.\n* Understanding of FI\\-CA (Contract Accounts Receivable and Payable).\n* Experience in SAP IS\\-U implementation and enhancement projects.\n* Exposure to regulatory changes and utility billing requirements.\n* Experience working with electricity, gas, or water utility clients.\n\n\n\n**Ideal Candidate Profile** \n\n\n\n\n A senior SAP IS\\-U Functional Consultant with 8–10 years of experience and strong expertise in Billing and Invoicing. The candidate should have hands\\-on configuration experience, sound knowledge of tariff and rate determination, and a strong understanding of end\\-to\\-end Meter\\-to\\-Cash processes.",
-   "query": "SAP BRIM",
+   "description": "",
+   "query": "SAP Convergent Invoicing",
    "id": "99c7ab4d9bc3d8f0",
-   "region": "India",
-   "sources": [
-    "linkedin"
-   ],
-   "first_seen": "2026-12-09",
-   "repost_count": 0
-  },
-  {
-   "title": "SAP Cloud Platform Integration (CPI) & Utilities - SAP FICA",
-   "company": "TuTeck Technologies",
-   "location": "Kolkata, West Bengal, India",
-   "remote": false,
-   "posted_at": "",
-   "apply_url": "https://www.linkedin.com/jobs/view/4499831806",
-   "listing_url": "https://www.linkedin.com/jobs/view/4499831806",
-   "job_type": "fulltime",
-   "salary": "",
-   "description": "**Job Description: SAP CPI Consultant** \n\n\n\n\n Location \\- Kolkata (onsite)\n \n\n\n\n  \n\n\n\n\n\n We are looking for an experienced\n **SAP CPI Consultant** \n with 6–8 years of experience in SAP integration technologies. The ideal candidate should have strong hands\\-on expertise in SAP Cloud Platform Integration (CPI) / SAP Integration Suite, designing, developing, and implementing integration solutions across SAP and non\\-SAP systems.\n \n\n\n\n**Key Responsibilities** \n\n\n\n* Design, develop, and implement integration solutions using SAP CPI / SAP Integration Suite.\n* Build and maintain integrations between SAP S/4HANA, SuccessFactors, Ariba, Concur, Salesforce, and third\\-party applications.\n* Develop and configure iFlows, message mappings, value mappings, and API integrations.\n* Work with different integration protocols, including REST, SOAP, OData, IDoc, RFC, SFTP, and JDBC.\n* Monitor interfaces, troubleshoot integration issues, and optimize performance.\n* Collaborate with functional and technical teams to understand business requirements and design integration solutions.\n* Perform integration testing, deployment, and production support activities.\n* Ensure integration security, governance, and adherence to SAP best practices.\n* Prepare technical documentation and conduct knowledge\\-transfer sessions.\n* Participate in SAP PI/PO to SAP CPI migration projects.\n\n\n\n**Required Skills \\& Qualifications** \n\n\n\n* 6–8 years of experience in SAP integration technologies.\n* Strong hands\\-on experience in SAP CPI / SAP Cloud Platform Integration.\n* Good knowledge of SAP Integration Suite and cloud\\-based integration architecture.\n* Experience in developing and managing iFlows.\n* Hands\\-on experience with message mapping, value mapping, and Groovy scripting.\n* Strong understanding of integration protocols such as REST, SOAP, OData, IDoc, RFC, SFTP, and JDBC.\n* Experience integrating SAP and non\\-SAP applications.\n* Knowledge of SAP S/4HANA integration.\n* Experience in interface monitoring, troubleshooting, and performance optimization.\n* Understanding of API management, security protocols, and authentication mechanisms.\n\n\n\n**Preferred Skills** \n\n\n\n* Experience with SAP PI/PO migration to SAP CPI.\n* Exposure to SAP SuccessFactors, Ariba, and Concur integrations.\n* Knowledge of Salesforce and third\\-party application integrations.\n* Experience with Cloud Connector and certificate\\-based authentication.\n* Understanding of end\\-to\\-end enterprise integration scenarios.\n\n\n\n  \n\n\n\n\n\n  \n\n\n\n\n\n**Job Description – SAP IS\\-U FI\\-CA Consultant** \n\n\n\n\n Location \\- Kolkata (onsite)\n \n\n\n\n  \n\n\n\n\n\n We are looking for an experienced SAP IS\\-U FI\\-CA Consultant with 6–8 years of relevant experience in SAP Utilities Financial Contract Accounting (FI\\-CA). The ideal candidate should have strong hands\\-on expertise in FI\\-CA configuration, Business Partner and Contract Account Management, payment processing, receivables, dunning, collections, and reconciliation.\n \n\n\n\n The candidate will be responsible for designing, configuring, enhancing, and supporting SAP IS\\-U FI\\-CA processes while ensuring efficient revenue collection, customer accounting, and regulatory compliance.\n \n\n\n\n**Key Responsibilities** \n\n\n\n* Design, configure, enhance, and support SAP IS\\-U FI\\-CA processes.\n* Manage Business Partner and Contract Account configurations.\n* Handle payment processing, receivables management, and payment allocation.\n* Configure and support dunning, collections, and recovery processes.\n* Manage security deposits, write\\-offs, and recovery activities.\n* Handle payment lot processing, clearing, and reconciliation.\n* Support end\\-to\\-end financial processes within the SAP IS\\-U Utilities landscape.\n* Collaborate with billing, customer service, business, and technical teams to ensure seamless integration.\n* Analyze business requirements and translate them into functional specifications.\n* Troubleshoot FI\\-CA\\-related issues and provide production support.\n* Participate in incident management, change management, testing, and deployment activities.\n* Ensure compliance with business and regulatory requirements.\n\n\n\n**Required Skills \\& Qualifications** \n\n\n\n* 6–8 years of relevant experience in SAP IS\\-U FI\\-CA.\n* Strong hands\\-on experience in SAP IS\\-U FI\\-CA configuration.\n* Expertise in Business Partner and Contract Account Management.\n* Good understanding of payments and receivables management.\n* Experience in dunning, collections, and recovery processes.\n* Knowledge of security deposits and write\\-off processes.\n* Hands\\-on experience in payment lot processing.\n* Strong understanding of clearing and reconciliation processes.\n* Experience in preparing functional specifications.\n* Knowledge of incident management and change management.\n* Understanding of end\\-to\\-end SAP Utilities business processes.\n\n\n\n**Preferred Skills** \n\n\n\n* Exposure to SAP IS\\-U Billing and Invoicing integration with FI\\-CA.\n* Understanding of the end\\-to\\-end Meter\\-to\\-Cash process.\n* Experience working in SAP IS\\-U implementation, enhancement, and support projects.\n* Knowledge of integration with SAP FI and other related SAP modules.\n* Experience in the electricity, gas, or water utilities domain.",
-   "query": "SAP Convergent Charging",
-   "id": "4fea5b6b16da57a2",
    "region": "India",
    "sources": [
     "linkedin"
@@ -111,72 +218,12 @@
    "repost_count": 0
   },
   {
-   "title": "SAP S/4HANA OTC SME",
-   "company": "Techwave",
-   "location": "Hyderabad, Telangana, India",
-   "remote": false,
-   "posted_at": "2026-12-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4499234882",
-   "listing_url": "https://www.linkedin.com/jobs/view/4499234882",
-   "job_type": "fulltime",
-   "salary": "",
-   "description": "**Techwave** \n , we are always in an exercise to foster a culture of growth, and inclusivity. We ensure whoever is associated with the brand is being challenged at every step and is provided with all the necessary opportunities to excel in life. People are at the core of everything we do.\n   \n\n  \n\n**Who are we?**\n**Techwave** \n is a leading global IT and engineering services and solutions company revolutionizing digital transformations. We believe in enabling clients to maximize the potential and achieve a greater market with a wide array of technology services, including, but not limited to, Enterprise Resource Planning, Application Development, Analytics, Digital, and the Internet of things (IoT).\n   \n\n  \n\n Founded in 2004, headquartered in Houston, TX, USA, Techwave leverages its expertise in Digital Transformation, Enterprise Applications, and Engineering Services to enable businesses accelerate their growth.\n   \n\n  \n\n Plus, we're a team of dreamers and doers who are pushing the boundaries of what's possible.\n   \n\n  \n\n And we want\n **YOU** \n to be a part of it.\n   \n\n  \n\n**Job Description**\n SAP OTC Functional Expertise\n   \n\n  \n\n* Serve as the primary SME for end\\-to\\-end SAP S/4HANA OTC processes.\n* Provide hands\\-on configuration across sales document types, item categories, schedule lines, partner determination, copy controls, delivery relevance, and billing relevance.\n* Analyze business requirements and translate them into practical SAP configuration and functional solutions.\n* Support order management, returns, customer\\-service, delivery, billing, and fulfillment scenarios.\n\n\n Pricing \\& Commercial Processes\n   \n\n  \n\n* Configure and troubleshoot pricing procedures, condition types, access sequences, pricing requirements, discounts, surcharges, and tax\\-related conditions.\n* Analyze complex pricing discrepancies across sales orders and billing.\n* Support customer\\-specific pricing and commercial agreement scenarios.\n* Experience with Vistex pricing, rebates, incentives, accruals, and settlement processes would be highly desirable. \\[Nahush\\_Rao...chitect\\_S4 \\| PDF]\n\n\n ATP/AATP \\& Fulfillment\n   \n\n  \n\n* Configure and support ATP and Advanced Available\\-to\\-Promise (AATP).\n* Troubleshoot product availability, confirmation quantities, requested delivery dates, supply constraints, backorders, and fulfillment exceptions.\n* Analyze the complete flow from sales order confirmation through outbound delivery, PGI, and billing.\n\n\n EWM \\& 3PL Integration\n   \n\n  \n\n* Support OTC integration with SAP EWM and third\\-party logistics (3PL) warehouse platforms.\n* Analyze issues involving outbound delivery, picking, packing, shipment confirmation, PGI, inventory synchronization, and subsequent billing.\n* Work closely with warehouse, integration, and logistics teams to resolve end\\-to\\-end fulfillment issues.\n* Support inventory reconciliation and exception scenarios between SAP and external warehouse systems.\n\n\n EDI \\& Interfaces\n   \n\n  \n\n* Support EDI transactions including 850, 855 and 810, along with X12/EDIFACT integrations. \\[Nahush\\_Rao...chitect\\_S4 \\| PDF]\n* Troubleshoot IDocs, APIs, BAPIs, middleware interfaces, message failures, acknowledgements, and reprocessing.\n* Coordinate with integration teams working with SAP PI/PO, WebMethods, SAP DRC, APIs, and external customer/3PL platforms.\n\n\n Cross\\-Functional Integration\n   \n\n  \n\n* Provide OTC expertise across integrations with FI, FICA, MM, EWM/WM, PP and revenue processes.\n* Analyze downstream accounting impacts from pricing, delivery, PGI, and billing.\n* Work with Finance, Logistics, Warehouse, ABAP, and integration teams to resolve cross\\-module issues.\n\n\n Enhancements \\& Technical Coordination\n   \n\n  \n\n* Prepare detailed functional specifications for enhancements, interfaces, reports, conversions, forms, and custom developments.\n* Work effectively with ABAP teams on BAdIs, enhancements, custom programs, BRF\\+, CDS/OData and Fiori\\-related requirements.\n* Assess whether requirements can be addressed through standard SAP configuration or require controlled enhancements.\n\n\n Testing \\& Production Support\n   \n\n  \n\n* Lead functional testing, SIT, UAT, regression, and end\\-to\\-end integration testing.\n* Perform detailed defect analysis and root\\-cause analysis (RCA) for complex OTC production issues.\n* Troubleshoot incidents across pricing, order processing, AATP, delivery, billing, EDI, EWM, and 3PL integration.\n* Support cutover, go\\-live, hypercare, and production stabilization.\n* Drive permanent and sustainable fixes rather than transactional workarounds.\n\n\n**Required Experience \\& Skills**\n* 12\\+ years of SAP experience, with strong specialization in SAP SD/OTC.\n* Extensive hands\\-on experience with SAP S/4HANA and ECC.\n* Strong functional configuration expertise in: Sales Order Management Sales Document Types Item Categories Schedule Lines Partner Determination Copy Controls Pricing \\& Condition Technique ATP/AATP Delivery \\& PGI Billing \\& Invoicing Output Management Credit\\-related processes\n* Strong understanding of EDI, IDocs, APIs, and integration troubleshooting.\n* Experience with SAP EWM/3PL integration is strongly preferred.\n* Ability to independently troubleshoot complex functional and cross\\-system issues.\n* Experience working directly with business users, functional leads, developers, integration teams, and external partners.\n\n\n**Preferred Skills**\n* Vistex pricing and settlement experience.\n* SAP Fiori experience, particularly Manage Sales Orders, Monitor Sales Order Fulfillment, Manage Outbound Deliveries, and Manage Billing Documents.\n* Working knowledge of ABAP, BAdIs, BRF\\+, CDS Views, OData, and APIs.\n* ECC\\-to\\-S/4HANA transformation or conversion experience.\n* Experience within manufacturing, consumer products, healthcare, or other complex order\\-fulfillment environments.",
-   "query": "SAP Hybris Billing",
-   "id": "6c29096305f18993",
-   "region": "India",
-   "sources": [
-    "linkedin"
-   ],
-   "first_seen": "2026-12-09",
-   "repost_count": 0
-  },
-  {
-   "title": "SAP SOM Consultant",
-   "company": "ShimentoX Technologies",
-   "location": "West Chester, PA",
-   "remote": false,
-   "posted_at": "",
-   "apply_url": "https://www.linkedin.com/jobs/view/4497341263",
-   "listing_url": "https://www.linkedin.com/jobs/view/4497341263",
-   "job_type": "contract",
-   "salary": "",
-   "description": "Hi,\n \n\n\n\n Hope you are doing good!!\n \n\n\n\n please find the job description below and let me know if you are available for this role.\n \n\n\n\n**Job Title: SAP SOM Consultant – Healthcare** \n\n\n\n\n**Location:** \n 3999 West Chester Pike, PA 19073\n \n\n\n\n**Experience:** \n 6\\+ Years (SAP)\n \n\n\n\n**Job Description:** \n\n\n\n\n We are looking for an experienced SAP SOM Consultant with healthcare industry experience to lead end\\-to\\-end solution design and configuration across SAP SOM, Convergent Charging (CC), Convergent Invoicing (CI), and FI\\-CA.\n \n\n\n\n**Key Responsibilities:** \n\n\n\n* Lead SAP SOM solution design, configuration, and implementation.\n* Handle subscription product modeling, order capture, and contract management.\n* Configure change, suspend, termination, billing plans, and bundle pricing.\n* Manage SPRO customization, master data, Fiori roles, transaction types, and item categories.\n* Integrate SOM with Convergent Charging and Invoicing.\n* Configure rating, charging, price replication (SOM\\_PRCD), and usage\\-based billing.\n* Resolve cross\\-functional design and integration issues.\n\n\n\n**Required Skills:** \n\n\n\n* min 10 \\+ and 6\\+ years of SAP experience.\n* Strong hands\\-on experience in SAP SOM.\n* Knowledge of SAP CC, CI, and FI\\-CA.\n* Experience in subscription billing and healthcare industry.\n* Strong integration architecture and solution design skills.",
-   "query": "SAP Subscription Order Management",
-   "id": "7b6781fad9dd92d9",
-   "region": "US",
-   "sources": [
-    "linkedin"
-   ],
-   "first_seen": "2026-12-09",
-   "repost_count": 0
-  },
-  {
-   "title": "SAP IS-U Billing functional & Rates Consultant | 12+ yrs | Remote, USA | Contract W2 only",
-   "company": "Next Gen Software Solutions LLC",
-   "location": "",
-   "remote": true,
-   "posted_at": "",
-   "apply_url": "https://www.linkedin.com/jobs/view/4500000615",
-   "listing_url": "https://www.linkedin.com/jobs/view/4500000615",
-   "job_type": "contract",
-   "salary": "",
-   "description": "**Role: SAP IS\\-U Billing functional \\& Rates Consultant**\n**Location: Remote, USA**\n**Employment Type: Contract W2**\n**Duration: Long Term**\n**Work mode: Remote, USA**\n**Experience: 12\\+Yrs**\n****Job Description:****\n* Required: 5\\+ years of SAP IS\\-U Billing \\& Invoicing experience, strong rate configuration skills and utility industry knowledge. Experience with S/4HANA Utilities is a must\n* Configure and maintain SAP IS\\-U billing and rate structures, including rate categories, rate types, schemas, price keys, operands and variant programs.\n* Translate utility tariffs and regulatory rate changes into accurate billing configuration for residential, commercial and industrial customers.\n* Analyze and resolve billing exceptions, outsorts and invoicing errors, working with business users to clear backlogs within SLAs.\n* Support billing and invoicing processes end to end, including meter reading, billing, invoicing, bill print and integration with FI\\-CA.\n* Lead unit, integration and regression testing for rate changes, and validate bill calculations against approved tariffs.\n* Work with business, functional and technical teams (ABAP, integration, data) to design solutions, enhancements and fixes.\n* Prepare functional specifications and test scripts and document configuration changes for audit and compliance.\n* Provide production support during hypercare and steady state, including root\\-cause analysis for recurring billing issues.\n\n\n****About Next Gen Software Solutions LLC:****\n Next Gen Software Solutions is a trusted provider of IT Staffing and consulting services dedicated to empowering businesses with cutting\\-edge technology solutions and exceptional talent. We specialize in delivering tailored IT consulting services, innovative software solutions, and connecting businesses with highly skilled IT professionals. Founded and led by a dedicated U.S. Army solider, Next Gen Software Solutions is deeply rooted in the core values of integrity, discipline, commitment, and experience\\-principles that guide every aspect of our operations.\n   \n\n  \n\n****Equal Employment Opportunity Statement:****\n Next Gen Software Solutions LLC is an Equal Opportunity Employer. We are committed to fostering an inclusive and diverse workplace where all employees and applicants are treated respect and dignity. We do not discriminate based on race, colour, religion, sex (including pregnancy, sexual orientation, or gender identity), national origin, age, genetic information, veteran status, or any other legally protected characteristic under applicable federal, state, or local laws.\n   \n\n  \n\n****About Next Gen Software Solutions LLC:****\n Next Gen Software Solutions is a trusted provider of IT staffing and consulting services dedicated to empowering businesses with cutting\\-edge technology solutions and exceptional talent. We specialize in delivering tailored IT consulting services, innovative software solutions, and connecting businesses with highly skilled IT professionals. Founded and led by a dedicated U.S. Army soldier, Next Gen Software Solutions is deeply rooted in the core values of integrity, discipline, commitment, and excellence principles that guide every aspect of our operations.",
-   "query": "SAP BRIM",
-   "id": "a49acb20e2a90a6e",
-   "region": "US",
-   "sources": [
-    "linkedin"
-   ],
-   "first_seen": "2026-12-09",
-   "repost_count": 0
-  },
-  {
    "title": "SAP IS-U Billing functional & Rates Consultant | 12+ yrs | Remote, USA | Contract W2 only",
    "company": "Next Gen Software Solutions",
    "location": "Monterey Park, CA, US",
    "remote": true,
    "posted_at": "2026-12-08",
-   "apply_url": "https://candidateportal.ceipal.com/job-details/hO10oARrU_AW8rwpNKRP2I59kLBEC8guLk1VtS8_Tdk#.job_boards.Indeed",
+   "apply_url": "https://candidateportal.ceipal.com/job-details/sA01P9rXLRXo1P97KM_8qsOR0cr69qO2_Q8MCD0b97o#.job_boards.Indeed",
    "listing_url": "https://www.indeed.com/viewjob?jk=110578ddcab9fbbc",
    "job_type": "contract",
    "salary": "",
@@ -186,26 +233,6 @@
    "region": "US",
    "sources": [
     "indeed"
-   ],
-   "first_seen": "2026-12-09",
-   "repost_count": 0
-  },
-  {
-   "title": "SAP BRIM Enterprise Solution Architect – SOM, CC, CI, FICA & RAR",
-   "company": "NeerInfo Solutions",
-   "location": "",
-   "remote": true,
-   "posted_at": "",
-   "apply_url": "https://www.linkedin.com/jobs/view/4499885206",
-   "listing_url": "https://www.linkedin.com/jobs/view/4499885206",
-   "job_type": "fulltime",
-   "salary": "",
-   "description": "🚀\n **WE ARE HIRING \\| SAP BRIM Enterprise Solution Architect – SOM, CC, CI, FICA \\& RAR** \n\n\n\n\n**Remote with Travel** \n\n\n\n\n**🔹 Key Responsibilities** \n\n\n\n* Lead end\\-to\\-end SAP BRIM solution architecture and implementation.\n* Drive architecture and integration across SOM, CC, CI, FICA, and RAR.\n* Lead business workshops, Fit\\-to\\-Standard sessions, blueprinting, and solution design.\n* Design subscription\\-based, usage\\-based, prepaid, postpaid, and recurring billing models.\n* Architect end\\-to\\-end Quote\\-to\\-Cash and Revenue Recognition processes.\n* Govern integrations with SAP S/4HANA, FI/CO, SD, CPI, BTP, tax engines, and third\\-party applications.\n* Lead data migration, cutover, reconciliation, and go\\-live activities.\n* Provide technical leadership, architectural governance, and guidance to cross\\-functional teams.\n\n\n\n**🔹 Required Skills \\& Experience** \n\n\n\n* **Strong hands\\-on expertise in SAP BRIM.**\n* **Minimum 4–6 end\\-to\\-end SAP BRIM implementations.**\n* **Extensive experience across:**\n* **SAP Subscription Order Management (SOM)**\n* **SAP Convergent Charging (CC)**\n* **SAP Convergent Invoicing (CI)**\n* SAP Contract Accounts Receivable and Payable (FICA)\n* SAP Revenue Accounting and Reporting (RAR)\n* Strong understanding of subscription lifecycle management, charging, billing, invoicing, and contract accounting.\n* Expertise in IFRS 15 / ASC 606 revenue recognition.\n* Strong SAP S/4HANA integration and Quote\\-to\\-Cash process knowledge.\n\n\n\n**🔹 Preferred Qualifications** \n\n\n\n* Experience leading large\\-scale SAP BRIM transformation programs.\n\n\n\n 📩\n **Interested candidates:** \n Rahul.prakash@neerinfo.com",
-   "query": "SAP Hybris Billing",
-   "id": "57928f3ba50e8d18",
-   "region": "US",
-   "sources": [
-    "linkedin"
    ],
    "first_seen": "2026-12-09",
    "repost_count": 0
@@ -231,46 +258,6 @@
    "repost_count": 0
   },
   {
-   "title": "SAP BRIM Convergent Invoicing (CI) Consultant",
-   "company": "Deloitte",
-   "location": "Bengaluru, Karnataka, India",
-   "remote": false,
-   "posted_at": "",
-   "apply_url": "https://www.linkedin.com/jobs/view/4499313182",
-   "listing_url": "https://www.linkedin.com/jobs/view/4499313182",
-   "job_type": "fulltime",
-   "salary": "",
-   "description": "**Summary**\n**Position Summary**\n**Enterprise Performance**\n Our Enterprise Performance team is at the forefront of enterprise technology, working across finance, supply chain, and IT operations to support the delivery of holistic performance improvement and digital transformation. We support Deloitte client service teams of strategic advisors and architects, differentiated by our industry depth to help collaborate with leading insights providers and leverage your experience in strategy, process design, technology enablement, and operational services to enable the heart of business solutions\n   \n\n  \n\n**Position Summary:**\n**Level: SAP BRIM Convergent Invoicing Consultant**\n As an experienced Consultant at Deloitte Consulting, you will be responsible for individually delivering high\\-quality work products within due timelines. Need\\-basis you will be mentoring and/or directing junior team members/liaising with onsite/offshore teams to understand the functional requirements.\n   \n\n  \n\n**Work you’ll do:**\n As an SAP BRIM CI Consultant, you will develop programs across all RICEFW components and process areas, ensuring high\\-quality deliverables in line with our CMMI\\-certified standards. Responsibilities include reviewing functional specifications, preparing technical documentation, translating requirements into efficient code, and performing thorough technical and functional unit testing. You will be accountable for maintaining comprehensive documentation throughout the build phase and actively participating in review processes, including self and peer reviews.\n   \n\n  \n\n* Collaborate with functional teams for issue resolution\n* Track timesheets accurately\n* Use project management tools as trained\n* Capture minutes of meetings (MOM) during technical reviews\n* Demonstrate strong attention to detail and commitment to quality\n* Work effectively within structured, process\\-driven environments\n\n\n**The Team:**\n Deloitte’s SAP Service Line is among the world’s largest, with 8,000 global practitioners and over 1,700 SAP implementation projects completed. More than half our consultants have 10\\+ years of experience, and Deloitte has been an SAP Global Partner — Services since 1989\\. We offer a full range of SAP services, from business case development to deployment, supported by nine solution centers and proprietary accelerators that enhance project delivery. Our CMMI Level 5 and SAS 70\\-certified practice covers S4 Hana, BRIM, NetWeaver, BO, Development, BASIS \\& Infrastructure, and serves all functional areas and industry sectors.\n   \n\n  \n\n**Qualifications:**\n**Must have Skills:**\n* 4\\-6 years of hands\\-on Experience in SAP BRIM CI\n* Hands\\-on configuration of SAP Convergent Invoicing, including Billable Items, Billing Process, Invoicing Process and Invoice Document creation\n* Configure invoice grouping, aggregation, consolidation and splitting based on business requirements\n* Configure Billing Document and Invoice Document layout, output, and printing using Adobe Forms and Output Management.\n* Hands\\-on experience on E\\-invoicing.\n* Configure Dunning, Payment Processing, Clearing, Returns and Write\\-offs\n* Configure taxes, tax determination and integration with tax engines\n* Setting up Contract Accounts, Business Partners, Document Reversals, Credit/Debit Memos and Invoice Corrections\n* Handle Revenue Accounting and Posting, including integration with FI\\-GL\n* Integration experience with SAP CC, SOM, CM and FI\\-CA is required\n* Configure inbound Billable Item transfer from SAP CC, SOM and third\\-party systems\n* Understanding of the end\\-to\\-end BRIM Order\\-to\\-Cash flow for subscription and usage\\-based billing\n* Hands\\-on experience with BRF\\+ for derivations and rule definitions\n* Knowledge of SAP S/4HANA integration, including SAP Billing and Revenue Innovation Management on S/4HANA\n* Knowledge of Revenue Accounting and Reporting (RAR) integration is a plus\n\n\n**Good To Have Skills.**\n* SAP BRIM Certified.\n* Awareness of current industry trends and developments\n* Exposure to SAP Joule and AI tools like Claude, Copilot etc., including experience applying AI in day\\-to\\-day delivery activities.\n\n\n**Education:**\n* BE/B.Tech/M.C.A./M.Sc (CS) degree or equivalent from accredited university\n\n\n**Location:**\n* Bengaluru/Hyderabad/Pune/Chennai\n\n\n \\#EPOrganicNovFY27 \\#EPOrganicNovFY27SAP\n   \n\n  \n\n**Our purpose**\n Deloitte’s purpose is to make an impact that matters for our people, clients, and communities. At Deloitte, purpose is synonymous with how we work every day. It defines who we are. Our purpose comes through in our work with clients that enables impact and value in their organizations, as well as through our own investments, commitments, and actions across areas that help drive positive outcomes for our communities.\n   \n\n  \n\n**Our people and culture**\n Our inclusive culture empowers our people to be who they are, contribute their unique perspectives, and make a difference individually and collectively. It enables us to leverage different ways of thinking, ideas and perspectives, and bring more creativity and innovation to help solve our clients’ most complex challenges. This makes Deloitte one of the most rewarding places to work.\n   \n\n  \n\n**Professional development**\n At Deloitte, professionals have the opportunity to work with some of the best and discover what works best for them. Here, we prioritize professional growth, offering diverse learning and networking opportunities to help accelerate careers and enhance leadership skills. Our state\\-of\\-the\\-art DU: The Leadership Center in India, located in Hyderabad, represents a tangible symbol of our commitment to the holistic growth and development of our people. Explore DU: The Leadership Center in India .\n   \n\n  \n\n**Benefits To Help You Thrive**\n At Deloitte, we know that great people make a great organization. Our comprehensive rewards program helps us deliver a distinctly Deloitte experience that helps that empowers our professionals to thrive",
-   "query": "SAP BRIM",
-   "id": "470957d306677223",
-   "region": "India",
-   "sources": [
-    "linkedin"
-   ],
-   "first_seen": "2026-12-09",
-   "repost_count": 0
-  },
-  {
-   "title": "SAP BRIM Convergent Invoicing (CI) Consultant",
-   "company": "Deloitte",
-   "location": "Chennai, Tamil Nadu, India",
-   "remote": false,
-   "posted_at": "",
-   "apply_url": "https://www.linkedin.com/jobs/view/4499306458",
-   "listing_url": "https://www.linkedin.com/jobs/view/4499306458",
-   "job_type": "fulltime",
-   "salary": "",
-   "description": "**Summary**\n**Position Summary**\n**Enterprise Performance**\n Our Enterprise Performance team is at the forefront of enterprise technology, working across finance, supply chain, and IT operations to support the delivery of holistic performance improvement and digital transformation. We support Deloitte client service teams of strategic advisors and architects, differentiated by our industry depth to help collaborate with leading insights providers and leverage your experience in strategy, process design, technology enablement, and operational services to enable the heart of business solutions\n   \n\n  \n\n**Position Summary:**\n**Level: SAP BRIM Convergent Invoicing Consultant**\n As an experienced Consultant at Deloitte Consulting, you will be responsible for individually delivering high\\-quality work products within due timelines. Need\\-basis you will be mentoring and/or directing junior team members/liaising with onsite/offshore teams to understand the functional requirements.\n   \n\n  \n\n**Work you’ll do:**\n As an SAP BRIM CI Consultant, you will develop programs across all RICEFW components and process areas, ensuring high\\-quality deliverables in line with our CMMI\\-certified standards. Responsibilities include reviewing functional specifications, preparing technical documentation, translating requirements into efficient code, and performing thorough technical and functional unit testing. You will be accountable for maintaining comprehensive documentation throughout the build phase and actively participating in review processes, including self and peer reviews.\n   \n\n  \n\n* Collaborate with functional teams for issue resolution\n* Track timesheets accurately\n* Use project management tools as trained\n* Capture minutes of meetings (MOM) during technical reviews\n* Demonstrate strong attention to detail and commitment to quality\n* Work effectively within structured, process\\-driven environments\n\n\n**The Team:**\n Deloitte’s SAP Service Line is among the world’s largest, with 8,000 global practitioners and over 1,700 SAP implementation projects completed. More than half our consultants have 10\\+ years of experience, and Deloitte has been an SAP Global Partner — Services since 1989\\. We offer a full range of SAP services, from business case development to deployment, supported by nine solution centers and proprietary accelerators that enhance project delivery. Our CMMI Level 5 and SAS 70\\-certified practice covers S4 Hana, BRIM, NetWeaver, BO, Development, BASIS \\& Infrastructure, and serves all functional areas and industry sectors.\n   \n\n  \n\n**Qualifications:**\n**Must have Skills:**\n* 4\\-6 years of hands\\-on Experience in SAP BRIM CI\n* Hands\\-on configuration of SAP Convergent Invoicing, including Billable Items, Billing Process, Invoicing Process and Invoice Document creation\n* Configure invoice grouping, aggregation, consolidation and splitting based on business requirements\n* Configure Billing Document and Invoice Document layout, output, and printing using Adobe Forms and Output Management.\n* Hands\\-on experience on E\\-invoicing.\n* Configure Dunning, Payment Processing, Clearing, Returns and Write\\-offs\n* Configure taxes, tax determination and integration with tax engines\n* Setting up Contract Accounts, Business Partners, Document Reversals, Credit/Debit Memos and Invoice Corrections\n* Handle Revenue Accounting and Posting, including integration with FI\\-GL\n* Integration experience with SAP CC, SOM, CM and FI\\-CA is required\n* Configure inbound Billable Item transfer from SAP CC, SOM and third\\-party systems\n* Understanding of the end\\-to\\-end BRIM Order\\-to\\-Cash flow for subscription and usage\\-based billing\n* Hands\\-on experience with BRF\\+ for derivations and rule definitions\n* Knowledge of SAP S/4HANA integration, including SAP Billing and Revenue Innovation Management on S/4HANA\n* Knowledge of Revenue Accounting and Reporting (RAR) integration is a plus\n\n\n**Good To Have Skills.**\n* SAP BRIM Certified.\n* Awareness of current industry trends and developments\n* Exposure to SAP Joule and AI tools like Claude, Copilot etc., including experience applying AI in day\\-to\\-day delivery activities.\n\n\n**Education:**\n* BE/B.Tech/M.C.A./M.Sc (CS) degree or equivalent from accredited university\n\n\n**Location:**\n* Bengaluru/Hyderabad/Pune/Chennai\n\n\n \\#EPOrganicNovFY27 \\#EPOrganicNovFY27SAP\n   \n\n  \n\n**Our purpose**\n Deloitte’s purpose is to make an impact that matters for our people, clients, and communities. At Deloitte, purpose is synonymous with how we work every day. It defines who we are. Our purpose comes through in our work with clients that enables impact and value in their organizations, as well as through our own investments, commitments, and actions across areas that help drive positive outcomes for our communities.\n   \n\n  \n\n**Our people and culture**\n Our inclusive culture empowers our people to be who they are, contribute their unique perspectives, and make a difference individually and collectively. It enables us to leverage different ways of thinking, ideas and perspectives, and bring more creativity and innovation to help solve our clients’ most complex challenges. This makes Deloitte one of the most rewarding places to work.\n   \n\n  \n\n**Professional development**\n At Deloitte, professionals have the opportunity to work with some of the best and discover what works best for them. Here, we prioritize professional growth, offering diverse learning and networking opportunities to help accelerate careers and enhance leadership skills. Our state\\-of\\-the\\-art DU: The Leadership Center in India, located in Hyderabad, represents a tangible symbol of our commitment to the holistic growth and development of our people. Explore DU: The Leadership Center in India .\n   \n\n  \n\n**Benefits To Help You Thrive**\n At Deloitte, we know that great people make a great organization. Our comprehensive rewards program helps us deliver a distinctly Deloitte experience that helps that empowers our professionals to thrive",
-   "query": "SAP Convergent Invoicing",
-   "id": "3bd65571bc90c9a8",
-   "region": "India",
-   "sources": [
-    "linkedin"
-   ],
-   "first_seen": "2026-12-09",
-   "repost_count": 0
-  },
-  {
    "title": "Associate Director | SAP SD | Delhi | SAP | DSA Consumer & TMT",
    "company": "Deloitte",
    "location": "DL, IN",
@@ -291,26 +278,6 @@
    "repost_count": 0
   },
   {
-   "title": "Senior SAP Consultant",
-   "company": "Comtech Global, Inc",
-   "location": "Harrisburg, PA",
-   "remote": true,
-   "posted_at": "2026-12-07",
-   "apply_url": "https://www.linkedin.com/jobs/view/4499426105",
-   "listing_url": "https://www.linkedin.com/jobs/view/4499426105",
-   "job_type": "contract",
-   "salary": "",
-   "description": "**Job Description:** \n\n\n\n\n**\\*Remote Position w/ occasional travel\\*** \n\n\n\n\n  \n\n\n\n\n\n**Description of Duties** \n\n\n\n\n**SDLC \\& Quality Governance** \n\n\n\n\n**• Follow PA Turnpike’s SDLC processes to ensure timely delivery, high\\-quality output, and cost efficiency.** \n\n\n\n\n**• Participate in design reviews, provide feedback, and translate functional/technical specifications into test requirements.** \n\n\n\n\n**• Develop comprehensive test strategies, plans, test cases, and scripts; map test cases to requirements in Azure DevOps (ADO).** \n\n\n\n\n**Test Planning \\& Execution** \n\n\n\n\n**• Lead and execute testing across:** \n\n\n\n\n**o SAP BRIM components (Convergent Charging, Convergent Invoicing, FI\\-CA, Subscription Billing).** \n\n\n\n\n**o Functional, Integration, Regression, and End\\-to\\-End scenarios.** \n\n\n\n\n**o Data migration and financial reconciliation validation.** \n\n\n\n\n**o API, interface, and middleware integrations (e.g., SAP PO/CPI, ADO pipelines, CRM connectors).** \n\n\n\n\n**o IVR, backend, hardware, and user acceptance (UAT) testing, including tolling\\-specific field devices (card readers, tag scanners).** \n\n\n\n\n**• Validate BRIM billing processes, charges, pricing configurations, payment flows, and revenue accounting.** \n\n\n\n\n**Defect Management \\& Reporting** \n\n\n\n\n**• Assess and document risk factors for defects, provide transparent recommendations before production releases.** \n\n\n\n\n**• Monitor QA execution, defect tracking, root\\-cause analysis, and quality metrics.** \n\n\n\n\n**• Prepare and maintain dashboards, reports, and queries in Azure DevOps.** \n\n\n\n\n**General Responsibilities** \n\n\n\n\n**• Support UBOS SIT, UAT, PI cycles, Showbacks, Go\\-Live, and Hypercare phases.** \n\n\n\n\n**• Maintain strong working relationships across IT, business, and vendor partners.** \n\n\n\n\n**• Work independently, manage workload effectively, and adhere to PA Turnpike policies, procedures, and reporting guidelines.** \n\n\n\n\n**• Fully document all created work associated with this position, including technical and functional designs and diagrams, test plans, test scripts, impact analysis reports, lessons learned, best practices for others to follow, plus any other documentation as required by the PA Turnpike. This documentation shall follow the format and / or templates as instructed by the PA Turnpike.** \n\n\n\n\n**• Develop and maintain a productive working relationship with technology staff, business owners, project sponsors, vendors, and key clients.** \n\n\n\n\n**• Lead and participate in project team activities for system work efforts related to enterprise systems.** \n\n\n\n\n**• Adhere to and follow all The PA Turnpike standards, policies, and procedures.** \n\n\n\n\n**• Perform tasks and other duties as related to this position and role and assigned by the PA Turnpike.** \n\n\n\n\n**Required Skills \\& Experience** \n\n\n\n\n**• 8\\+ years of Quality Assurance experience, with deep expertise in enterprise application testing.** \n\n\n\n\n**• 2\\+ years hands\\-on experience with SAP BRIM, including testing across billing, invoicing, payment processing, and FI\\-CA.** \n\n\n\n\n**• 2\\+ years of Dynamics CE application testing (preferred by PA Turnpike).** \n\n\n\n\n**• Experience with:** \n\n\n\n\n**o End\\-to\\-end testing, integration testing, regression testing, and data migration.** \n\n\n\n\n**o API testing, backend validation, SQL queries, ETL/Interface testing.** \n\n\n\n\n**o Testing internal applications (CSR), web applications, ERP systems, banking/financial systems, and tolling domain applications.** \n\n\n\n\n**o Azure DevOps test/requirements management.** \n\n\n\n\n**• Proficiency with Microsoft Office 365 and Azure DevOps Testing modules.** \n\n\n\n\n**Education \\& Certifications** \n\n\n\n\n**• Bachelor’s degree in business management, information systems, or related field.** \n\n\n\n\n**• Relevant QA, SAP, or ITIL certifications are beneficial.**",
-   "query": "SAP Convergent Invoicing",
-   "id": "5c50e5a3eb325da9",
-   "region": "US",
-   "sources": [
-    "linkedin"
-   ],
-   "first_seen": "2026-12-09",
-   "repost_count": 0
-  },
-  {
    "title": "SAP S/4HANA Finance Consultant - FI Integration & Reconciliation",
    "company": "BearingPoint",
    "location": "KA, IN",
@@ -326,26 +293,6 @@
    "region": "India",
    "sources": [
     "indeed"
-   ],
-   "first_seen": "2026-12-09",
-   "repost_count": 0
-  },
-  {
-   "title": "SAP S/4HANA Finance Consultant - FI Integration & Reconciliation",
-   "company": "BearingPoint",
-   "location": "Bengaluru, Karnataka, India",
-   "remote": false,
-   "posted_at": "",
-   "apply_url": "https://www.linkedin.com/jobs/view/4497472404",
-   "listing_url": "https://www.linkedin.com/jobs/view/4497472404",
-   "job_type": "fulltime",
-   "salary": "",
-   "description": "Our\n **Consulting** \n team at BearingPoint is dedicated to optimizing client business operations through advanced ERP and CRM systems. With deep expertise in SAP across various domains like finance, logistics, data, and technology, we streamline processes and enhance decision\\-making efficiency. Our proficiency in Salesforce helps us improve customer relationships with innovative strategies. We leverage data tools like PowerBI for insightful analytics and excel in Microsoft cloud technologies, particularly Azure, to provide secure and scalable solutions. Additionally, our team develops integrated mobile front\\-end and back\\-end applications, ensuring user\\-friendly mobile access to ERP and CRM systems.\n   \n\n  \n\n BearingPoint's consulting services are designed to deliver tailored solutions that meet the unique needs of each client, driving growth and operational excellence. We pride ourselves on our client\\-centric approach, focusing on delivering measurable results and sustainable improvements.\n   \n\n  \n\n**Location: Bangalore / Hybrid**\n Deliver the Finance core of a large S/4HANA transformation: FI configuration and the General Ledger side of the integration with billing (SD/FI\\-AR, BRIM/FI\\-CA), procurement and master data, plus reconciliation, migration validation and testing.\n   \n\n  \n\n**Key responsibilities:**\n* Configure the S/4HANA FI core: General Ledger, posting logic, organisational structures and account determination for incoming sub\\-ledger postings\n* Specify and test the receiving side of the integration of billing (BRIM/FI\\-CA, SD/FI\\-AR) and procurement (MM) postings in the General Ledger\n* Prepare functional specifications and mapping rules\n* Support finance data migration, validation and reconciliation at General Ledger level\n* Execute functional and integration tests, analyse defects\n* Support fit\\-to\\-standard workshops and template rollouts to further entities\n\n\n**Must\\-have skills \\& experience:**\n* 5\\+ years SAP FI consulting with hands\\-on S/4HANA configuration\n* General Ledger, account determination and reconciliation\n* Integration experience with at least one of SD/FI\\-AR, FI\\-CA/BRIM or MM\n* Data migration and validation\n* Functional specification and testing\n* Very good English\n\n\n**Nice\\-to\\-have:**\n* Universal Journal and Business Partner / CVI\n* SAP Migration Cockpit\n* High\\-volume billing integration\n* FI\\-AP/AR depth\n\n\n**What we offer:**\n* Learning\\-oriented organization with a people development focus\n* Attractive compensation package:\n* Fixed salary compensation along with Yearly Evaluation and performance\\-related bonus scheme\n* Benefits buffet\n* Extended annual leave\n* Complete training \\& certification curricula available\n* E\\-Learning System\n\n\n**For more information, please visit:** \n www.linkedin.com/company/bearingpoint\n   \n\n  \n\n**About BearingPoint**\n BearingPoint is an independent management and technology consultancy with European roots and a global reach. The company operates in three business units: Consulting, Products, and Capital. Consulting covers the advisory business with a clear focus on selected business areas. Products provides IP\\-driven digital assets and managed services for business\\-critical processes. Capital delivers M\\&A and transaction services.\n   \n\n  \n\n BearingPoint’s clients include many of the world’s leading companies and organizations. The firm has a global consulting network with more than 10,000 people and supports clients in over 70 countries, engaging with them to achieve measurable and sustainable success.\n   \n\n  \n\n*BearingPoint is a certified B Corporation, meeting* \n high standards of social and environmental impact.\n   \n\n  \n\n*In India, BearingPoint currently* \n operates with one office situated in Bengaluru. We work closely with all BearingPoint entities and offer technology and management consulting services with a human touch to both local and international top clients. We also enable our Products unit with development and Platform services SAP.\n   \n\n  \n\n*Our team in India allows us to* \n leverage work with clients who have extensive operations and affiliations in various European countries, in the US, and across Asia.\n   \n\n  \n\n*Together with our colleagues from Romania, the Czech Republic, and Portugal, we are part of BearingPoint’s Cross\\-Shore Enablement Hub (CSH) which offers a wide range of Consulting and Products* \n expertise.",
-   "query": "SAP FICA",
-   "id": "ff6fdc2c4cba1cf4",
-   "region": "India",
-   "sources": [
-    "linkedin"
    ],
    "first_seen": "2026-12-09",
    "repost_count": 0
@@ -391,26 +338,6 @@
    "repost_count": 0
   },
   {
-   "title": "SAP FI-CA Functional Consultant - Contract Accounts & Receivables",
-   "company": "BearingPoint",
-   "location": "Bengaluru, Karnataka, India",
-   "remote": false,
-   "posted_at": "",
-   "apply_url": "https://www.linkedin.com/jobs/view/4497437286",
-   "listing_url": "https://www.linkedin.com/jobs/view/4497437286",
-   "job_type": "contract",
-   "salary": "",
-   "description": "Our\n **Consulting** \n team at BearingPoint is dedicated to optimizing client business operations through advanced ERP and CRM systems. With deep expertise in SAP across various domains like finance, logistics, data, and technology, we streamline processes and enhance decision\\-making efficiency. Our proficiency in Salesforce helps us improve customer relationships with innovative strategies. We leverage data tools like PowerBI for insightful analytics and excel in Microsoft cloud technologies, particularly Azure, to provide secure and scalable solutions. Additionally, our team develops integrated mobile front\\-end and back\\-end applications, ensuring user\\-friendly mobile access to ERP and CRM systems.\n   \n\n  \n\n BearingPoint's consulting services are designed to deliver tailored solutions that meet the unique needs of each client, driving growth and operational excellence. We pride ourselves on our client\\-centric approach, focusing on delivering measurable results and sustainable improvements.\n   \n\n  \n\n**Primary Functions and Tasks:**\n* Configure Contract Accounts Receivable and Payable, posting areas and FI\\-CA\\-specific account determination\n* Design Business Partner and Contract Account integration\n* Configure payments, clearing, dunning, returns and collection processes\n* Define mass activities, sub\\-ledger reconciliation and the transfer of postings to the General Ledger (aligned with the Finance team)\n* Prepare functional specifications for enhancements, interfaces and forms\n* Support migration, data validation, testing and cutover\n* Analyse defects and performance issues\n* Act as senior counterpart to the FI\\-CA lead and guide BRIM / FI\\-CA consultants\n\n\n**We are looking for:**\n* 7\\+ years hands\\-on SAP FI\\-CA configuration and delivery\n* Contract Account, posting area, payment, clearing, dunning and returns\n* Mass activities and high\\-volume processing\n* Integration with SAP BRIM / Convergent Invoicing and S/4HANA Finance\n* Functional specification, migration, testing and reconciliation\n* Experience guiding consultants in distributed teams\n* Very good English\n\n\n**Nice to have:**\n* Collections and Disbursements\n* SAP Convergent Charging\n* Tax, invoicing or correspondence\n* Performance tuning of mass runs\n* BRFplus or ABAP enhancement understanding\n* Utilities, logistics, telco or service billing\n\n\n**What we offer:**\n* Learning\\-oriented organization with a people development focus\n* Attractive compensation package:\n* Fixed salary compensation along with Yearly Evaluation and performance\\-related bonus scheme\n* Benefits buffet\n* Extended annual leave\n* Complete training \\& certification curricula available\n* E\\-Learning System\n\n\n**For more information, please visit:** \n www.linkedin.com/company/bearingpoint\n   \n\n  \n\n**About BearingPoint**\n BearingPoint is an independent management and technology consultancy with European roots and a global reach. The company operates in three business units: Consulting, Products, and Capital. Consulting covers the advisory business with a clear focus on selected business areas. Products provides IP\\-driven digital assets and managed services for business\\-critical processes. Capital delivers M\\&A and transaction services.\n   \n\n  \n\n BearingPoint’s clients include many of the world’s leading companies and organizations. The firm has a global consulting network with more than 10,000 people and supports clients in over 70 countries, engaging with them to achieve measurable and sustainable success.\n   \n\n  \n\n*BearingPoint is a certified B Corporation, meeting* \n high standards of social and environmental impact.\n   \n\n  \n\n*In India, BearingPoint currently* \n operates with one office situated in Bengaluru. We work closely with all BearingPoint entities and offer technology and management consulting services with a human touch to both local and international top clients. We also enable our Products unit with development and Platform services SAP.\n   \n\n  \n\n*Our team in India allows us to* \n leverage work with clients who have extensive operations and affiliations in various European countries, in the US, and across Asia.\n   \n\n  \n\n*Together with our colleagues from Romania, the Czech Republic, and Portugal, we are part of BearingPoint’s Cross\\-Shore Enablement Hub (CSH) which offers a wide range of Consulting and Products* \n expertise.",
-   "query": "SAP BRIM",
-   "id": "99812e1888e1dd68",
-   "region": "India",
-   "sources": [
-    "linkedin"
-   ],
-   "first_seen": "2026-12-09",
-   "repost_count": 0
-  },
-  {
    "title": "SAP BTP Functional Consultant - Billing Processes, Microservices & Business Rules",
    "company": "BearingPoint",
    "location": "KA, IN",
@@ -435,13 +362,13 @@
    "company": "BearingPoint",
    "location": "Bengaluru, Karnataka, India",
    "remote": false,
-   "posted_at": "",
+   "posted_at": "2026-12-08",
    "apply_url": "https://www.linkedin.com/jobs/view/4497436288",
    "listing_url": "https://www.linkedin.com/jobs/view/4497436288",
    "job_type": "fulltime",
    "salary": "",
    "description": "Our\n **Consulting** \n team at BearingPoint is dedicated to optimizing client business operations through advanced ERP and CRM systems. With deep expertise in SAP across various domains like finance, logistics, data, and technology, we streamline processes and enhance decision\\-making efficiency. Our proficiency in Salesforce helps us improve customer relationships with innovative strategies. We leverage data tools like PowerBI for insightful analytics and excel in Microsoft cloud technologies, particularly Azure, to provide secure and scalable solutions. Additionally, our team develops integrated mobile front\\-end and back\\-end applications, ensuring user\\-friendly mobile access to ERP and CRM systems.\n   \n\n  \n\n BearingPoint's consulting services are designed to deliver tailored solutions that meet the unique needs of each client, driving growth and operational excellence. We pride ourselves on our client\\-centric approach, focusing on delivering measurable results and sustainable improvements.\n   \n\n  \n\n As a SAP BTP Functional Consultant you will be responsible to translate billing and upstream\\-process requirements into functional specifications for a custom\\-built, cloud\\-native billing platform on SAP BTP \\- business objects, business rules, APIs and events \\- and safeguard functional quality through testing in close collaboration with the development team.\n   \n\n  \n\n**Primary Functions and Tasks:**\n* Analyse billing\\-preparation and upstream process requirements in design workshops\n* Model business objects, attributes, lifecycle states and business rules\n* Write functional specifications and user stories for CAP services, APIs and events incl. acceptance criteria\n* Refine backlog items with solution architects and developers\n* Prepare and execute functional and integration tests, analyse defects\n* Align interfaces to SAP BRIM, FI\\-CA, SD and master data with neighboring teams\n* Manager position: coordinate a team of functional consultants and act as counterpart to the solution architecture\n\n\n**We are looking for:**\n* 5\\+ years of functional SAP consulting in complex transformations\n* Requirements engineering and functional specification for custom\\-built or platform\\-based solutions (not customizing only)\n* Business\\-object, process and data modelling\n* Understanding of SAP BTP / CAP concepts, REST/OData APIs and event\\-driven processing\n* Ability to define testable acceptance criteria at API and event level\n* Functional and integration testing, defect management\n* Very good English\n\n\n**Nice to have:**\n* Billing, BRIM or FI\\-CA process knowledge\n* SAP Event Mesh / Advanced Event Mesh\n* High\\-volume transaction processing (e.g. logistics, telco, utilities)\n* Basic Node.js / CAP reading skills\n* Team\\-lead experience (for the Manager position)\n\n\n**What we offer:**\n* Learning\\-oriented organization with a people development focus\n* Attractive compensation package:\n* Fixed salary compensation along with Yearly Evaluation and performance\\-related bonus scheme\n* Benefits buffet\n* Extended annual leave\n* Complete training \\& certification curricula available\n* E\\-Learning System\n\n\n**For more information, please visit:** \n www.linkedin.com/company/bearingpoint\n   \n\n  \n\n**About BearingPoint**\n BearingPoint is an independent management and technology consultancy with European roots and a global reach. The company operates in three business units: Consulting, Products, and Capital. Consulting covers the advisory business with a clear focus on selected business areas. Products provides IP\\-driven digital assets and managed services for business\\-critical processes. Capital delivers M\\&A and transaction services.\n   \n\n  \n\n BearingPoint’s clients include many of the world’s leading companies and organizations. The firm has a global consulting network with more than 10,000 people and supports clients in over 70 countries, engaging with them to achieve measurable and sustainable success.\n   \n\n  \n\n*BearingPoint is a certified B Corporation, meeting* \n high standards of social and environmental impact.\n   \n\n  \n\n*In India, BearingPoint currently* \n operates with one office situated in Bengaluru. We work closely with all BearingPoint entities and offer technology and management consulting services with a human touch to both local and international top clients. We also enable our Products unit with development and Platform services SAP.\n   \n\n  \n\n*Our team in India allows us to* \n leverage work with clients who have extensive operations and affiliations in various European countries, in the US, and across Asia.\n   \n\n  \n\n*Together with our colleagues from Romania, the Czech Republic, and Portugal, we are part of BearingPoint’s Cross\\-Shore Enablement Hub (CSH) which offers a wide range of Consulting and Products* \n expertise.",
-   "query": "SAP BRIM",
+   "query": "SAP Hybris Billing",
    "id": "54f6f67bb6f27667",
    "region": "India",
    "sources": [
@@ -475,12 +402,12 @@
    "company": "BearingPoint",
    "location": "Bengaluru, Karnataka, India",
    "remote": false,
-   "posted_at": "",
+   "posted_at": "2026-12-08",
    "apply_url": "https://www.linkedin.com/jobs/view/4497447000",
    "listing_url": "https://www.linkedin.com/jobs/view/4497447000",
-   "job_type": "contract",
+   "job_type": "",
    "salary": "",
-   "description": "Our\n **Consulting** \n team at BearingPoint is dedicated to optimizing client business operations through advanced ERP and CRM systems. With deep expertise in SAP across various domains like finance, logistics, data, and technology, we streamline processes and enhance decision\\-making efficiency. Our proficiency in Salesforce helps us improve customer relationships with innovative strategies. We leverage data tools like PowerBI for insightful analytics and excel in Microsoft cloud technologies, particularly Azure, to provide secure and scalable solutions. Additionally, our team develops integrated mobile front\\-end and back\\-end applications, ensuring user\\-friendly mobile access to ERP and CRM systems.\n   \n\n  \n\n BearingPoint's consulting services are designed to deliver tailored solutions that meet the unique needs of each client, driving growth and operational excellence. We pride ourselves on our client\\-centric approach, focusing on delivering measurable results and sustainable improvements.\n   \n\n  \n\n**Design, configure and test the SAP BRIM billing chain in S/4HANA \\- from rating in Convergent Charging through billable items to invoicing in Convergent Invoicing \\- for a high\\-volume, event\\-based billing platform, in close cooperation with the FI\\-CA team.**\n**Primary Functions and Tasks:**\n* Configure rating in Convergent Charging: charge plans, price plans, rate tables and pricing logic for event\\-based, high\\-volume scenarios\n* Support re\\-rating, controlled charge adjustments and the handling of rating exceptions\n* Define the inbound integration of consumption items and billable items from upstream platforms into Convergent Charging and Convergent Invoicing\n* Configure Convergent Invoicing: billable\\-item classes, billing, invoicing and invoice output\n* Contribute to the FI\\-CA integration of invoicing results (contract accounts, posting and accounting transfer) together with the FI\\-CA team\n* Prepare functional specifications for RICEFW objects (enhancements, forms, interfaces) and hand them over to development\n* Support data migration, unit, integration and user\\-acceptance testing\n* Analyse defects and support resolution\n* Support template rollouts to further countries or units\n\n\n**We are looking for:**\n* 5\\+ years SAP BRIM experience, incl. at least one full\\-cycle implementation\n* Hands\\-on configuration of Convergent Charging (charge plans, price plans, rating) and Convergent Invoicing (billable items, invoicing) \\- deep expertise in at least one, solid working knowledge of the other\n* Understanding of the billable\\-item process and its integration with FI\\-CA\n* Experience with event\\-based or high\\-volume billing\n* Functional specification and testing\n* Very good English\n\n\n**Nice to have:**\n* Hands\\-on FI\\-CA experience (contract accounts, posting, clearing, dunning)\n* Subscription Order Management\n* Rating of transaction\\- or shipment\\-based products (logistics, telco, utilities)\n* Mass processing and performance tuning\n* Migration and cutover experience\n* Integration of BRIM with SD and SAP BTP\n\n\n**What we offer:**\n* Learning\\-oriented organization with a people development focus\n* Attractive compensation package:\n* Fixed salary compensation along with Yearly Evaluation and performance\\-related bonus scheme\n* Benefits buffet\n* Extended annual leave\n* Complete training \\& certification curricula available\n* E\\-Learning System\n\n\n**For more information, please visit:** \n www.linkedin.com/company/bearingpoint\n   \n\n  \n\n**About BearingPoint**\n BearingPoint is an independent management and technology consultancy with European roots and a global reach. The company operates in three business units: Consulting, Products, and Capital. Consulting covers the advisory business with a clear focus on selected business areas. Products provides IP\\-driven digital assets and managed services for business\\-critical processes. Capital delivers M\\&A and transaction services.\n   \n\n  \n\n BearingPoint’s clients include many of the world’s leading companies and organizations. The firm has a global consulting network with more than 10,000 people and supports clients in over 70 countries, engaging with them to achieve measurable and sustainable success.\n   \n\n  \n\n*BearingPoint is a certified B Corporation, meeting* \n high standards of social and environmental impact.\n   \n\n  \n\n*In India, BearingPoint currently* \n operates with one office situated in Bengaluru. We work closely with all BearingPoint entities and offer technology and management consulting services with a human touch to both local and international top clients. We also enable our Products unit with development and Platform services SAP.\n   \n\n  \n\n*Our team in India allows us to* \n leverage work with clients who have extensive operations and affiliations in various European countries, in the US, and across Asia.\n   \n\n  \n\n*Together with our colleagues from Romania, the Czech Republic, and Portugal, we are part of BearingPoint’s Cross\\-Shore Enablement Hub (CSH) which offers a wide range of Consulting and Products* \n expertise.",
+   "description": "",
    "query": "SAP BRIM",
    "id": "dd7a56d1746bdd61",
    "region": "India",
@@ -491,43 +418,7 @@
    "repost_count": 0
   }
  ],
- "expired": [
-  {
-   "id": "1c2ecdb3f2581ddd",
-   "company": "FyerX",
-   "title": "SAP ISU FICA Consultant",
-   "location": "Remote, IN",
-   "gone": "2026-12-09"
-  },
-  {
-   "id": "82ebf3a93a7c619e",
-   "company": "FyerX",
-   "title": "SAP IS-U ABAP Developer (3–5 Years) – Pune",
-   "location": "MH, IN",
-   "gone": "2026-12-09"
-  },
-  {
-   "id": "fdffa4d3051986c6",
-   "company": "Infosys",
-   "title": "SAP FICA Enterprise Application Consultant",
-   "location": "US",
-   "gone": "2026-12-09"
-  },
-  {
-   "id": "e9af19c6097cab78",
-   "company": "HCLTech",
-   "title": "SAP FICO Lead Consultant",
-   "location": "IN",
-   "gone": "2026-12-09"
-  },
-  {
-   "id": "80ebc3ad41bad9dd",
-   "company": "HCLTech",
-   "title": "SAP FICO Product Specialist",
-   "location": "IN",
-   "gone": "2026-12-09"
-  }
- ],
+ "expired": [],
  "reposts": [
   {
    "id": "823f524a0d1fb5f0",
@@ -953,7 +844,7 @@
    "id": "215a175374379ca3",
    "company": "Data-Core Systems Inc.",
    "title": "SAP BRIM Developer (SOM, CI, CC, FICA)",
-   "reposts": 1
+   "reposts": 2
   },
   {
    "id": "5eae4621c3f47c67",
@@ -965,7 +856,7 @@
    "id": "ad9ebb5d2c3fb144",
    "company": "Avangrid",
    "title": "Sr Manager - SAP Billing & FICA",
-   "reposts": 2
+   "reposts": 3
   },
   {
    "id": "660604f567309f89",
