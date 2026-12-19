@@ -3423,8 +3423,8 @@
 "title": "SAP - IS-U Billing Manager - Consulting - Location OPEN",
 "location": "Multiple (3): Chicago, IL, US, Wichita, KS, Tallahassee, FL",
 "url": "https://careers.ey.com/ey/job/Chicago-SAP-IS-U-Billing-Manager-Consulting-Location-OPEN-IL-60606/1448594633/",
-"last_seen": "2026-12-02",
-"reposts": 2
+"last_seen": "2026-12-19",
+"reposts": 3
 },
 "69cd907dd0bd334f": {
 "first_seen": "2026-10-17",
@@ -4403,7 +4403,8 @@
 "location": "Multiple (5): KA, IN, Pune Division, Maharashtra, India, Bengaluru, Karnataka, India, Chennai, Tamil Nadu, India …",
 "url": "https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-FY27-Consulting-EP-SAP-BRIM-Consultant/351238",
 "last_seen": "2026-12-19",
-"reposts": 2
+"reposts": 2,
+"gone": "2026-12-19"
 },
 "7a49fde4ad354f0c": {
 "first_seen": "2026-11-04",
@@ -6382,6 +6383,38 @@
 "title": "SAP Senior Manager Architect",
 "location": "Rochester, New York Metropolitan Area",
 "url": "https://www.linkedin.com/jobs/view/4503034139",
+"last_seen": "2026-12-19"
+},
+"992847937437b249": {
+"first_seen": "2026-12-19",
+"company": "ZettaMine Labs Pvt. Ltd.",
+"title": "[R2WE0L78] SAP FICA",
+"location": "Bengaluru, Karnataka, India",
+"url": "https://www.linkedin.com/jobs/view/4501688518",
+"last_seen": "2026-12-19"
+},
+"90062af6b92c73cd": {
+"first_seen": "2026-12-19",
+"company": "Deloitte",
+"title": "SAP BRIM Consultant",
+"location": "Bengaluru, Karnataka, India",
+"url": "https://www.linkedin.com/jobs/view/4486013788",
+"last_seen": "2026-12-19"
+},
+"b632bccb28fa9c5f": {
+"first_seen": "2026-12-19",
+"company": "PwC Acceleration Center India",
+"title": "SAP PMO - Senior Associate",
+"location": "Bengaluru East, Karnataka, India",
+"url": "https://www.linkedin.com/jobs/view/4501151903",
+"last_seen": "2026-12-19"
+},
+"81cb71ecf5b1e024": {
+"first_seen": "2026-12-19",
+"company": "Deloitte",
+"title": "SAP RAR Consultant",
+"location": "",
+"url": "https://www.linkedin.com/jobs/view/4504340555",
 "last_seen": "2026-12-19"
 }
 }
