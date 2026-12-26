@@ -1,73 +1,53 @@
 {
- "generated_at": "2026-12-25T01:01:53+00:00",
+ "generated_at": "2026-12-26T00:51:24+00:00",
  "window_days": 4,
  "counts": {
-  "raw": 415,
-  "relevant": 29,
-  "new_today": 5,
-  "emitted": 20,
+  "raw": 408,
+  "relevant": 25,
+  "new_today": 2,
+  "emitted": 14,
   "expired_today": 0,
   "liveness_checked": 60
  },
  "jobs": [
   {
-   "title": "SAP - IS-U Billing Manager - Consulting - Location OPEN",
-   "company": "EY",
-   "location": "Boca Raton, FL",
-   "remote": false,
-   "posted_at": "2026-12-21",
-   "apply_url": "https://www.linkedin.com/jobs/view/4477708329",
-   "listing_url": "https://www.linkedin.com/jobs/view/4477708329",
-   "job_type": "fulltime",
-   "salary": "",
-   "description": "Location: Anywhere in Country\n   \n\n  \n\n At EY, we’re all in to shape your future with confidence.\n   \n\n  \n\n We’ll help you succeed in a globally connected powerhouse of diverse teams and take your career wherever you want it to go. Join EY and help to build a better working world.\n   \n\n  \n\n**The opportunity**\n EY helps utilities organizations transform their operations through innovative SAP solutions that improve efficiency, enhance customer experiences, and support regulatory compliance. We work with clients across the utility value chain, helping them navigate complex business and technology transformations from strategy through execution.\n   \n\n  \n\n We are seeking an SAP IS\\-U Billing Functional Manager to lead the end\\-to\\-end design and delivery of SAP IS\\-U Billing and Invoicing solutions. In this role, you will own the Billing workstream, define the functional approach, translate complex rate, tariff, regulatory, and business requirements into scalable solutions, and ensure alignment across the broader meter\\-to\\-cash process. You will lead functional teams and collaborate with business, technical, and program stakeholders to drive solution quality, integration, testing, deployment, and operational readiness.\n   \n\n  \n\n**Your Key Responsibilities**\n As a Manager in Technology Analysis, you will lead SAP IS\\-U Billing workstreams within complex utility transformation programs, providing functional leadership from solution design through deployment and stabilization. Your responsibilities will include:\n   \n\n  \n\n* Owning the SAP IS\\-U Billing and Invoicing workstream, including scope, solution decisions, delivery plans, quality, risks, and outcomes from design through deployment and post\\-go\\-live stabilization.\n* Defining the target functional design for Billing and Invoicing, including rate and tariff structures, billing schemas, billing controls, exception management, and high\\-volume processing requirements.\n* Leading requirements gathering, fit\\-gap assessments, solution workshops, and design governance to translate business, regulatory, and market requirements into scalable and maintainable SAP IS\\-U solutions.\n* Driving end\\-to\\-end integration across Billing and related SAP IS\\-U capabilities, including Device Management, Energy Data Management (EDM), FI\\-CA, Customer Service, Retail Choice, meter\\-to\\-cash processes, bill print, and reporting.\n* Leading the design and delivery of complex billing scenarios, including time\\-of\\-use and interval\\-based billing, rebilling, billing exceptions, invoicing, and financial reconciliation.\n* Developing and overseeing functional specifications, solution documentation, configuration standards, and design decisions to ensure consistency and quality across the workstream.\n* Leading and coaching functional team members, reviewing key deliverables, establishing clear ownership, and driving timely resolution of functional and cross\\-workstream issues.\n* Overseeing testing and defect resolution for rates, tariffs, billing cycles, high\\-volume billing runs, invoicing, rebilling, and downstream financial impacts.\n* Managing workstream scope, estimates, dependencies, risks, stakeholder decisions, and escalations while clearly communicating impacts to customer operations, revenue, schedule, and solution quality.\n* Leading cutover planning and billing\\-cycle transition activities, including operational procedures, training, production readiness, support handoff, and post\\-go\\-live stabilization.\n* Building trusted relationships with client stakeholders and providing functional guidance on SAP IS\\-U Billing capabilities, solution decisions, and transformation priorities.\n\n\n**Skills And Attributes For Success**\n To thrive in this role, you will need a blend of technical and interpersonal skills. Your ability to build relationships and communicate effectively will be crucial in delivering exceptional client service.\n   \n\n  \n\n* Deep functional knowledge of SAP IS\\-U Billing and Invoicing and the broader utility meter\\-to\\-cash process.\n* Strong understanding of utility rates, tariffs, billing cycles, exceptions, consumption\\-based billing, and financial impacts.\n* Ability to translate complex business and regulatory requirements into scalable SAP IS\\-U functional designs.\n* Proven ability to lead complex SAP transformation initiatives and client\\-facing engagements.\n* Strong analytical, problem\\-solving, facilitation, and decision\\-making skills.\n* Ability to lead cross\\-functional teams and manage dependencies across business, functional, technical, and integration workstreams.\n* Strong written and verbal communication skills, with the ability to communicate complex solution decisions to both business and technology stakeholders.\n\n\n**To qualify for the role, you must have**\n* A bachelor’s degree.\n* Typically, no less than 4 to 6 years of SAP IS\\-U or SAP Utilities experience, including substantial hands\\-on experience with SAP IS\\-U Billing and Invoicing and 3\\+ years leading a functional workstream or team.\n* Proven experience owning SAP IS\\-U Billing and Invoicing solution design and delivery through implementation, testing, deployment, and stabilization.\n* Experience with time\\-of\\-use and/or interval\\-based billing and integration with Energy Data Management (EDM).\n* Experience integrating Billing with related SAP IS\\-U capabilities, such as Device Management, FI\\-CA, Customer Service, meter\\-to\\-cash processes, and bill print.\n* Experience leading requirements gathering, solution workshops, functional design, testing, defect resolution, cutover, and operational readiness activities.\n* Experience leading cross\\-functional teams, managing dependencies and risks, and driving decisions with business and technology stakeholders.\n* Strong leadership, communication, planning, and stakeholder\\-management skills.\n* Ability to balance business outcomes, solution quality, delivery constraints, and operational readiness.\n* A flexibility and willingness to tra",
-   "query": "SAP BRIM",
-   "id": "109dd133f34eabe4",
-   "region": "US",
-   "sources": [
-    "linkedin"
-   ],
-   "first_seen": "2026-12-25",
-   "repost_count": 0
-  },
-  {
-   "title": "SAP - IS-U Billing Manager - Consulting - Location OPEN",
-   "company": "EY",
-   "location": "Louisville, KY",
-   "remote": false,
-   "posted_at": "2026-12-21",
-   "apply_url": "https://www.linkedin.com/jobs/view/4477708333",
-   "listing_url": "https://www.linkedin.com/jobs/view/4477708333",
-   "job_type": "fulltime",
-   "salary": "",
-   "description": "Location: Anywhere in Country\n   \n\n  \n\n At EY, we’re all in to shape your future with confidence.\n   \n\n  \n\n We’ll help you succeed in a globally connected powerhouse of diverse teams and take your career wherever you want it to go. Join EY and help to build a better working world.\n   \n\n  \n\n**The opportunity**\n EY helps utilities organizations transform their operations through innovative SAP solutions that improve efficiency, enhance customer experiences, and support regulatory compliance. We work with clients across the utility value chain, helping them navigate complex business and technology transformations from strategy through execution.\n   \n\n  \n\n We are seeking an SAP IS\\-U Billing Functional Manager to lead the end\\-to\\-end design and delivery of SAP IS\\-U Billing and Invoicing solutions. In this role, you will own the Billing workstream, define the functional approach, translate complex rate, tariff, regulatory, and business requirements into scalable solutions, and ensure alignment across the broader meter\\-to\\-cash process. You will lead functional teams and collaborate with business, technical, and program stakeholders to drive solution quality, integration, testing, deployment, and operational readiness.\n   \n\n  \n\n**Your Key Responsibilities**\n As a Manager in Technology Analysis, you will lead SAP IS\\-U Billing workstreams within complex utility transformation programs, providing functional leadership from solution design through deployment and stabilization. Your responsibilities will include:\n   \n\n  \n\n* Owning the SAP IS\\-U Billing and Invoicing workstream, including scope, solution decisions, delivery plans, quality, risks, and outcomes from design through deployment and post\\-go\\-live stabilization.\n* Defining the target functional design for Billing and Invoicing, including rate and tariff structures, billing schemas, billing controls, exception management, and high\\-volume processing requirements.\n* Leading requirements gathering, fit\\-gap assessments, solution workshops, and design governance to translate business, regulatory, and market requirements into scalable and maintainable SAP IS\\-U solutions.\n* Driving end\\-to\\-end integration across Billing and related SAP IS\\-U capabilities, including Device Management, Energy Data Management (EDM), FI\\-CA, Customer Service, Retail Choice, meter\\-to\\-cash processes, bill print, and reporting.\n* Leading the design and delivery of complex billing scenarios, including time\\-of\\-use and interval\\-based billing, rebilling, billing exceptions, invoicing, and financial reconciliation.\n* Developing and overseeing functional specifications, solution documentation, configuration standards, and design decisions to ensure consistency and quality across the workstream.\n* Leading and coaching functional team members, reviewing key deliverables, establishing clear ownership, and driving timely resolution of functional and cross\\-workstream issues.\n* Overseeing testing and defect resolution for rates, tariffs, billing cycles, high\\-volume billing runs, invoicing, rebilling, and downstream financial impacts.\n* Managing workstream scope, estimates, dependencies, risks, stakeholder decisions, and escalations while clearly communicating impacts to customer operations, revenue, schedule, and solution quality.\n* Leading cutover planning and billing\\-cycle transition activities, including operational procedures, training, production readiness, support handoff, and post\\-go\\-live stabilization.\n* Building trusted relationships with client stakeholders and providing functional guidance on SAP IS\\-U Billing capabilities, solution decisions, and transformation priorities.\n\n\n**Skills And Attributes For Success**\n To thrive in this role, you will need a blend of technical and interpersonal skills. Your ability to build relationships and communicate effectively will be crucial in delivering exceptional client service.\n   \n\n  \n\n* Deep functional knowledge of SAP IS\\-U Billing and Invoicing and the broader utility meter\\-to\\-cash process.\n* Strong understanding of utility rates, tariffs, billing cycles, exceptions, consumption\\-based billing, and financial impacts.\n* Ability to translate complex business and regulatory requirements into scalable SAP IS\\-U functional designs.\n* Proven ability to lead complex SAP transformation initiatives and client\\-facing engagements.\n* Strong analytical, problem\\-solving, facilitation, and decision\\-making skills.\n* Ability to lead cross\\-functional teams and manage dependencies across business, functional, technical, and integration workstreams.\n* Strong written and verbal communication skills, with the ability to communicate complex solution decisions to both business and technology stakeholders.\n\n\n**To qualify for the role, you must have**\n* A bachelor’s degree.\n* Typically, no less than 4 to 6 years of SAP IS\\-U or SAP Utilities experience, including substantial hands\\-on experience with SAP IS\\-U Billing and Invoicing and 3\\+ years leading a functional workstream or team.\n* Proven experience owning SAP IS\\-U Billing and Invoicing solution design and delivery through implementation, testing, deployment, and stabilization.\n* Experience with time\\-of\\-use and/or interval\\-based billing and integration with Energy Data Management (EDM).\n* Experience integrating Billing with related SAP IS\\-U capabilities, such as Device Management, FI\\-CA, Customer Service, meter\\-to\\-cash processes, and bill print.\n* Experience leading requirements gathering, solution workshops, functional design, testing, defect resolution, cutover, and operational readiness activities.\n* Experience leading cross\\-functional teams, managing dependencies and risks, and driving decisions with business and technology stakeholders.\n* Strong leadership, communication, planning, and stakeholder\\-management skills.\n* Ability to balance business outcomes, solution quality, delivery constraints, and operational readiness.\n* A flexibility and willingness to tra",
-   "query": "SAP Hybris Billing",
-   "id": "515592def5db6f01",
-   "region": "US",
-   "sources": [
-    "linkedin"
-   ],
-   "first_seen": "2026-12-25",
-   "repost_count": 0
-  },
-  {
-   "title": "SAP IS-U Billing Consultant",
-   "company": "Deloitte",
+   "title": "Senior SAP Analyst - Commercial",
+   "company": "Xtalks",
    "location": "El Segundo, CA",
    "remote": false,
-   "posted_at": "2026-12-23",
-   "apply_url": "https://www.linkedin.com/jobs/view/4496727805",
-   "listing_url": "https://www.linkedin.com/jobs/view/4496727805",
+   "posted_at": "",
+   "apply_url": "https://www.linkedin.com/jobs/view/4505239548",
+   "listing_url": "https://www.linkedin.com/jobs/view/4505239548",
    "job_type": "fulltime",
    "salary": "",
-   "description": "Are you an experienced, passionate pioneer in technology who wants to work in a collaborative environment? As an experienced\n **SAP IS\\-U Billing Consultant,** \n you will have the ability to share new ideas and collaborate on projects as a consultant without the extensive demands of travel. If so, consider an opportunity with Deloitte under our Project Talent Model. Project Talent Model (PTM) is a talent model that is tailored specifically for long\\-term, onsite client service delivery.\n   \n\n  \n\n**Recruiting for this role ends on 12/31/2026**\n**Work You'll Do/Responsibilities**\n As a Consultant at Deloitte, you will work within an engagement team and be responsible for supporting the overall project goals and objectives. In this role, you will interact with stakeholders and cross\\-functional teams. It is expected that you will be able to perform independent tasks as well as provide technical guidance to team members, as needed.\n   \n\n  \n\n* Assist in implementing solutions and/or Billing Configuration changes to meet new as well as ongoing requirements from Billing, Bill Printing, Pricing, and Rate \\& Regulatory departments.\n* Act as liaison and communicate effectively with business users, vendors, and IT to resolve systems/application needs and issues.\n* Assist in assessing impacts of any application or system changes on business operations and other applications and systems.\n* Anticipates business/regulatory needs \\& develops standards, process improvements and documentation for billing solutions.\n* Promotes a customer service focus when approaching assigned projects and billing system trouble shooting.\n* Communicate regularly with Engagement Managers (Directors), project team members, and representatives from various functional and / or technical teams, including escalating any matters that require additional attention and consideration from engagement management.\n\n\n**The Team**\n Our Deloitte Enterprise Performance team is at the forefront of enterprise technology, working across finance, supply chain, and IT operations to deliver holistic performance improvement and digital transformation. Join our team of strategic advisers and architects, differentiated by our industry depth to collaborate with leading solution providers and leverage your experience in strategy, process design, technology enablement, and operational services to enable heart\\-of\\-the\\-business solutions.\n   \n\n  \n\n Enterprise Operations as a Service provides multi\\-year managed service contracts to support enterprise technology investments and key business processes. We ensure continuous modernization and transformative business changes through five key services: SAP Operations, Oracle Operations, IT Operations, Supply Chain Operations, and Finance Operations. Our mission is to help businesses thrive by maintaining their essential operations and enabling growth.\n   \n\n  \n\n**Qualifications**\n**Required**\n* 3\\+ years of SAP IS\\-U Billing experience\n* Experience in utility Customer Service operations, SAP utility system processes, query and reporting tools, and data analysis.\n* Bachelor's degree, preferably in Computer Science, Information Technology, Computer Engineering, or related IT discipline; or equivalent experience\n* Limited immigration sponsorship may be available.\n* Ability to travel 10%, on average, based on the work you do and the clients and industries/sectors you serve\n\n\n**Preferred**\n* Analytical/ Decision Making Responsibilities\n* Analytical ability to manage multiple projects and prioritize tasks into manageable work products\n* Can operate independently or with minimum supervision\n* Excellent Written and Communication Skills\n* Ability to deliver technical demonstrations\n\n\n The wage range for this role takes into account the wide range of factors that are considered in making compensation decisions including but not limited to skill sets; experience and training; licensure and certifications; and other business and organizational needs. The disclosed range estimate has not been adjusted for the applicable geographic differential associated with the location at which the position may be filled. At Deloitte, it is not typical for an individual to be hired at or near the top of the range for their role and compensation decisions are dependent on the facts and circumstances of each case. A reasonable estimate of the current range is $85,000 to $115,000\\.\n   \n\n  \n\n You may also be eligible to participate in a discretionary annual incentive program, subject to the rules governing the program, whereby an award, if any, depends on various factors, including, without limitation, individual and organizational performance.",
-   "query": "SAP BRIM",
-   "id": "6903a882f1977b61",
+   "description": "**About KARL STORZ**\n From the operating room to surgery centers\\-and everywhere in between\\-KARL STORZ North America is a global leader in medical technology and advanced visualization solutions. We design specialty innovations, smart instruments and devices, integrated ecosystems, and intelligent imaging\\-to build a more connected, software\\-enabled operating room.\n   \n\n  \n\n As an independent, family\\-owned MedTech company, we ambitiously think in generations instead of quarters to improve patients' lives around the world.\n   \n\n  \n\n**About The Role**\n The Senior SAP Analyst, Commercial serves as a senior functional expert responsible for supporting, enhancing, and transforming commercial business processes within the SAP S/4HANA environment. This role partners closely with business stakeholders and IT teams to design and deliver scalable solutions supporting order management, billing, revenue management, contracts, service operations, and other commercial processes.\n   \n\n  \n\n The position is responsible for the full solution lifecycle, including business process analysis, requirements gathering, solution design, configuration, testing, deployment, and production support. The successful candidate will help drive adoption of SAP best practices, enable new business capabilities, and support the organization's ongoing SAP modernization and cloud transformation initiatives.\n   \n\n  \n\n**This role has a hybrid work schedule \\- ideally in our El Segundo, CA office, also open to working out of the Stafford, TX or Auburn, MA office** \n .\n   \n\n  \n\n The compensation range for this role is: CA: $137,200 \\- $178,400 and outside of CA: $113,800 \\- $148,100\n   \n\n  \n\n**What You'll Do**\n* Serve as the functional subject matter expert for SAP commercial solutions supporting Order\\-to\\-Cash, contract management, billing, revenue management, returns, and service processes.\n* Partner with business stakeholders to understand requirements, identify process improvements, and develop scalable SAP solutions aligned with business objectives.\n* Lead business workshops, perform fit\\-gap analysis, document requirements, and create functional specifications and solution designs.\n* Configure and support SAP S/4HANA commercial solutions while collaborating with developers and integration teams to deliver business functionality.\n* Participate in all phases of project delivery including requirements gathering, blueprinting, design, testing, deployment, and post\\-go\\-live support.\n* Support business transformation initiatives by leveraging SAP standard capabilities and industry best practices.\n* Collaborate with business and technical teams to design solutions supporting evolving commercial and service business models.\n* Provide Level 2 and Level 3 production support, perform root cause analysis, and implement sustainable solutions for recurring issues.\n* Support integrations between SAP and other enterprise applications and external business partners.\n* Maintain process documentation, functional specifications, test scripts, and training materials.\n* Stay current with SAP product roadmaps, emerging technologies, and industry best practices to recommend continuous improvements.\n* Mentor junior team members and contribute to a collaborative, customer\\-focused work environment.\n\n\n**Required**\n**What You'll Bring**\n* Bachelor's degree in Computer Science, Information Systems, Business, Engineering, or equivalent\n* 8\\+ years of SAP experience with strong functional expertise in SAP ECC and SAP S/4HANA commercial solutions.\n* Deep knowledge of end\\-to\\-end business processes including Order\\-to\\-Cash, Contract Management, Billing, Revenue Management, Returns Processing, and Service Management.\n* Hands\\-on configuration experience in SAP S/4HANA Sales and Distribution (SD) and related commercial solutions.\n* 3\\+ years of experience with SAP S/4HANA capabilities such as Advanced Returns Management (ARM), Condition Contract Management (CCM), Revenue Accounting and Reporting (RAR), FSCM Credit Management, and SAP Fiori applications.\n* Experience gathering business requirements, conducting fit\\-gap analysis, developing process blueprints, and creating functional specifications.\n* Proven experience delivering projects through the full solution lifecycle including design, configuration, testing, deployment, and production support.\n* Strong integration knowledge across SAP modules including FI, CO, MM, Logistics, Service, and Revenue Management processes.\n* Experience with SAP integration technologies including IDocs, EDI, APIs, and SAP Cloud Integration solutions.\n* Ability to read and debug ABAP code and effectively collaborate with development teams.\n* Strong analytical, problem\\-solving, communication, and stakeholder management skills.\n* Ability to manage multiple priorities in a fast\\-paced environment while delivering high\\-quality solutions.\n\n\n**Preferred**\n* 10\\+ years of experience supporting SAP S/4HANA transformation, modernization, or cloud migration initiatives.\n* Experience with subscription management, recurring revenue, usage\\-based billing, and software commercialization business models.\n* Experience with SAP Billing and Revenue Innovation Management (BRIM).\n* Experience implementing or supporting SAP S/4HANA Service Management solutions.\n* Experience with SAP Business Technology Platform (BTP) and modern SAP extensibility approaches.\n* Knowledge of SAP Embedded Analytics, CDS Views, and analytical Fiori applications.\n* Experience integrating SAP with CRM, tax, ecommerce, customer portal, and other enterprise applications.\n* SAP certifications in SAP S/4HANA Sales, BRIM, Revenue Accounting and Reporting, Service Management, Integration Suite, or related SAP disciplines.\n* Experience in medical devices, healthcare, manufacturing, software, or other regulated industries.\n\n\n**Travel:** \n Ability to travel up to 20% domestically and occasionally overseas\n   \n\n  \n\n**Why KARL STORZ?**\n Join KARL STORZ and be part of a team ",
+   "query": "SAP Subscription Order Management",
+   "id": "0f31b9bd3471ba9d",
    "region": "US",
    "sources": [
     "linkedin"
    ],
-   "first_seen": "2026-12-25",
+   "first_seen": "2026-12-26",
+   "repost_count": 0
+  },
+  {
+   "title": "Senior SAP SD SOM Functional Analyst",
+   "company": "Globant",
+   "location": "Karnataka, India",
+   "remote": false,
+   "posted_at": "",
+   "apply_url": "https://www.linkedin.com/jobs/view/4497512365",
+   "listing_url": "https://www.linkedin.com/jobs/view/4497512365",
+   "job_type": "fulltime",
+   "salary": "",
+   "description": "At Globant, we are working to make the world a better place, one step at a time. We enhance business development and enterprise solutions to prepare them for a digital future. With a diverse and talented team present in more than 36 countries, we are strategic partners to leading global companies in their business process transformation.\n   \n\n  \n\n We seek a SAP SD senior\\-Level who shares our passion for innovation and change. We help businesses transform via augmented processes and the continual enhancement of their enterprise architecture. We provide the expertise to enable organizations to take advantage of the latest in machine learning and data science platforms and services. Come be a part of the team to transform, innovate and optimize.\n   \n\n  \n\n Experience \\- 7 to 10 years\n   \n\n  \n\n What will help you succeed?\n   \n\n  \n\n* Deep SAP SOM Expertise: Proven hands\\-on functional experience in SAP BRIM with a strong focus on Subscription Order Management (subscription contracts, change processes, master agreements, and product modeling)—candidates with purely SD backgrounds and limited SOM exposure will not be considered.\n* BRIM Integration Mastery: Solid understanding of the end\\-to\\-end SOM\\-to\\-CI flow and hands\\-on experience configuring and debugging ODI steps.\n* Strong SAP SD Foundation: Completion of at least two full\\-lifecycle SAP SD projects, with solid exposure to SD pricing, end\\-to\\-end Order\\-to\\-Cash (O2C), and IDocs/interface troubleshooting.\n* Analytical \\& Communication Skills: Ability to independently analyze integration bottlenecks across SOM, SD, and CI and communicate clearly with cross\\-functional teams.\n\n\n This job can be filled in location :\\#Pune \\#Bangalore \\#Hybrid\n   \n\n  \n\n Create with us digital products that people love. We will bring businesses and consumers together through AI technology and creativity, driving digital transformation to impact the world positively.\n   \n\n  \n\n*We may use AI and machine learning technologies in our recruitment process.* \n Globant is an Equal Opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, disability, veteran status, or any other characteristic protected by applicable federal, state, or local law. Globant is also committed to providing reasonable accommodations for qualified individuals with disabilities in our job application procedures. If you need assistance or an accommodation due to a disability, please let your recruiter know.\n   \n\n  \n\n Final compensation offered is based on multiple factors such as the specific role, hiring location, as well as individual skills, experience, and qualifications. In addition to competitive salaries, we offer a comprehensive benefits package. Learn more about life at Globant here: Globant Experience Guide.",
+   "query": "SAP BRIM",
+   "id": "606fd7b19ef2b19a",
+   "region": "India",
+   "sources": [
+    "linkedin"
+   ],
+   "first_seen": "2026-12-26",
    "repost_count": 0
   },
   {
@@ -75,7 +55,7 @@
    "company": "Capgemini",
    "location": "Bengaluru, Karnataka, India",
    "remote": false,
-   "posted_at": "",
+   "posted_at": "2026-12-24",
    "apply_url": "https://www.linkedin.com/jobs/view/4506169317",
    "listing_url": "https://www.linkedin.com/jobs/view/4506169317",
    "job_type": "fulltime",
@@ -84,26 +64,6 @@
    "query": "SAP BRIM",
    "id": "49c132f26b20cd56",
    "region": "India",
-   "sources": [
-    "linkedin"
-   ],
-   "first_seen": "2026-12-25",
-   "repost_count": 0
-  },
-  {
-   "title": "SAP BRIM SOM Consultant",
-   "company": "3i Infotech Ltd.",
-   "location": "",
-   "remote": true,
-   "posted_at": "2026-12-23",
-   "apply_url": "https://www.linkedin.com/jobs/view/4505954190",
-   "listing_url": "https://www.linkedin.com/jobs/view/4505954190",
-   "job_type": "contract",
-   "salary": "",
-   "description": "Hi,\n \n\n\n\n  \n\n\n\n\n\n We are hiring an experienced\n **SAP BRIM SOM Consultant** \n for an exciting project opportunity.\n \n\n\n\n  \n\n\n\n\n\n**Position:** \n SAP BRIM SOM Consultant\n \n\n\n\n**Location:** \n USA Remote\n \n\n\n\n**Duration:** \n \\[Long\\-Term Contract]\n \n\n\n\n**Employment Type:** \n (W2 )\n \n\n\n\n**Experience:** \n 12\\+ Years (Relevant SAP BRIM experience preferred)\n \n\n\n\n**Job Description:** \n\n\n\n\n We are looking for an experienced SAP BRIM SOM Consultant with strong expertise in SAP Subscription Order Management (SOM) and end\\-to\\-end subscription\\-based business processes.\n \n\n\n\n**Required Skills \\& Responsibilities:** \n\n\n\n\n Strong hands\\-on experience in SAP BRIM SOM (Subscription Order Management).\n \n\n\n\n Experience with end\\-to\\-end SAP BRIM implementation and support projects.\n \n\n\n\n Strong knowledge of subscription lifecycle management and order management processes.\n \n\n\n\n Experience in subscription order creation, change, cancellation, and renewals.\n \n\n\n\n Knowledge of SAP BRIM architecture and integration with SAP Convergent Charging (CC) and Convergent Invoicing (CI).\n \n\n\n\n Experience with SOM configuration, pricing, product modeling, and order orchestration.\n \n\n\n\n Understanding of integration with SAP S/4HANA, CRM, and FI\\-CA.\n \n\n\n\n Strong troubleshooting, analytical, and communication skills.\n \n\n\n\n  \n\n\n\n\n\n Thanks,\n \n\n\n\n Tony\n \n\n\n\n Please share profile to tonynirmal.bandedla@3i\\-infotech.com",
-   "query": "SAP BRIM",
-   "id": "742edbf1929375a0",
-   "region": "US",
    "sources": [
     "linkedin"
    ],
@@ -121,7 +81,7 @@
    "job_type": "fulltime",
    "salary": "",
    "description": "**Techwave** \n , we are always in an exercise to foster a culture of growth, and inclusivity. We ensure whoever is associated with the brand is being challenged at every step and is provided with all the necessary opportunities to excel in life. People are at the core of everything we do.\n   \n\n  \n\n**Who are we?**\n**Techwave** \n is a leading global IT and engineering services and solutions company revolutionizing digital transformations. We believe in enabling clients to maximize the potential and achieve a greater market with a wide array of technology services, including, but not limited to, Enterprise Resource Planning, Application Development, Analytics, Digital, and the Internet of things (IoT).\n   \n\n  \n\n Founded in 2004, headquartered in Houston, TX, USA, Techwave leverages its expertise in Digital Transformation, Enterprise Applications, and Engineering Services to enable businesses accelerate their growth.\n   \n\n  \n\n Plus, we're a team of dreamers and doers who are pushing the boundaries of what's possible.\n   \n\n  \n\n And we want\n **YOU** \n to be a part of it.\n   \n\n  \n\n**Job Description**\n* Extensive hands\\-on expertise in SAP SD/OTC across SAP S/4HANA and ECC, with demonstrated ability to independently configure, implement, troubleshoot, and optimize complex Order\\-to\\-Cash processes.\n* Proven experience implementing end\\-to\\-end SAP OTC solutions, covering sales order management, pricing, availability checks, delivery processing, PGI, billing, returns, and customer\\-service scenarios.\n* Advanced configuration expertise in sales document types, item categories, schedule lines, partner determination, copy controls, pricing procedures, delivery relevance, and billing controls.\n* Strong hands\\-on knowledge of Vistex, including pricing agreements, rebates, incentives, accruals, condition determination, and settlement processes.\n* Demonstrated experience integrating Vistex commercial processes with SAP SD pricing, sales orders, billing, and downstream financial postings.\n* Strong understanding of SAP pricing architecture, including condition techniques, access sequences, pricing procedures, condition records, requirements, and account determination.\n* Proven ability to independently investigate and resolve complex pricing discrepancies involving customer agreements, discounts, rebates, tax conditions, billing differences, and Vistex integration.\n* Hands\\-on experience configuring and troubleshooting ATP/AATP, including product availability, confirmation quantities, delivery scheduling, backorder processing, and fulfillment exceptions.\n* Strong understanding of OTC integration with SAP EWM, WM, and third\\-party logistics (3PL) platforms, including outbound delivery, picking, packing, PGI, inventory synchronization, and billing.\n* Experience troubleshooting EDI/IDoc integrations, including EDI 850, 855, and 810 transactions, APIs, BAPIs, middleware interfaces, and message\\-processing failures.\n* Strong cross\\-functional integration knowledge across SAP SD, FI, MM, EWM, FICA, and revenue\\-related processes.\n* Experience in preparing functional specifications and coordinating SAP enhancements involving ABAP, BAdIs, BRF\\+, custom developments, and interfaces.\n* Hands\\-on experience with SAP Fiori applications supporting sales order processing, fulfillment monitoring, delivery management, and billing.\n* Proven experience supporting SAP implementations, enhancements, rollouts, production support, and ECC\\-to\\-S/4HANA transformation initiatives.\n* Strong analytical and troubleshooting capabilities, with demonstrated ownership of complex production incidents and sustainable root\\-cause resolution.\n* Ability to independently engage business stakeholders, analyze requirements, recommend solutions, and implement configuration changes.\n* Experience in manufacturing, retail, consumer products, or complex distribution environments is preferred.\n* Mandatory availability to work in the US Eastern Time (EST/EDT) shift.",
-   "query": "SAP Convergent Invoicing",
+   "query": "SAP Subscription Order Management",
    "id": "9b020f2cdf14e939",
    "region": "India",
    "sources": [
@@ -328,86 +288,6 @@
     "linkedin"
    ],
    "first_seen": "2026-12-23",
-   "repost_count": 0
-  },
-  {
-   "title": "SAP FICA / Billing IS-U Consultant",
-   "company": "RSA Tech",
-   "location": "Newark, NJ",
-   "remote": false,
-   "posted_at": "2026-12-21",
-   "apply_url": "https://www.linkedin.com/jobs/view/4504032389",
-   "listing_url": "https://www.linkedin.com/jobs/view/4504032389",
-   "job_type": "contract",
-   "salary": "",
-   "description": "SAP FICA / Billing IS\\-U Consultant (10\\+ Years)\n \n\n\n\n Experience: 10\\+ Years\n \n\n\n\n Employment: On our W2\n \n\n\n\n Location: Newark, NJ\n \n\n\n\n  \n\n\n\n\n\n We are seeking an experienced SAP IS\\-U FICA/Billing Consultant with 10\\+ years of SAP Utilities experience. The ideal candidate should have strong expertise in SAP IS\\-U Billing, FICA (Contract Accounts Receivable \\& Payable), Invoicing, Rate Configuration, Contract Accounts Management, Dunning \\& Collections, and Payment Processing. The consultant will be responsible for delivering end\\-to\\-end SAP Utilities solutions, supporting business operations, and driving system enhancements.\n \n\n\n\n  \n\n\n\n\n\n Key Responsibilities:\n \n\n\n\n Configure and support SAP IS\\-U Billing and FICA modules.\n \n\n\n\n Manage billing, invoicing, payments, refunds, collections, write\\-offs, and security deposits.\n \n\n\n\n Analyze business requirements and design SAP Utilities solutions.\n \n\n\n\n Prepare functional specifications and collaborate with ABAP teams for developments and enhancements.\n \n\n\n\n Support SIT, UAT, deployment activities, and production support.\n \n\n\n\n Work closely with FI/CO, CRM, Device Management, and other cross\\-functional teams.\n \n\n\n\n Assist in data migration, integration, and cutover activities.\n \n\n\n\n  \n\n\n\n\n\n Required Skills:\n \n\n\n\n SAP IS\\-U Billing \\& FICA\n \n\n\n\n FI\\-CA Configuration\n \n\n\n\n Invoicing \\& Rate Configuration\n \n\n\n\n Contract Accounts Management\n \n\n\n\n Dunning \\& Collections\n \n\n\n\n Payments \\& Returns Processing\n \n\n\n\n SAP ECC and/or S/4HANA Utilities\n \n\n\n\n Functional Specifications \\& Testing Support\n \n\n\n\n Strong troubleshooting and stakeholder management skills\n \n\n\n\n Preferred Skills:\n \n\n\n\n SAP S/4HANA Utilities\n \n\n\n\n SAP BRIM\n \n\n\n\n SAP CRM Utilities\n \n\n\n\n SAP Fiori\n \n\n\n\n SAP IS\\-U/FICA Certification\n \n\n\n\n  \n\n\n\n\n\n Qualification: Bachelor's degree with 10\\+ years of SAP experience, including at least 2–3 end\\-to\\-end SAP IS\\-U implementation projects and hands\\-on experience in support, enhancements, and integrations",
-   "query": "SAP BRIM",
-   "id": "3b31bdd4b908f033",
-   "region": "US",
-   "sources": [
-    "linkedin"
-   ],
-   "first_seen": "2026-12-22",
-   "repost_count": 0
-  },
-  {
-   "title": "SAP BRIM Consultant",
-   "company": "NexCen Global Inc",
-   "location": "Noida, Uttar Pradesh, India",
-   "remote": false,
-   "posted_at": "2026-12-21",
-   "apply_url": "https://www.linkedin.com/jobs/view/4503640818",
-   "listing_url": "https://www.linkedin.com/jobs/view/4503640818",
-   "job_type": "contract",
-   "salary": "",
-   "description": "**Job Title:** \n SAP BRIM Consultant\n \n\n\n\n**Location:** \n Delhi NCR\n \n\n\n\n**Work Mode:** \n Hybrid\n \n\n\n\n**Job Summary** \n\n\n\n\n We are looking for an experienced SAP BRIM Consultant with strong hands\\-on experience in SAP Billing and Revenue Innovation Management (BRIM). The ideal candidate should have experience in implementing, configuring, and supporting SAP BRIM solutions, along with good knowledge of subscription\\-based billing and revenue management processes.\n \n\n\n\n**Key Responsibilities** \n\n\n\n* Implement, configure, and support SAP BRIM solutions.\n* Work on SAP Convergent Charging (CC) and SAP Convergent Invoicing (CI).\n* Handle subscription order management and recurring billing processes.\n* Work on integration with SAP FI\\-CA and SAP S/4HANA.\n* Gather business requirements and translate them into functional specifications.\n* Support testing, UAT, defect resolution, and production support.\n* Collaborate with business stakeholders and technical teams.\n\n\n\n**Required Skills \\& Qualifications** \n\n\n\n* 5\\+ years of overall SAP experience (adjustable based on project requirements).\n* Strong hands\\-on experience in SAP BRIM.\n* Expertise in one or more BRIM components: SOM, CC, CI, FI\\-CA.\n* Experience with SAP S/4HANA integration.\n* Understanding of subscription\\-based and usage\\-based billing models.\n* Good communication and stakeholder management skills.\n* Experience in Telecom, Utilities, Media, or SaaS industries is preferred.",
-   "query": "SAP BRIM",
-   "id": "d8df2d65918831f7",
-   "region": "India",
-   "sources": [
-    "linkedin"
-   ],
-   "first_seen": "2026-12-22",
-   "repost_count": 0
-  },
-  {
-   "title": "SAP- SD/ MM/ FICO/ BRIM (Comms & media industry)",
-   "company": "Maven Workforce Inc.",
-   "location": "Gurugram, Haryana, India",
-   "remote": false,
-   "posted_at": "2026-12-21",
-   "apply_url": "https://www.linkedin.com/jobs/view/4504554871",
-   "listing_url": "https://www.linkedin.com/jobs/view/4504554871",
-   "job_type": "fulltime",
-   "salary": "",
-   "description": "**Role Overview:** \n\n\n\n\n As an SAP S/4HANA Analyst or Consultant, you will contribute to the successful implementation of digital transformation programs for clients in the Communications \\& Media sector. You will apply your domain knowledge, SAP functional skills, and project execution experience to support end\\-to\\-end solution delivery, working in collaboration with senior consultants, clients, and cross\\-functional teams.\n \n\n\n\n  \n\n\n\n\n\n**Key Responsibilities:** \n\n\n\n\n**Project Execution \\& Functional Support:** \n\n\n\n* Support SAP S/4HANA project lifecycle activities including blueprinting, configuration, testing, data migration, and go\\-live.\n* Assist in process mapping, fit\\-gap analysis, and requirement gathering aligned to the industry best practices.\n* **Configure and test SD, MM, FICO, or BRIM modules based on business requirements under supervision.**\n* Prepare key project documentation including functional specs, configuration guides, and user training material.\n* Participate in Conference Room Pilots (CRPs) and support solution validation with business users.\n\n\n\n  \n\n\n\n\n\n**Key Skills \\& Competencies:** \n\n\n\n* **Hands\\-on experience with SAP S/4HANA, preferably with 1–2 full lifecycle implementations**\n* Strong understanding of core business processes: Order\\-to\\-Cash (OTC), Procure\\-to\\-Pay (P2P), and Record\\-to\\-Report (R2R)\n* Exposure to designing functional specs, blueprint documentation, and change requests\n* Familiarity with SAP best practices and standard templates for configuration and testing\n* Excellent communication and documentation skills; ability to produce clear, structured project deliverables\n* Strong analytical thinking and attention to detail\n* Ability to work independently and as part of a collaborative team",
-   "query": "SAP Convergent Invoicing",
-   "id": "4b59ea5718f06224",
-   "region": "India",
-   "sources": [
-    "linkedin"
-   ],
-   "first_seen": "2026-12-22",
-   "repost_count": 0
-  },
-  {
-   "title": "SAP Senior Manager Architect",
-   "company": "Avangrid",
-   "location": "Boston, MA",
-   "remote": false,
-   "posted_at": "2026-12-21",
-   "apply_url": "https://www.linkedin.com/jobs/view/4454849418",
-   "listing_url": "https://www.linkedin.com/jobs/view/4454849418",
-   "job_type": "fulltime",
-   "salary": "",
-   "description": "**Location:** \n On site 5 days a week in Rochester, NY; Orange, CT; or Boston, MA.\n   \n\n  \n\n The base salary range for this position is dependent upon experience and location, ranging from:\n   \n\n  \n\n* $134,720 to $168,400 in Rochester, NY\n* $148,160 to $185,200 in Orange, CT\n* $154,880 to $193,600 in Boston, MA\n\n\n**What We Offer**\n*Competitive benefits and growth opportunities\n   \n\n  \n\n Generous performance‑based bonuses\n   \n\n  \n\n 12% 401(k) match\n   \n\n  \n\n Comprehensive health, dental, and vision insurance\n   \n\n  \n\n Tuition reimbursement*\n*Professional development and clear career advancement pathways*\n*For more information please visit:* \n*Benefits \\- Avangrid*\n**Job Summary**\n The Senior Manager \\- SAP Architecture \\& Solutions leads the design, integration, and governance of end\\-to\\-end SAP landscapes that align with business objectives and enterprise architecture standards. This role partners with business and IT stakeholders to translate requirements into scalable, secure, and high\\-performance SAP solutions across utilities processes (e.g., Meter\\-to\\-Cash, Billing, Device Management, FICA), and steers modernization initiatives including migrations to S/4HANA and adoption of SAP BTP.\n   \n\n  \n\n The Senior Manager \\- SAP Architecture \\& Solutions is also responsible for leading architectural reviews, fostering collaboration with key stakeholders, and ensuring alignment with the latest SAP innovations. This role focuses on optimizing system performance, enabling seamless integration, and maintaining a future\\-ready SAP landscape that supports business agility and operational excellence.\n   \n\n  \n\n The Senior Manager \\- SAP Architecture \\& Solutions reports into the Director, IT Applications.\n   \n\n  \n\n**Key Responsibilities**\n* Owns the SAP solution architecture across IS\\-U, Billing, Device Management, Energy Data Management (EDM), AMI, and FI\\-CA; defines standards, patterns, and blueprints to ensure consistency and quality.\n* Designs end\\-to\\-end SAP landscapes for on\\-premises, cloud, and hybrid environments; leads modernization to S/4HANA and leverage SAP BTP services for integration and extensibility.\n* Provides technical leadership across projects, upgrades, migrations, and integrations; ensures performance, reliability, and security across the SAP estate.\n* Conducts architecture assessments, roadmaps, and reviews; identifies technical debt and opportunities to optimize cost, performance, and resilience.\n* Evaluates emerging SAP technologies, tools, and vendor offerings; contributes to TCO analyses, RFPs, and proof\\-of\\-concepts, as needed.\n* Collaborates with enterprise architects, application owners, PMO, and vendors to align solutions to business capabilities, value streams, and governance.\n* Establishes and enforces architecture governance including reference architectures, design standards, and solution scorecards; ensure compliance with regulatory and SOX controls.\n* Integrates SAP solutions with enterprise and third\\-party systems (e.g., CX/Service Cloud), Customer facing websites, mobile apps and etc; define APIs and interfaces (IDoc/ALE, OData, RFC) following best practices.\n* Mentors internal and external architects and engineers; promotes continuous improvement and knowledge sharing across agile teams. Translates business requirements into technical specifications and oversee successful solution delivery in partnership with IT teams and vendors.\n* Performs system architecture assessments, performance reviews, and troubleshooting to resolve complex issues and maintain optimal performance.\n* Ensures all solutions adhere to industry standards, regulatory requirements, and SAP best practices across implementations.\n\n\n**Required Qualifications**\n* Bachelor’s degree in computer science, information systems, engineering or a related field and a minimum of 10 years of SAP experience. An equivalent combination of education and experience may be considered.\n* Relevant experience includes a deep expertise in utilities processes and IS\\-U modules (Device Management, Billing, FI\\-CA, IDEX).\n* Hands\\-on experience with SAP S/4HANA (at least one full\\-cycle implementation), BW/4HANA, SAP BTP, Fiori, and ABAP, Data Lake, Could Technologies, CX \\& Customer facing integrations.\n* Proficiency with integration platforms and tools (SAP CPI/Integration Suite, PI/PO), and core integration technologies (IDoc/ALE, OData, RFC).\n* Strong understanding of enterprise architecture concepts, solution governance, and architecture documentation/road mapping.\n* Knowledge of SAP Basis, security, and system administration; familiarity with SOX and relevant regulatory requirements. Experience optimizing performance, conducting assessments, and troubleshooting complex SAP landscapes in large enterprises. Strong understanding of enterprise architecture frameworks.\n* SAP certifications preferred (e.g. SAP certified Technology Associate, Solution Architecture).\n* Extensive experience in design, implementation and support of SAP solution within large organization.\n* Strong domain knowledge and good understanding on Meter\\-to\\-Cash processes, SAP IS\\-U, Service Cloud and other Customer experience (CX) products.\n\n\n**Preferred Qualifications**\n* Master’s Degree in a related field.\n* Excellent leadership, communication, and stakeholder management skills; ability to work across business and IT teams.\n* Ability to work with management team counterparts to meet priorities and deadlines and resolve issues.\n* Deep understanding of the utility business processes, regulatory requirements and the Intricacies of SAP technologies tailored for the utility Industry.\n\n\n**Competencies**\n* Growth \\& Continuous Improvement\n* Initiative \\& Change\n* Focused on Results\n* Customer Centric (internal and/or External)\n* Communication\n* Collaboration\n* Leadership (people managers/leaders)\n\n\n**Benefits**\n* Award winning student loan debt repayment program\n* 12% 401(k) Match\n* Competitive salary and performance\\-based bonuses\n* Comprehen",
-   "query": "SAP Convergent Charging",
-   "id": "34a9ca91fb2f3def",
-   "region": "US",
-   "sources": [
-    "linkedin"
-   ],
-   "first_seen": "2026-12-22",
    "repost_count": 0
   }
  ],
@@ -687,7 +567,7 @@
    "id": "90f01e97a3737a86",
    "company": "Tata Consultancy Services",
    "title": "SAP S/4HANA L2C Deployment Lead",
-   "reposts": 3
+   "reposts": 4
   },
   {
    "id": "2c2c7de2728cf1b4",
@@ -1065,7 +945,7 @@
    "id": "97f7d4e3d105c195",
    "company": "ZoomInfo",
    "title": "Principal Product Manager(SAP)",
-   "reposts": 1
+   "reposts": 2
   },
   {
    "id": "de137670f56f1564",
@@ -1137,6 +1017,12 @@
    "id": "9ed830817775a4a6",
    "company": "NVIDIA",
    "title": "Senior SAP SD Business Analyst",
+   "reposts": 1
+  },
+  {
+   "id": "cc845d3dd067b8e2",
+   "company": "Globant",
+   "title": "Senior SAP FICO RAR Consultant",
    "reposts": 1
   }
  ]
