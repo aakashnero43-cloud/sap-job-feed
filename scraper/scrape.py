@@ -16,6 +16,7 @@ import json
 import os
 import re
 import sys
+import threading
 import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -36,6 +37,34 @@ EXCL = [re.compile(p, re.I) for p in CFG.get("exclude_companies", [])]
 
 IN_PAT = re.compile(r"India|Bengaluru|Bangalore|Pune|Hyderabad|Mumbai|Chennai|Gurgaon|Gurugram|Noida|Kolkata|Kochi|Ahmedabad|Gandhinagar|\bIN\b", re.I)
 US_PAT = re.compile(r"United States|\bUSA?\b|,\s*(?!IN\b)[A-Z]{2}(?:\s|$)")  # case-sensitive: ", IN" = India
+
+
+# Time budget: the run must finish, and commit, before the workflow's own time limit.
+START = time.monotonic()
+SCRAPE_BUDGET_S = int(os.environ.get("FEED_BUDGET_MIN") or CFG.get("scrape_budget_min", 80)) * 60
+LIVENESS_BUDGET_S = 10 * 60
+QUERY_TIMEOUT_S = 10 * 60
+QUERIES = {"planned": 0, "run": 0, "failed": 0}
+
+
+def with_timeout(fn, seconds: float):
+    """Run fn in a daemon thread; give up on it, without waiting, after `seconds`."""
+    box: dict = {}
+
+    def work():
+        try:
+            box["value"] = fn()
+        except Exception as e:
+            box["error"] = e
+
+    t = threading.Thread(target=work, daemon=True)
+    t.start()
+    t.join(seconds)
+    if t.is_alive():
+        raise TimeoutError(f"no answer within {seconds:.0f}s")
+    if "error" in box:
+        raise box["error"]
+    return box["value"]
 
 
 def log(*a):
@@ -92,50 +121,58 @@ def run_jobspy() -> list[dict]:
     sites = CFG["sites"]
     base_terms = list(CFG["search_terms"])
     company_terms = [f"SAP BRIM {c}" for c in CFG.get("target_companies", [])]
-    for region in CFG["regions"]:
-        # company-name queries run on Indeed only: on LinkedIn they just return the same
-        # generic page of results (~30 s each) and blow the run time.
-        plan = [(t, site) for t in base_terms for site in sites] + [(t, "indeed") for t in company_terms if "indeed" in sites]
-        for term, site in plan:
-            try:
-                df = scrape_jobs(
-                    site_name=[site],
-                    search_term=term,
-                    google_search_term=f"{term} jobs in {region['location']} since last week",
-                    location=region["location"],
-                    country_indeed=region.get("country_indeed", "usa"),
-                    is_remote=bool(region.get("remote", False)),
-                    results_wanted=int(CFG.get("results_per_query", 25)),
-                    hours_old=int(os.environ.get("FEED_HOURS_OLD") or CFG.get("hours_old", 96)),
-                    linkedin_fetch_description=True,
-                    description_format="markdown",
-                    verbose=0,
-                )
-            except Exception as e:  # a blocked site must never fail the run
-                log(f"[{site}] {region['name']} '{term}' -> {type(e).__name__}: {str(e)[:120]}")
-                continue
-            n = 0
-            for _, r in df.iterrows():
-                rec = {
-                    "source": site,
-                    "title": clean(r.get("title")),
-                    "company": clean(r.get("company")),
-                    "location": clean(r.get("location")),
-                    "remote": bool(r.get("is_remote")) if clean(r.get("is_remote")) else bool(region.get("remote")),
-                    "posted_at": clean(r.get("date_posted")),
-                    "apply_url": clean(r.get("job_url_direct")) or clean(r.get("job_url")),
-                    "listing_url": clean(r.get("job_url")),
-                    "job_type": clean(r.get("job_type")),
-                    "salary": " ".join(x for x in [clean(r.get("min_amount")), clean(r.get("max_amount")), clean(r.get("currency")), clean(r.get("interval"))] if x),
-                    "description": clean(r.get("description"))[: int(CFG.get("description_max_chars", 6000))],
-                    "query": term,
-                    "region_hint": region["name"],
-                }
-                if rec["title"] and rec["company"]:
-                    out.append(rec)
-                    n += 1
-            log(f"[{site}] {region['name']} '{term}' -> {n}")
-            time.sleep(1.5)  # be polite; also keeps LinkedIn under its per-IP threshold
+    # The main terms run first in every region, so a run that is cut short loses only
+    # company-name queries. Those run on Indeed only: on LinkedIn they just return the
+    # same generic page of results (~30 s each) and blow the run time.
+    plan = [(region, t, site) for region in CFG["regions"] for t in base_terms for site in sites]
+    if "indeed" in sites:
+        plan += [(region, t, "indeed") for region in CFG["regions"] for t in company_terms]
+    QUERIES["planned"] = len(plan)
+    for region, term, site in plan:
+        if time.monotonic() - START > SCRAPE_BUDGET_S:
+            log(f"time budget used up: {QUERIES['run']} of {len(plan)} queries run, saving what was found")
+            break
+        QUERIES["run"] += 1
+        try:
+            df = with_timeout(lambda: scrape_jobs(
+                site_name=[site],
+                search_term=term,
+                google_search_term=f"{term} jobs in {region['location']} since last week",
+                location=region["location"],
+                country_indeed=region.get("country_indeed", "usa"),
+                is_remote=bool(region.get("remote", False)),
+                results_wanted=int(CFG.get("results_per_query", 25)),
+                hours_old=int(os.environ.get("FEED_HOURS_OLD") or CFG.get("hours_old", 96)),
+                linkedin_fetch_description=True,
+                description_format="markdown",
+                verbose=0,
+            ), QUERY_TIMEOUT_S)
+        except Exception as e:  # a blocked site must never fail the run
+            QUERIES["failed"] += 1
+            log(f"[{site}] {region['name']} '{term}' -> {type(e).__name__}: {str(e)[:120]}")
+            continue
+        n = 0
+        for _, r in df.iterrows():
+            rec = {
+                "source": site,
+                "title": clean(r.get("title")),
+                "company": clean(r.get("company")),
+                "location": clean(r.get("location")),
+                "remote": bool(r.get("is_remote")) if clean(r.get("is_remote")) else bool(region.get("remote")),
+                "posted_at": clean(r.get("date_posted")),
+                "apply_url": clean(r.get("job_url_direct")) or clean(r.get("job_url")),
+                "listing_url": clean(r.get("job_url")),
+                "job_type": clean(r.get("job_type")),
+                "salary": " ".join(x for x in [clean(r.get("min_amount")), clean(r.get("max_amount")), clean(r.get("currency")), clean(r.get("interval"))] if x),
+                "description": clean(r.get("description"))[: int(CFG.get("description_max_chars", 6000))],
+                "query": term,
+                "region_hint": region["name"],
+            }
+            if rec["title"] and rec["company"]:
+                out.append(rec)
+                n += 1
+        log(f"[{site}] {region['name']} '{term}' -> {n}")
+        time.sleep(1.5)  # be polite; also keeps LinkedIn under its per-IP threshold
     return out
 
 
@@ -268,8 +305,12 @@ def main() -> int:
     sess = requests.Session()
     expired: list[dict] = []
     checked = 0
+    liveness_start = time.monotonic()
     cutoff45 = (NOW.date() - timedelta(days=45)).isoformat()
     for k, v in seen.items():
+        if time.monotonic() - liveness_start > LIVENESS_BUDGET_S:
+            log("liveness check stopped at its time budget")
+            break
         if k in merged or v.get("gone") or v.get("first_seen", "") < cutoff45 or checked >= 60:
             continue
         alive = check_alive(v.get("url", ""), sess)
@@ -291,6 +332,7 @@ def main() -> int:
         "generated_at": NOW.isoformat(timespec="seconds"),
         "window_days": int(CFG.get("new_window_days", 4)),
         "counts": {"raw": len(raw), "relevant": len(merged), "new_today": len(new_ids), "emitted": len(emit), "expired_today": len(expired), "liveness_checked": checked},
+        "queries": {**QUERIES, "complete": QUERIES["run"] == QUERIES["planned"]},
         "jobs": emit,
         "expired": expired,
         "reposts": [{"id": k, "company": v["company"], "title": v["title"], "reposts": v["reposts"]} for k, v in seen.items() if v.get("reposts")],
@@ -308,4 +350,7 @@ def main() -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    code = main()
+    sys.stdout.flush()
+    sys.stderr.flush()
+    os._exit(code)  # do not wait for a query thread that never came back
