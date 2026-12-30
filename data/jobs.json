@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-29T03:27:21+00:00",
+ "generated_at": "2026-12-30T01:45:22+00:00",
  "window_days": 4,
  "counts": {
-  "raw": 403,
+  "raw": 317,
   "relevant": 23,
-  "new_today": 11,
-  "emitted": 14,
-  "expired_today": 1,
+  "new_today": 5,
+  "emitted": 17,
+  "expired_today": 0,
   "liveness_checked": 60
  },
  "queries": {
@@ -16,6 +16,106 @@
   "complete": true
  },
  "jobs": [
+  {
+   "title": "Principal Product Manager(SAP)",
+   "company": "ZoomInfo",
+   "location": "Vancouver, WA",
+   "remote": false,
+   "posted_at": "2026-12-26",
+   "apply_url": "https://www.linkedin.com/jobs/view/4490533659",
+   "listing_url": "https://www.linkedin.com/jobs/view/4490533659",
+   "job_type": "fulltime",
+   "salary": "151900.0 238700.0 USD yearly",
+   "description": "ZoomInfo is where careers accelerate. We move fast, think boldly, and empower you to do the best work of your life. You’ll be surrounded by teammates who care deeply, challenge each other, and celebrate wins. With tools that amplify your impact and a culture that backs your ambition, you won’t just contribute. You’ll make things happen fast.\n   \n\n  \n\n You'll shape how ZoomInfo turns every closed deal into accurate billing and compliant revenue. As our Principal Product Manager for SAP BRIM, you'll own the vision, roadmap and architecture for our Order\\-to\\-Cash platform, connecting Salesforce to SAP BRIM, RAR and FI\\-CA. You'll partner with Finance, Sales Operations, Legal and Engineering to deliver scalable solutions that meet IFRS 15 / ASC 606 standards.\n   \n\n  \n\n What You'll Do\n   \n\n  \n\n* Lead the product roadmap and end\\-to\\-end Order\\-to\\-Cash architecture across Salesforce, SAP BRIM (SOM, CC, CI), RAR, FI\\-CA and FI\\-GL\n* Design revenue recognition models for subscription, milestone and usage\\-based contracts, including event\\-based recognition and automated contract modifications\n* Define standardized IFRS 15 / ASC 606 frameworks, audit trails, reconciliation processes and revenue event triggers\n* Optimize FI\\-CA for accounts receivable, invoice processing, payment handling, dunning and settlements\n* Partner with Sales Operations to integrate Salesforce CPQ with SAP for upsell, upgrade and renewal motions\n* Document process flows, functional specifications and design standards\n* Lead requirements workshops, training and user acceptance testing, and provide post\\-implementation support\n* Evaluate new SAP and Salesforce releases and champion best practices, performance tuning and continuous improvement\n\n\n What You Bring\n   \n\n  \n\n**Must\\-Have**\n* 10\\+ years of Salesforce and SAP Finance experience, including 5\\+ years of deep expertise in SAP RAR and FI\\-CA\n* Strong knowledge of SAP BRIM (SOM, CC, CI) and FI\\-GL integration\n* Expertise in revenue contract management, POB allocation and event\\-based revenue processing in SAP RAR\n* Experience implementing IFRS 15 / ASC 606 compliance frameworks in SAP RAR\n* Hands\\-on experience with SAP S/4HANA implementations and migrations, and strong stakeholder management, problem\\-solving and communication skills\n\n\n**Preferred**\n* SAP certification in BRIM, RAR or S/4HANA Finance\n* Experience with SAP BTP (Business Technology Platform) and cloud\\-based integrations\n* Knowledge of AI/ML\\-based pricing or predictive analytics for billing and revenue management\n* Experience with DevOps methodologies and SAP automation tools\n\n\n Actual compensation offered will be based on factors such as the candidate’s work location, qualifications, skills, experience and/or training. Your recruiter can share more information about the specific salary range for your desired work location during the hiring process. We want our employees and their families to thrive.\n   \n\n  \n\n In addition to comprehensive benefits we offer holistic mind, body and lifestyle programs designed for overall well\\-being. Learn more about ZoomInfo benefits here.\n   \n\n  \n\n Below is the US base salary for this position. Additional compensation such as Bonus, Commission, Equity and other benefits may also apply.\n   \n\n  \n\n $151,900—$238,700 USD\n   \n\n  \n\n**About Us**\n ZoomInfo (NASDAQ: GTM), the all\\-in\\-one AI GTM platform, enables sales, marketing, and customer success teams to execute their go\\-to\\-market strategy with confidence. Powered by the industry's most comprehensive B2B data, including more than 100 million companies, 500 million contacts, and billions of signals, ZoomInfo delivers the intelligence, automation, and integrations that modern revenue teams need to identify, engage, and convert their best buyers.\n   \n\n  \n\n ZoomInfo is committed to protecting your privacy when you apply for jobs with us. Please review our Job Applicant Privacy Notice for more details on how we handle your personal information.\n   \n\n  \n\n ZoomInfo may use a software\\-based assessment as part of the recruitment process. More information about this tool, including the results of the most recent bias audit, is available here.\n   \n\n  \n\n ZoomInfo is proud to be an equal opportunity employer, hiring based on qualifications, merit, and business needs, and does not discriminate based on protected status. We welcome all applicants and are committed to providing equal employment opportunities regardless of sex, race, age, color, national origin, sexual orientation, gender identity, marital status, disability status, religion, protected military or veteran status, medical condition, or any other characteristic protected by applicable law. We also consider qualified candidates with criminal histories in accordance with legal requirements.\n   \n\n  \n\n For Massachusetts Applicants: It is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this law shall be subject to criminal penalties and civil liability. ZoomInfo does not administer lie detector tests to applicants in any location.",
+   "query": "SAP Hybris Billing",
+   "id": "dbc20aed76ca915e",
+   "region": "US",
+   "sources": [
+    "linkedin"
+   ],
+   "first_seen": "2026-12-30",
+   "repost_count": 0
+  },
+  {
+   "title": "SAP BRIM Convergent Mediation (CM) Consultant",
+   "company": "VMC Soft Technologies, Inc",
+   "location": "Ohio, United States",
+   "remote": false,
+   "posted_at": "",
+   "apply_url": "https://www.linkedin.com/jobs/view/4505097383",
+   "listing_url": "https://www.linkedin.com/jobs/view/4505097383",
+   "job_type": "",
+   "salary": "",
+   "description": "",
+   "query": "SAP Convergent Invoicing",
+   "id": "430c6b6db1d0d824",
+   "region": "US",
+   "sources": [
+    "linkedin"
+   ],
+   "first_seen": "2026-12-30",
+   "repost_count": 0
+  },
+  {
+   "title": "SAP IS-U FICA Consultant",
+   "company": "EWGCS Inc",
+   "location": "",
+   "remote": false,
+   "posted_at": "",
+   "apply_url": "https://www.linkedin.com/jobs/view/4505838564",
+   "listing_url": "https://www.linkedin.com/jobs/view/4505838564",
+   "job_type": "",
+   "salary": "",
+   "description": "",
+   "query": "SAP Convergent Invoicing",
+   "id": "e21398d46a00de19",
+   "region": "Other",
+   "sources": [
+    "linkedin"
+   ],
+   "first_seen": "2026-12-30",
+   "repost_count": 0
+  },
+  {
+   "title": "SAP-BRIM Convergent Charging (CC)-Consultant",
+   "company": "Deloitte",
+   "location": "Pune Division, Maharashtra, India",
+   "remote": false,
+   "posted_at": "2026-12-26",
+   "apply_url": "https://www.linkedin.com/jobs/view/4497506836",
+   "listing_url": "https://www.linkedin.com/jobs/view/4497506836",
+   "job_type": "fulltime",
+   "salary": "",
+   "description": "**Summary**\n**Position Summary**\n Enterprise Performance\n   \n\n  \n\n Our Enterprise Performance team is at the forefront of enterprise technology, working across finance, supply chain, and IT operations to support the delivery of holistic performance improvement and digital transformation. We support Deloitte client service teams of strategic advisors and architects, differentiated by our industry depth to help collaborate with leading insights providers and leverage your experience in strategy, process design, technology enablement, and operational services to enable the heart of business solutions\n   \n\n  \n\n Position Summary :\n   \n\n  \n\n Level: SAP BRIM CC Consultant\n   \n\n  \n\n As an experienced Consultant at Deloitte Consulting, you will be responsible for individually delivering high\\-quality work products within due timelines. Need\\-basis you will be mentoring and/or directing junior team members/liaising with onsite/offshore teams to understand the functional requirements.\n   \n\n  \n\n Work you’ll do:\n   \n\n  \n\n As an SAP BRIM CC Consultant, you will develop programs across all RICEFW components and process areas, ensuring high\\-quality deliverables in line with our CMMI\\-certified standards. Responsibilities include preparing functional specifications and performing thorough functional unit testing. You will be accountable for maintaining comprehensive documentation throughout the build phase and actively participating in review processes, including self and peer reviews.\n   \n\n  \n\n* Collaborate with functional teams for issue resolution\n* Track timesheets accurately\n* Use project management tools as trained\n* Capture minutes of meetings (MOM) during technical reviews\n* Demonstrate strong attention to detail and commitment to quality\n* Work effectively within structured, process\\-driven environments\n\n\n The Team:\n   \n\n  \n\n Deloitte’s SAP Service Line is among the world’s largest, with 8,000 global practitioners and over 1,700 SAP implementation projects completed. More than half our consultants have 10\\+ years of experience, and Deloitte has been an SAP Global Partner — Services since 1989\\. We offer a full range of SAP services, from business case development to deployment, supported by nine solution centers and proprietary accelerators that enhance project delivery. Our CMMI Level 5 and SAS 70\\-certified practice covers S4 Hana, BRIM , NetWeaver, BO, Development, BASIS \\& Infrastructure, and serves all functional areas and industry sectors.\n   \n\n  \n\n Qualifications:\n   \n\n  \n\n Must have Skills:\n   \n\n  \n\n* 4\\- 6 years of hands\\-on Experience in SAP BRIM CC\n* Design and Configure rating and charging logic, including Charge Plans, Charges, Rate Tables, and Derivation Rules based on business requirements\n* Set up and maintain Provider Contracts, Subscriber Accounts, Allowances and Discounts\n* Configure Consumption Item properties, Mapping Rules and Business Configuration Rules for usage data processing.\n* Support Billable Items transfer from SAP CC to SAP CI and validate end\\-to\\-end billing flows\n* Coordination with cross functional team to design the SAP CC integrations with BRIM – SOM/CI/CM;\n* Experience in Cross\\-catalog mapping and SOAMANAGER Configuration.\n* Knowledge on Admin Tool and Cockpit for monitoring and administration\n* Performance tuning of SAP CC parameters .\n* Conduct Fit\\-Gap analysis between business requirements and SAP BRIM solutions\n* Good communication and stakeholder management skills .\n\n\n Good to Have.\n   \n\n  \n\n* SAP BRIM Certified .\n* Awareness of current industry trends and developments\n* Exposure to SAP Joule and AI tools like Claude, Copilot, including experience applying AI in day\\-to\\-day delivery activities.\n\n\n Education:\n   \n\n  \n\n* BE/ B.Tech /M.C.A./ M.Sc (CS) degree or equivalent from accredited university\n\n\n Location:\n   \n\n  \n\n* Bengaluru/Hyderabad/Pune/Chennai\n\n\n \\#EPOrganicNovFY27 \\#EPOrganicNovFY27SAP\n   \n\n  \n\n**\\#FY27ReferralCampaignDec**\n**Our purpose**\n Deloitte’s purpose is to make an impact that matters for our people, clients, and communities. At Deloitte, purpose is synonymous with how we work every day. It defines who we are. Our purpose comes through in our work with clients that enables impact and value in their organizations, as well as through our own investments, commitments, and actions across areas that help drive positive outcomes for our communities.\n   \n\n  \n\n**Our people and culture**\n Our inclusive culture empowers our people to be who they are, contribute their unique perspectives, and make a difference individually and collectively. It enables us to leverage different ways of thinking, ideas and perspectives, and bring more creativity and innovation to help solve our clients’ most complex challenges. This makes Deloitte one of the most rewarding places to work.\n   \n\n  \n\n**Professional development**\n At Deloitte, professionals have the opportunity to work with some of the best and discover what works best for them. Here, we prioritize professional growth, offering diverse learning and networking opportunities to help accelerate careers and enhance leadership skills. Our state\\-of\\-the\\-art DU: The Leadership Center in India, located in Hyderabad, represents a tangible symbol of our commitment to the holistic growth and development of our people. Explore DU: The Leadership Center in India .\n   \n\n  \n\n**Benefits To Help You Thrive**\n At Deloitte, we know that great people make a great organization. Our comprehensive rewards program helps us deliver a distinctly Deloitte experience that helps that empowers our professionals to thrive mentally, physically, and financially—and live their purpose. To support our professionals and their loved ones, we offer a broad range of benefits. Eligibility requirements may be based on role, tenure, type of employment and/ or other criteria. Learn more about what working at Deloitte can mean for you.\n   \n\n  \n\n**Recruiting tips**\n From developing a stand out resume to putting your best foot forward in the ",
+   "query": "SAP Hybris Billing",
+   "id": "b47b5858f0856a2e",
+   "region": "India",
+   "sources": [
+    "linkedin"
+   ],
+   "first_seen": "2026-12-30",
+   "repost_count": 0
+  },
+  {
+   "title": "SAP BRIM Subscription Order Management (SOM)-Senior Consultant",
+   "company": "Deloitte",
+   "location": "Hyderabad, Telangana, India",
+   "remote": false,
+   "posted_at": "2026-12-26",
+   "apply_url": "https://www.linkedin.com/jobs/view/4497523138",
+   "listing_url": "https://www.linkedin.com/jobs/view/4497523138",
+   "job_type": "",
+   "salary": "",
+   "description": "",
+   "query": "SAP Subscription Order Management",
+   "id": "b2351b42e3c0dee7",
+   "region": "India",
+   "sources": [
+    "linkedin"
+   ],
+   "first_seen": "2026-12-30",
+   "repost_count": 0
+  },
   {
    "title": "SAP Consultant -BRIM SOM AMS",
    "company": "KPMG",
@@ -237,87 +337,27 @@
    "repost_count": 0
   },
   {
-   "title": "SAP-BRIM Convergent Charging (CC)-Consultant",
+   "title": "SAP BRIM Subscription Order Management (SOM)-Senior Consultant",
    "company": "Deloitte",
-   "location": "Multiple (4): Bengaluru, Karnataka, India, Pune Division, Maharashtra, India, Chennai, Tamil Nadu, India, Hyderabad, Telangana, India",
+   "location": "Pune Division, Maharashtra, India",
    "remote": false,
    "posted_at": "2026-12-26",
-   "apply_url": "https://www.linkedin.com/jobs/view/4497526067",
-   "listing_url": "https://www.linkedin.com/jobs/view/4497526067",
+   "apply_url": "https://www.linkedin.com/jobs/view/4497510701",
+   "listing_url": "https://www.linkedin.com/jobs/view/4497510701",
    "job_type": "fulltime",
    "salary": "",
-   "description": "**Summary**\n**Position Summary**\n Enterprise Performance\n   \n\n  \n\n Our Enterprise Performance team is at the forefront of enterprise technology, working across finance, supply chain, and IT operations to support the delivery of holistic performance improvement and digital transformation. We support Deloitte client service teams of strategic advisors and architects, differentiated by our industry depth to help collaborate with leading insights providers and leverage your experience in strategy, process design, technology enablement, and operational services to enable the heart of business solutions\n   \n\n  \n\n Position Summary :\n   \n\n  \n\n Level: SAP BRIM CC Consultant\n   \n\n  \n\n As an experienced Consultant at Deloitte Consulting, you will be responsible for individually delivering high\\-quality work products within due timelines. Need\\-basis you will be mentoring and/or directing junior team members/liaising with onsite/offshore teams to understand the functional requirements.\n   \n\n  \n\n Work you’ll do:\n   \n\n  \n\n As an SAP BRIM CC Consultant, you will develop programs across all RICEFW components and process areas, ensuring high\\-quality deliverables in line with our CMMI\\-certified standards. Responsibilities include preparing functional specifications and performing thorough functional unit testing. You will be accountable for maintaining comprehensive documentation throughout the build phase and actively participating in review processes, including self and peer reviews.\n   \n\n  \n\n* Collaborate with functional teams for issue resolution\n* Track timesheets accurately\n* Use project management tools as trained\n* Capture minutes of meetings (MOM) during technical reviews\n* Demonstrate strong attention to detail and commitment to quality\n* Work effectively within structured, process\\-driven environments\n\n\n The Team:\n   \n\n  \n\n Deloitte’s SAP Service Line is among the world’s largest, with 8,000 global practitioners and over 1,700 SAP implementation projects completed. More than half our consultants have 10\\+ years of experience, and Deloitte has been an SAP Global Partner — Services since 1989\\. We offer a full range of SAP services, from business case development to deployment, supported by nine solution centers and proprietary accelerators that enhance project delivery. Our CMMI Level 5 and SAS 70\\-certified practice covers S4 Hana, BRIM , NetWeaver, BO, Development, BASIS \\& Infrastructure, and serves all functional areas and industry sectors.\n   \n\n  \n\n Qualifications:\n   \n\n  \n\n Must have Skills:\n   \n\n  \n\n* 4\\- 6 years of hands\\-on Experience in SAP BRIM CC\n* Design and Configure rating and charging logic, including Charge Plans, Charges, Rate Tables, and Derivation Rules based on business requirements\n* Set up and maintain Provider Contracts, Subscriber Accounts, Allowances and Discounts\n* Configure Consumption Item properties, Mapping Rules and Business Configuration Rules for usage data processing.\n* Support Billable Items transfer from SAP CC to SAP CI and validate end\\-to\\-end billing flows\n* Coordination with cross functional team to design the SAP CC integrations with BRIM – SOM/CI/CM;\n* Experience in Cross\\-catalog mapping and SOAMANAGER Configuration.\n* Knowledge on Admin Tool and Cockpit for monitoring and administration\n* Performance tuning of SAP CC parameters .\n* Conduct Fit\\-Gap analysis between business requirements and SAP BRIM solutions\n* Good communication and stakeholder management skills .\n\n\n Good to Have.\n   \n\n  \n\n* SAP BRIM Certified .\n* Awareness of current industry trends and developments\n* Exposure to SAP Joule and AI tools like Claude, Copilot, including experience applying AI in day\\-to\\-day delivery activities.\n\n\n Education:\n   \n\n  \n\n* BE/ B.Tech /M.C.A./ M.Sc (CS) degree or equivalent from accredited university\n\n\n Location:\n   \n\n  \n\n* Bengaluru/Hyderabad/Pune/Chennai\n\n\n \\#EPOrganicNovFY27 \\#EPOrganicNovFY27SAP\n   \n\n  \n\n**\\#FY27ReferralCampaignDec**\n**Our purpose**\n Deloitte’s purpose is to make an impact that matters for our people, clients, and communities. At Deloitte, purpose is synonymous with how we work every day. It defines who we are. Our purpose comes through in our work with clients that enables impact and value in their organizations, as well as through our own investments, commitments, and actions across areas that help drive positive outcomes for our communities.\n   \n\n  \n\n**Our people and culture**\n Our inclusive culture empowers our people to be who they are, contribute their unique perspectives, and make a difference individually and collectively. It enables us to leverage different ways of thinking, ideas and perspectives, and bring more creativity and innovation to help solve our clients’ most complex challenges. This makes Deloitte one of the most rewarding places to work.\n   \n\n  \n\n**Professional development**\n At Deloitte, professionals have the opportunity to work with some of the best and discover what works best for them. Here, we prioritize professional growth, offering diverse learning and networking opportunities to help accelerate careers and enhance leadership skills. Our state\\-of\\-the\\-art DU: The Leadership Center in India, located in Hyderabad, represents a tangible symbol of our commitment to the holistic growth and development of our people. Explore DU: The Leadership Center in India .\n   \n\n  \n\n**Benefits To Help You Thrive**\n At Deloitte, we know that great people make a great organization. Our comprehensive rewards program helps us deliver a distinctly Deloitte experience that helps that empowers our professionals to thrive mentally, physically, and financially—and live their purpose. To support our professionals and their loved ones, we offer a broad range of benefits. Eligibility requirements may be based on role, tenure, type of employment and/ or other criteria. Learn more about what working at Deloitte can mean for you.\n   \n\n  \n\n**Recruiting tips**\n From developing a stand out resume to putting your best foot forward in the ",
-   "query": "SAP BRIM",
-   "id": "d88bb1ff6aebf2b3",
+   "description": "**Summary**\n**Position Summary**\n Enterprise Performance\n   \n\n  \n\n Our Enterprise Performance team is at the forefront of enterprise technology, working across finance, supply chain, and IT operations to support the delivery of holistic performance improvement and digital transformation. We support Deloitte client service teams of strategic advisors and architects, differentiated by our industry depth to help collaborate with leading insights providers and leverage your experience in strategy, process design, technology enablement, and operational services to enable the heart of business solutions\n   \n\n  \n\n Position Summary:\n   \n\n  \n\n Level: SAP BRIM Subscription Order Management (SOM) Consultant\n   \n\n  \n\n As an experienced Consultant at Deloitte Consulting, you will be responsible for individually delivering high\\-quality work products within due timelines by managing the team and stakeholders. Need\\-basis you will be mentoring and/or directing junior team members/liaising with onsite/offshore teams to understand the functional requirements .\n   \n\n  \n\n Work you’ll do:\n   \n\n  \n\n As an SAP BRIM C I Senior Consultant, you will lead the design and build a solution across all RICEFW components and process areas, ensuring high\\-quality deliverables in line with our CMMI\\-certified standards. You will guide and manage a team of consultants, serve as a technical point of escalation, and uphold delivery governance across the build phase. Responsibilities include reviewing and challenging functional specifications, overseeing technical documentation, translating requirements into efficient and scalable solutions Collaborate with functional teams for issue resolution\n   \n\n  \n\n* Track time sheets accurately.\n* Lead, mentor, and coach a team of consultants and analysts, assigning work, tracking progress, and ensuring on\\-time, high\\-quality delivery\n* Perform and oversee C I Configuration and design reviews, ensuring adherence to development standards and best practices.\n* Use project management tools as trained\n* Prepare and present status updates, escalations, and governance reports to project managers and stakeholders\n* Demonstrate strong attention to detail and commitment to quality\n\n\n The Team:\n   \n\n  \n\n Deloitte’s SAP Service Line is among the world’s largest, with 8,000 global practitioners and over 1,700 SAP implementation projects completed. More than half our consultants have 10\\+ years of experience, and Deloitte has been an SAP Global Partner — Services since 1989\\. We offer a full range of SAP services, from business case development to deployment, supported by nine solution centers and proprietary accelerators that enhance project delivery. Our CMMI Level 5 and SAS 70\\-certified practice covers S4 Hana, BRIM, NetWeaver, BO, Development, BASIS \\& Infrastructure, and serves all functional areas and industry sectors.\n   \n\n  \n\n Qualifications:\n   \n\n  \n\n Must have Skills:\n   \n\n  \n\n* 6\\-10 years of hands\\-on Experience in SAP BRIM SOM along with E2E process of BRIM\n* Hands\\-on experience in at least 2 \\-3 full\\-life\\-lifecycle SAP BRIM implementations, from blueprint through hypercare and support\n* Analyze business requirements and translate them into SAP SOM functional and technical solutions.\n* Design \\& configure SAP Subscription Order Management (SOM) processes and OTC processes .\n* Design and manage service specifications, service orders , subscription contracts, provider contracts , fulfillment, and orchestration processes.\n* Support end\\-to\\-end subscription lifecycle management, including order capture, fulfilment, change management \\- renewals, upgrades, cancellations and other relevant change processes.\n* Integrate SAP SOM with SAP BRIM components such as SAP CC and CI .\n* Able to understand End to End business flow and interaction of SAP with Non – SAP systems.\n* Good communication and stakeholder management skills.\n* Prepare functional /technical documentation according to business requirements.\n\n\n Good to h ave skills\n   \n\n  \n\n* SAP BRIM Certified.\n* Awareness of current industry trends and developments\n* Exposure to SAP Joule and AI tools like Claude, Copilot, including experience applying AI in day\\-to\\-day delivery activities.\n\n\n Education:\n   \n\n  \n\n* BE/ B.Tech /M.C.A./ M.Sc (CS) degree or equivalent from accredited university\n\n\n Location:\n   \n\n  \n\n* Bengaluru/Hyderabad/Pune/Chennai\n\n\n \\#EPOrganicNovFY27 \\#EPOrganicNovFY27SAP\n   \n\n  \n\n**\\#FY27ReferralCampaignDec**\n**Our purpose**\n Deloitte’s purpose is to make an impact that matters for our people, clients, and communities. At Deloitte, purpose is synonymous with how we work every day. It defines who we are. Our purpose comes through in our work with clients that enables impact and value in their organizations, as well as through our own investments, commitments, and actions across areas that help drive positive outcomes for our communities.\n   \n\n  \n\n**Our people and culture**\n Our inclusive culture empowers our people to be who they are, contribute their unique perspectives, and make a difference individually and collectively. It enables us to leverage different ways of thinking, ideas and perspectives, and bring more creativity and innovation to help solve our clients’ most complex challenges. This makes Deloitte one of the most rewarding places to work.\n   \n\n  \n\n**Professional development**\n At Deloitte, professionals have the opportunity to work with some of the best and discover what works best for them. Here, we prioritize professional growth, offering diverse learning and networking opportunities to help accelerate careers and enhance leadership skills. Our state\\-of\\-the\\-art DU: The Leadership Center in India, located in Hyderabad, represents a tangible symbol of our commitment to the holistic growth and development of our people. Explore DU: The Leadership Center in India .\n   \n\n  \n\n**Benefits To Help You Thrive**\n At Deloitte, we know that great people make a great organization. Our comprehensive rewards program h",
+   "query": "SAP Subscription Order Management",
+   "id": "46185c50d2919e2e",
    "region": "India",
    "sources": [
     "linkedin"
    ],
-   "locations": [
-    "Bengaluru, Karnataka, India",
-    "Pune Division, Maharashtra, India",
-    "Chennai, Tamil Nadu, India",
-    "Hyderabad, Telangana, India"
-   ],
-   "first_seen": "2026-12-27",
-   "repost_count": 0
-  },
-  {
-   "title": "SAP BRIM Convergent Charging CC-Senior Consultant",
-   "company": "Deloitte",
-   "location": "Multiple (4): Bengaluru, Karnataka, India, Hyderabad, Telangana, India, Chennai, Tamil Nadu, India, Pune Division, Maharashtra, India",
-   "remote": false,
-   "posted_at": "2026-12-26",
-   "apply_url": "https://www.linkedin.com/jobs/view/4497528056",
-   "listing_url": "https://www.linkedin.com/jobs/view/4497528056",
-   "job_type": "fulltime",
-   "salary": "",
-   "description": "**Summary**\n**Position Summary**\n Enterprise Performance\n   \n\n  \n\n Our Enterprise Performance team is at the forefront of enterprise technology, working across finance, supply chain, and IT operations to support the delivery of holistic performance improvement and digital transformation. We support Deloitte client service teams of strategic advisors and architects, differentiated by our industry depth to help collaborate with leading insights providers and leverage your experience in strategy, process design, technology enablement, and operational services to enable the heart of business solutions\n   \n\n  \n\n Position Summary :\n   \n\n  \n\n Level: SAP BRIM CC Senior Consultant\n   \n\n  \n\n As an experienced Consultant at Deloitte Consulting, you will be responsible for individually delivering high\\-quality work products within due timelines by managing the team and stakeholders . Need\\-basis you will be mentoring and/or directing junior team members/liaising with onsite/offshore teams to understand the functional requirements.\n   \n\n  \n\n Work you’ll do:\n   \n\n  \n\n As an SAP BRIM CC Senior Consultant, you will lead the design and build a solution across all RICEFW components and process areas, ensuring high\\-quality deliverables in line with our CMMI\\-certified standards. You will guide and manage a team of consultants, serve as a technical point of escalation, and uphold delivery governance across the build phase. Responsibilities include reviewing and challenging functional specifications, overseeing technical documentation, translating requirements into efficient and scalable solutions Collaborate with functional teams for issue resolution\n   \n\n  \n\n* Track time sheets accurately .\n* Lead, mentor, and coach a team of consultants and analysts, assigning work, tracking progress, and ensuring on\\-time, high\\-quality delivery\n* Perform and oversee CC Configuration and design reviews, ensuring adherence to development standards and best practices .\n* Use project management tools as trained\n* Prepare and present status updates, escalations, and governance reports to project managers and stakeholders\n* Demonstrate strong attention to detail and commitment to quality\n\n\n The Team:\n   \n\n  \n\n Deloitte’s SAP Service Line is among the world’s largest, with 8,000 global practitioners and over 1,700 SAP implementation projects completed. More than half our consultants have 10\\+ years of experience, and Deloitte has been an SAP Global Partner — Services since 1989\\. We offer a full range of SAP services, from business case development to deployment, supported by nine solution centers and proprietary accelerators that enhance project delivery. Our CMMI Level 5 and SAS 70\\-certified practice covers S4 Hana, CRM, NetWeaver, BO, Development, BASIS \\& Infrastructure, and serves all functional areas and industry sectors.\n   \n\n  \n\n Qualifications:\n   \n\n  \n\n Must have Skills:\n   \n\n  \n\n* 6\\-10 years of hands\\-on Experience in SAP BRIM CC along with E2E process of BRI M.\n* Hands\\-on experience in at least 2 \\-3 full\\-lifecycle SAP BRIM implementations, from blueprint through hypercare and support\n* Experience owning end\\-to\\-end technical delivery for CC workstreams, including estimation, planning, and tracking against milestones\n* Design and Configure rating and charging logic, including Charge Plans, Charges, Rate Tables, and Derivation Rules based on business requirements\n* Configure Consumption Item properties, Mapping Rules and Business Configuration Rules for usage data processing.\n* Coordination with cross functional team to design the SAP CC integrations with BRIM – SOM/CI/CM;\n* Performance tuning of SAP CC parameters .\n\n\n Good to h ave skills .\n   \n\n  \n\n* SAP BRIM Certified .\n* Awareness of current industry trends and developments\n* Exposure to SAP Joule and AI tools like Claude, Copilot etc., including experience applying AI in day\\-to\\-day delivery activities.\n\n\n Education:\n   \n\n  \n\n* BE/ B.Tech /M.C.A./ M.Sc (CS) degree or equivalent from accredited university\n\n\n Location:\n   \n\n  \n\n* Bengaluru/Hyderabad/Pune/Chennai\n\n\n \\#EPOrganicNovFY27 \\#EPOrganicNovFY27SAP\n   \n\n  \n\n**\\#FY27ReferralCampaignDec**\n**Our purpose**\n Deloitte’s purpose is to make an impact that matters for our people, clients, and communities. At Deloitte, purpose is synonymous with how we work every day. It defines who we are. Our purpose comes through in our work with clients that enables impact and value in their organizations, as well as through our own investments, commitments, and actions across areas that help drive positive outcomes for our communities.\n   \n\n  \n\n**Our people and culture**\n Our inclusive culture empowers our people to be who they are, contribute their unique perspectives, and make a difference individually and collectively. It enables us to leverage different ways of thinking, ideas and perspectives, and bring more creativity and innovation to help solve our clients’ most complex challenges. This makes Deloitte one of the most rewarding places to work.\n   \n\n  \n\n**Professional development**\n At Deloitte, professionals have the opportunity to work with some of the best and discover what works best for them. Here, we prioritize professional growth, offering diverse learning and networking opportunities to help accelerate careers and enhance leadership skills. Our state\\-of\\-the\\-art DU: The Leadership Center in India, located in Hyderabad, represents a tangible symbol of our commitment to the holistic growth and development of our people. Explore DU: The Leadership Center in India .\n   \n\n  \n\n**Benefits To Help You Thrive**\n At Deloitte, we know that great people make a great organization. Our comprehensive rewards program helps us deliver a distinctly Deloitte experience that helps that empowers our professionals to thrive mentally, physically, and financially—and live their purpose. To support our professionals and their loved ones, we offer a broad range of benefits. Eligibility requirements may be based on role, tenure, ty",
-   "query": "SAP BRIM",
-   "id": "c2b453597e4a33c8",
-   "region": "India",
-   "sources": [
-    "linkedin"
-   ],
-   "locations": [
-    "Bengaluru, Karnataka, India",
-    "Hyderabad, Telangana, India",
-    "Chennai, Tamil Nadu, India",
-    "Pune Division, Maharashtra, India"
-   ],
-   "first_seen": "2026-12-27",
-   "repost_count": 0
-  },
-  {
-   "title": "Senior SAP SD SOM Functional Analyst",
-   "company": "Globant",
-   "location": "Karnataka, India",
-   "remote": false,
-   "posted_at": "2026-12-25",
-   "apply_url": "https://www.linkedin.com/jobs/view/4497512365",
-   "listing_url": "https://www.linkedin.com/jobs/view/4497512365",
-   "job_type": "fulltime",
-   "salary": "",
-   "description": "At Globant, we are working to make the world a better place, one step at a time. We enhance business development and enterprise solutions to prepare them for a digital future. With a diverse and talented team present in more than 36 countries, we are strategic partners to leading global companies in their business process transformation.\n   \n\n  \n\n We seek a SAP SD senior\\-Level who shares our passion for innovation and change. We help businesses transform via augmented processes and the continual enhancement of their enterprise architecture. We provide the expertise to enable organizations to take advantage of the latest in machine learning and data science platforms and services. Come be a part of the team to transform, innovate and optimize.\n   \n\n  \n\n Experience \\- 7 to 10 years\n   \n\n  \n\n What will help you succeed?\n   \n\n  \n\n* Deep SAP SOM Expertise: Proven hands\\-on functional experience in SAP BRIM with a strong focus on Subscription Order Management (subscription contracts, change processes, master agreements, and product modeling)—candidates with purely SD backgrounds and limited SOM exposure will not be considered.\n* BRIM Integration Mastery: Solid understanding of the end\\-to\\-end SOM\\-to\\-CI flow and hands\\-on experience configuring and debugging ODI steps.\n* Strong SAP SD Foundation: Completion of at least two full\\-lifecycle SAP SD projects, with solid exposure to SD pricing, end\\-to\\-end Order\\-to\\-Cash (O2C), and IDocs/interface troubleshooting.\n* Analytical \\& Communication Skills: Ability to independently analyze integration bottlenecks across SOM, SD, and CI and communicate clearly with cross\\-functional teams.\n\n\n This job can be filled in location :\\#Pune \\#Bangalore \\#Hybrid\n   \n\n  \n\n Create with us digital products that people love. We will bring businesses and consumers together through AI technology and creativity, driving digital transformation to impact the world positively.\n   \n\n  \n\n*We may use AI and machine learning technologies in our recruitment process.* \n Globant is an Equal Opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, disability, veteran status, or any other characteristic protected by applicable federal, state, or local law. Globant is also committed to providing reasonable accommodations for qualified individuals with disabilities in our job application procedures. If you need assistance or an accommodation due to a disability, please let your recruiter know.\n   \n\n  \n\n Final compensation offered is based on multiple factors such as the specific role, hiring location, as well as individual skills, experience, and qualifications. In addition to competitive salaries, we offer a comprehensive benefits package. Learn more about life at Globant here: Globant Experience Guide.",
-   "query": "SAP BRIM",
-   "id": "606fd7b19ef2b19a",
-   "region": "India",
-   "sources": [
-    "linkedin"
-   ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-28",
    "repost_count": 0
   }
  ],
- "expired": [
-  {
-   "id": "a9dd73f7b9e86fb8",
-   "company": "Deloitte",
-   "title": "SAP FI Analyst",
-   "location": "KA, IN",
-   "gone": "2026-12-29"
-  }
- ],
+ "expired": [],
  "reposts": [
   {
    "id": "823f524a0d1fb5f0",
@@ -1034,6 +1074,12 @@
    "reposts": 1
   },
   {
+   "id": "a29c9966b4898587",
+   "company": "VMC Soft Technologies, Inc",
+   "title": "SAP BRIM Convergent Mediation (CM) Consultant",
+   "reposts": 1
+  },
+  {
    "id": "e4d7109e23f48cc5",
    "company": "EY",
    "title": "SAP - Power and Utilities - IS-U - Senior Manager - Consulting - Location OPEN",
@@ -1061,6 +1107,12 @@
    "id": "9ed830817775a4a6",
    "company": "NVIDIA",
    "title": "Senior SAP SD Business Analyst",
+   "reposts": 1
+  },
+  {
+   "id": "f09916c6e330a619",
+   "company": "Deloitte",
+   "title": "SAP-BRIM Convergent Charging (CC)-Consultant",
    "reposts": 1
   },
   {
