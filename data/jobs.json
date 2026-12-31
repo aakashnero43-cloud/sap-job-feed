@@ -1,39 +1,159 @@
 {
- "generated_at": "2026-12-30T01:45:22+00:00",
+ "generated_at": "2026-12-31T01:29:11+00:00",
  "window_days": 4,
  "counts": {
-  "raw": 317,
-  "relevant": 23,
-  "new_today": 5,
-  "emitted": 17,
+  "raw": 216,
+  "relevant": 26,
+  "new_today": 7,
+  "emitted": 19,
   "expired_today": 0,
   "liveness_checked": 60
  },
  "queries": {
   "planned": 66,
   "run": 66,
-  "failed": 0,
+  "failed": 1,
   "complete": true
  },
  "jobs": [
   {
-   "title": "Principal Product Manager(SAP)",
-   "company": "ZoomInfo",
-   "location": "Vancouver, WA",
-   "remote": false,
-   "posted_at": "2026-12-26",
-   "apply_url": "https://www.linkedin.com/jobs/view/4490533659",
-   "listing_url": "https://www.linkedin.com/jobs/view/4490533659",
+   "title": "SAP S/4 HANA FICO Solution Architect",
+   "company": "Talent Hallmark Solutions",
+   "location": "TS, IN",
+   "remote": true,
+   "posted_at": "2026-12-30",
+   "apply_url": "http://in.indeed.com/job/sap-s4-hana-fico-solution-architect-36e349b1dd5b51ee",
+   "listing_url": "https://in.indeed.com/viewjob?jk=36e349b1dd5b51ee",
    "job_type": "fulltime",
-   "salary": "151900.0 238700.0 USD yearly",
-   "description": "ZoomInfo is where careers accelerate. We move fast, think boldly, and empower you to do the best work of your life. You’ll be surrounded by teammates who care deeply, challenge each other, and celebrate wins. With tools that amplify your impact and a culture that backs your ambition, you won’t just contribute. You’ll make things happen fast.\n   \n\n  \n\n You'll shape how ZoomInfo turns every closed deal into accurate billing and compliant revenue. As our Principal Product Manager for SAP BRIM, you'll own the vision, roadmap and architecture for our Order\\-to\\-Cash platform, connecting Salesforce to SAP BRIM, RAR and FI\\-CA. You'll partner with Finance, Sales Operations, Legal and Engineering to deliver scalable solutions that meet IFRS 15 / ASC 606 standards.\n   \n\n  \n\n What You'll Do\n   \n\n  \n\n* Lead the product roadmap and end\\-to\\-end Order\\-to\\-Cash architecture across Salesforce, SAP BRIM (SOM, CC, CI), RAR, FI\\-CA and FI\\-GL\n* Design revenue recognition models for subscription, milestone and usage\\-based contracts, including event\\-based recognition and automated contract modifications\n* Define standardized IFRS 15 / ASC 606 frameworks, audit trails, reconciliation processes and revenue event triggers\n* Optimize FI\\-CA for accounts receivable, invoice processing, payment handling, dunning and settlements\n* Partner with Sales Operations to integrate Salesforce CPQ with SAP for upsell, upgrade and renewal motions\n* Document process flows, functional specifications and design standards\n* Lead requirements workshops, training and user acceptance testing, and provide post\\-implementation support\n* Evaluate new SAP and Salesforce releases and champion best practices, performance tuning and continuous improvement\n\n\n What You Bring\n   \n\n  \n\n**Must\\-Have**\n* 10\\+ years of Salesforce and SAP Finance experience, including 5\\+ years of deep expertise in SAP RAR and FI\\-CA\n* Strong knowledge of SAP BRIM (SOM, CC, CI) and FI\\-GL integration\n* Expertise in revenue contract management, POB allocation and event\\-based revenue processing in SAP RAR\n* Experience implementing IFRS 15 / ASC 606 compliance frameworks in SAP RAR\n* Hands\\-on experience with SAP S/4HANA implementations and migrations, and strong stakeholder management, problem\\-solving and communication skills\n\n\n**Preferred**\n* SAP certification in BRIM, RAR or S/4HANA Finance\n* Experience with SAP BTP (Business Technology Platform) and cloud\\-based integrations\n* Knowledge of AI/ML\\-based pricing or predictive analytics for billing and revenue management\n* Experience with DevOps methodologies and SAP automation tools\n\n\n Actual compensation offered will be based on factors such as the candidate’s work location, qualifications, skills, experience and/or training. Your recruiter can share more information about the specific salary range for your desired work location during the hiring process. We want our employees and their families to thrive.\n   \n\n  \n\n In addition to comprehensive benefits we offer holistic mind, body and lifestyle programs designed for overall well\\-being. Learn more about ZoomInfo benefits here.\n   \n\n  \n\n Below is the US base salary for this position. Additional compensation such as Bonus, Commission, Equity and other benefits may also apply.\n   \n\n  \n\n $151,900—$238,700 USD\n   \n\n  \n\n**About Us**\n ZoomInfo (NASDAQ: GTM), the all\\-in\\-one AI GTM platform, enables sales, marketing, and customer success teams to execute their go\\-to\\-market strategy with confidence. Powered by the industry's most comprehensive B2B data, including more than 100 million companies, 500 million contacts, and billions of signals, ZoomInfo delivers the intelligence, automation, and integrations that modern revenue teams need to identify, engage, and convert their best buyers.\n   \n\n  \n\n ZoomInfo is committed to protecting your privacy when you apply for jobs with us. Please review our Job Applicant Privacy Notice for more details on how we handle your personal information.\n   \n\n  \n\n ZoomInfo may use a software\\-based assessment as part of the recruitment process. More information about this tool, including the results of the most recent bias audit, is available here.\n   \n\n  \n\n ZoomInfo is proud to be an equal opportunity employer, hiring based on qualifications, merit, and business needs, and does not discriminate based on protected status. We welcome all applicants and are committed to providing equal employment opportunities regardless of sex, race, age, color, national origin, sexual orientation, gender identity, marital status, disability status, religion, protected military or veteran status, medical condition, or any other characteristic protected by applicable law. We also consider qualified candidates with criminal histories in accordance with legal requirements.\n   \n\n  \n\n For Massachusetts Applicants: It is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this law shall be subject to criminal penalties and civil liability. ZoomInfo does not administer lie detector tests to applicants in any location.",
-   "query": "SAP Hybris Billing",
-   "id": "dbc20aed76ca915e",
+   "salary": "",
+   "description": "Job Description:\n\nAn SAP S/4 HANA FICO Solution Architect owns the end\\-to\\-end financial architecture for\n\nS/4HANA transformations—bridging CFO/controller requirements, clean\\-core design standards, and cross\\-module integration. looking for about 10–20\\+ years of SAP experience with hands\\-on\n\nS/4HANA implementation leadership.\n\nRole Overview\n\nLead solution design, governance, and delivery across Greenfield, Brownfield, and Selective Data Transition\n\nprograms. You will act as the senior Finance authority with executive stakeholders, translate accounting and\n\nregulatory needs into scalable S/4HANA designs, and mentor functional/technical teams.\n\nKey Responsibilities\n\n* Architecture \\& Design: Own end\\-to\\-end design for General Ledger (Universal Journal / ACDOCA), AP, AR, Asset Accounting, Bank Accounting, Tax, Intercompany Accounting, and Financial Close.\n* Controlling \\& Reporting: Guide Cost Center/Profit Center Accounting, Product Costing, Material Ledger, CO\\-PA/Margin Analysis, Group Reporting, and embedded analytics/Fiori.\n* Transformation \\& Clean Core: Lead Fit\\-to\\-Standard workshops, assess S/4HANA simplifications, challenge unnecessary RICEFW customizations, and align with SAP Activate and clean\\-core principles.\n* Cross\\-Module Integration: Coordinate Finance touchpoints across MM, SD, PP, QM, EWM, PS, and Treasury (plus interfaces, data migration, cutover, and hypercare).\n* Advisory \\& Presales: Support discovery assessments, estimates, SOW/architecture reviews, and mentoring across global delivery teams.\n\nRequired Qualifications \\& Skills\n\n* Experience: 10–20\\+ years in SAP Finance/FICO with multiple full\\-cycle S/4HANA transformation implementations as a Lead/Architect (some roles specify 6\\+ years for mid\\-senior tracks).\n* Core Stack: Deep S/4HANA Finance knowledge (Universal Journal, Business Partner, New Asset Accounting, parallel ledgers, document splitting) and strong CO integration.\n* Education \\& Certs: Degree in Finance/Accounting/CS/Engineering; CA/CMA/CPA/ICWA and SAP S/4HANA Finance certifications are strong plusses.\n* Bonus Skills: Central Finance, Group Reporting, Advanced Financial Closing, FSCM/Treasury, SAP Signavio, Cloud ALM, or BTP.\n* Experience in Greenfiled implementations\n* ECC to S/4 HANA Migrations\n\nPreferred:\n\nUniversal Parallel Accounting\n\nGroup Reporting\n\nCO\\-PA\n\nFSCM \\& BRIM\n\nTRM\n\nMS Enterprise\n\nSAP S/4 HANA Finance Advisory\n\nPay: ₹3,000,000\\.00 \\- ₹5,000,000\\.00 per year\n\nBenefits:\n\n* Provident Fund\n\nWork Location: Hybrid remote in Hyderabad, Telangana",
+   "query": "SAP BRIM",
+   "id": "0415b5d190d4e1ef",
+   "region": "India",
+   "sources": [
+    "indeed"
+   ],
+   "first_seen": "2026-12-31",
+   "repost_count": 0
+  },
+  {
+   "title": "SAP BRIM CM Consultant",
+   "company": "SARANSH SOFTWARE SOLUTIONS PRIVATE LIMITED",
+   "location": "Dublin, OH",
+   "remote": false,
+   "posted_at": "2026-12-29",
+   "apply_url": "https://www.linkedin.com/jobs/view/4506218847",
+   "listing_url": "https://www.linkedin.com/jobs/view/4506218847",
+   "job_type": "contract",
+   "salary": "",
+   "description": "Role Summary\n \n\n\n\n Seeking an experienced SAP BRIM Convergent Mediation (CM) Consultant with strong expertise in SAP BRIM, usage mediation, Java development, and high\\-volume transaction processing environments.\n \n\n\n\n  \n\n\n\n\n\n Key Responsibilities\n \n\n\n\n • Configure and support SAP BRIM Convergent Mediation (CM) including Mediation Zones, workflows, pipelines, routing, filtering, and event processing.\n \n\n\n\n • Develop Java\\-based mediation rules, validations, transformations, and data enrichment logic.\n \n\n\n\n • Manage usage/event data processing, normalization, aggregation, duplicate detection, and error handling.\n \n\n\n\n • Integrate CM with external systems using SFTP, APIs, EDI, and file\\-based interfaces.\n \n\n\n\n • Support end\\-to\\-end Quote\\-to\\-Cash processes across SAP BRIM components including CM, CC, CI, and FI\\-CA.\n \n\n\n\n • Perform troubleshooting, performance tuning, monitoring, and production support for mediation pipelines.\n \n\n\n\n  \n\n\n\n\n\n Required Skills\n \n\n\n\n • 7\\+ years of SAP BRIM experience with strong focus on Convergent Mediation (CM).\n \n\n\n\n • Hands\\-on expertise in Mediation Zones, Pipelines, Routing, Filtering, and Event Processing.\n \n\n\n\n • Strong Java development/scripting skills.\n \n\n\n\n • Experience with high\\-volume usage and billing data processing.\n \n\n\n\n • Knowledge of SAP Convergent Charging (CC), Convergent Invoicing (CI), and FI\\-CA.\n \n\n\n\n • Experience with SFTP, EDI, APIs, and system integrations.\n \n\n\n\n • Strong analytical, troubleshooting, and communication skills.\n \n\n\n\n Education\n \n\n\n\n • Bachelor's degree in Computer Science, Information Systems, Engineering, or related field.\n \n\n\n\n • Equivalent combination of education and relevant experience will be considered.\n \n\n\n\n Experience Level",
+   "query": "SAP BRIM",
+   "id": "0c946af07c53c42d",
    "region": "US",
    "sources": [
     "linkedin"
    ],
-   "first_seen": "2026-12-30",
+   "first_seen": "2026-12-31",
+   "repost_count": 0
+  },
+  {
+   "title": "Senior FICA CI Consultant",
+   "company": "Mobolutions",
+   "location": "TN, IN",
+   "remote": false,
+   "posted_at": "2026-05-05",
+   "apply_url": "https://mobolutions.zohorecruit.com/jobs/Careers/670044000011101041/Senior-FICA-CI-Consultant?source=CareerSite",
+   "listing_url": "https://in.indeed.com/viewjob?jk=dda6a4e2e40093f5",
+   "job_type": "fulltime",
+   "salary": "",
+   "description": "**Job Information**\n-------------------\n\n\n* Date Opened 05/05/2026\n* Industry IT Services\n* Job Type Full time\n* Work Experience 5\\-8 years\n* City Chennai\n* State/Province Tamil Nadu\n* Country India\n* Zip/Postal Code 600096\n**Job Description**\n-------------------\n\n\nSenior FICA CI Consultant  \n\n  \n\n  \n\nSAP CI (Convergent Invoice) \\& FICA:  \n\nAt least two projects experience for implementation of BRIM Convergent Invoicing (CI) and Contract accounts (FICA).  \n\n\nMust have a strong understanding of SAP BRIM functionalities across SOM, CC and CI\\-Billable items management\\-Creating and monitoring billable items FICA\\- AP/AR and Dunning Processes.  \n\n\nMust have knowledge on Scheduling Billing and Invoicing, Billing process configuration for selection, grouping and aggregation, Invoicing process, Execution, Process configuration, invoicing and billing reversal, CC and CI integration, Customization of events in CI and FICA, Invoice outputs from CI.  \n\nPreference: Knowledge on SOM \\& CC, BRIM Certification.  \n\nJOB DESCRIPTION/RESPONSIBILITIES  \n\nSenior FICA/RMCA consultant with hands on experience in configuration and functional designing.  \n\n\nExperience in Convergent Invoicing implementation, integration and support.  \n\n\nAbility to communicate effectively with customers, end users and internal project teams.  \n\n\nShould also have good overall SAP FI skills.  \n\n\nCandidate must demonstrate through past project experiences solid knowledge gained in the specific areas indicated.  \n\n\nAbility to create clear and concise documentation.  \n\n\nCandidate should have proven track record of working across different phases of SAP implementation life cycle.  \n\n\nBack to Job List I'm interested",
+   "query": "SAP BRIM",
+   "id": "0ca09ff8515c6aef",
+   "region": "India",
+   "sources": [
+    "indeed"
+   ],
+   "first_seen": "2026-12-31",
+   "repost_count": 0
+  },
+  {
+   "title": "SAP BRIM Convergent Charging Consultant",
+   "company": "Infosys",
+   "location": "",
+   "remote": false,
+   "posted_at": "",
+   "apply_url": "https://www.linkedin.com/jobs/view/4505386725",
+   "listing_url": "https://www.linkedin.com/jobs/view/4505386725",
+   "job_type": "fulltime",
+   "salary": "",
+   "description": "**In the assigned Job Role of Package Consultant 3, your Area Of Responsibility will be as below:**\n* Analyze complex business processes to identify optimization opportunities and draft detailed requirement specifications that align with enterprise architecture standards\n* Define and develop solution architecture, steering customization and integration efforts based on thorough business analysis\n* Design and implement advanced customizations basis ERP platform's capabilities and limitations and develop critical software applications in collaboration with the development team\n* Develop and implement complex integration workflows to connect the ERP system with external applications, while leading large\\-scale data migration strategies to ensure data integrity\n* Implement advanced performance optimization strategies focused on scalability, reliability, and user experience, while leading compliance initiatives throughs audits, to uphold security protocols and industry standards\n* Develop detailed documentation for complex ERP customizations and lead training workshops tailored to various user groups, to ensure effective knowledge transfer\n\n\n**Your Contribution To The Team**\n* Expertise in ERP systems, architecture, and advanced customization techniques\n* Ability to design complex integration solutions and guide large\\-scale data migrations\n* Proactive problem\\-solving to streamline complex requirements\n* A strategic mindset to align technical solutions with business goals and market trends.\n* Deep understanding of compliance requirements, security protocols, and performance optimization methodologies\n* Sector specific expertise for high quality project delivery",
+   "query": "SAP BRIM",
+   "id": "61f244330ca9c917",
+   "region": "US",
+   "sources": [
+    "linkedin"
+   ],
+   "first_seen": "2026-12-31",
+   "repost_count": 0
+  },
+  {
+   "title": "Principal SAP BRIM Convergent Mediation Consultant",
+   "company": "Infosys",
+   "location": "US",
+   "remote": false,
+   "posted_at": "2026-12-30",
+   "apply_url": "https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/156262BR?Codes=Indeed",
+   "listing_url": "https://www.indeed.com/viewjob?jk=c0cd6d5da19f5e8c",
+   "job_type": "",
+   "salary": "",
+   "description": "**In the assigned Job Role of Package Consultant 3, your Area Of Responsibility will be as below:**  \n\n* Analyze complex business processes to identify optimization opportunities and draft detailed requirement specifications that align with enterprise architecture standards\n* Define and develop solution architecture, steering customization and integration efforts based on thorough business analysis\n* Design and implement advanced customizations basis ERP platform's capabilities and limitations and develop critical software applications in collaboration with the development team\n* Develop and implement complex integration workflows to connect the ERP system with external applications, while leading large\\-scale data migration strategies to ensure data integrity\n* Implement advanced performance optimization strategies focused on scalability, reliability, and user experience, while leading compliance initiatives throughs audits, to uphold security protocols and industry standards\n* Develop detailed documentation for complex ERP customizations and lead training workshops tailored to various user groups, to ensure effective knowledge transfer\n\n  \n\n**Your contribution to the team:**  \n\n* Expertise in ERP systems, architecture, and advanced customization techniques\n* Ability to design complex integration solutions and guide large\\-scale data migrations\n* Proactive problem\\-solving to streamline complex requirements\n* A strategic mindset to align technical solutions with business goals and market trends.\n* Deep understanding of compliance requirements, security protocols, and performance optimization methodologies\n* Sector specific expertise for high quality project delivery",
+   "query": "SAP BRIM",
+   "id": "1466912cf365d489",
+   "region": "US",
+   "sources": [
+    "indeed"
+   ],
+   "first_seen": "2026-12-31",
+   "repost_count": 0
+  },
+  {
+   "title": "Principal SAP BRIM Convergent Mediation Consultant",
+   "company": "Infosys",
+   "location": "",
+   "remote": false,
+   "posted_at": "",
+   "apply_url": "https://www.linkedin.com/jobs/view/4505390426",
+   "listing_url": "https://www.linkedin.com/jobs/view/4505390426",
+   "job_type": "",
+   "salary": "",
+   "description": "",
+   "query": "SAP BRIM",
+   "id": "60da7e0bb9c3c6f1",
+   "region": "US",
+   "sources": [
+    "linkedin"
+   ],
+   "first_seen": "2026-12-31",
+   "repost_count": 0
+  },
+  {
+   "title": "Senior Consultant - SAP BRIM CM",
+   "company": "Deloitte",
+   "location": "New York, NY",
+   "remote": false,
+   "posted_at": "2026-12-27",
+   "apply_url": "https://www.linkedin.com/jobs/view/4497741650",
+   "listing_url": "https://www.linkedin.com/jobs/view/4497741650",
+   "job_type": "",
+   "salary": "",
+   "description": "",
+   "query": "SAP BRIM",
+   "id": "52b96b2eadfcc31d",
+   "region": "US",
+   "sources": [
+    "linkedin"
+   ],
+   "first_seen": "2026-12-31",
    "repost_count": 0
   },
   {
@@ -41,75 +161,15 @@
    "company": "VMC Soft Technologies, Inc",
    "location": "Ohio, United States",
    "remote": false,
-   "posted_at": "",
+   "posted_at": "2026-12-29",
    "apply_url": "https://www.linkedin.com/jobs/view/4505097383",
    "listing_url": "https://www.linkedin.com/jobs/view/4505097383",
    "job_type": "",
    "salary": "",
-   "description": "",
-   "query": "SAP Convergent Invoicing",
+   "description": "Job Title :\n **SAP BRIM Convergent Mediation (CM) Consultant** \n\n\n\n\n Location : Dublin, OH\n \n\n\n\n  \n\n\n\n\n\n JD :\n \n\n\n\n  \n\n\n\n\n\n SAP BRIM CM Consultant\n \n\n\n\n Role Summary\n \n\n\n\n Seeking an experienced SAP BRIM Convergent Mediation (CM) Consultant with strong expertise in SAP BRIM, usage mediation, Java development, and high\\-volume transaction processing environments.\n \n\n\n\n Key Responsibilities\n \n\n\n\n • Configure and support SAP BRIM Convergent Mediation (CM) including Mediation Zones, workflows, pipelines, routing, filtering, and event processing.\n \n\n\n\n • Develop Java\\-based mediation rules, validations, transformations, and data enrichment logic.\n \n\n\n\n • Manage usage/event data processing, normalization, aggregation, duplicate detection, and error handling.\n \n\n\n\n • Integrate CM with external systems using SFTP, APIs, EDI, and file\\-based interfaces.\n \n\n\n\n • Support end\\-to\\-end Quote\\-to\\-Cash processes across SAP BRIM components including CM, CC, CI, and FI\\-CA.\n \n\n\n\n • Perform troubleshooting, performance tuning, monitoring, and production support for mediation pipelines.\n \n\n\n\n Required Skills\n \n\n\n\n • 7\\+ years of SAP BRIM experience with strong focus on Convergent Mediation (CM).\n \n\n\n\n • Hands\\-on expertise in Mediation Zones, Pipelines, Routing, Filtering, and Event Processing.\n \n\n\n\n • Strong Java development/scripting skills.\n \n\n\n\n • Experience with high\\-volume usage and billing data processing.\n \n\n\n\n • Knowledge of SAP Convergent Charging (CC), Convergent Invoicing (CI), and FI\\-CA.\n \n\n\n\n • Experience with SFTP, EDI, APIs, and system integrations.\n \n\n\n\n • Strong analytical, troubleshooting, and communication skills.\n \n\n\n\n Education\n \n\n\n\n • Bachelor's degree in Computer Science, Information Systems, Engineering, or related field.\n \n\n\n\n • Equivalent combination of education and relevant experience will be considered.\n \n\n\n\n Experience Level\n \n\n\n\n 8\\+ Years\n \n\n\n\n Keywords: SAP BRIM, Convergent Mediation (CM), CC, CI, FI\\-CA, Java, Event Processing, Usage Mediation, Quote\\-to\\-Cash, SFTP, EDI, APIs, Billing, Production Support.",
+   "query": "SAP BRIM",
    "id": "430c6b6db1d0d824",
    "region": "US",
-   "sources": [
-    "linkedin"
-   ],
-   "first_seen": "2026-12-30",
-   "repost_count": 0
-  },
-  {
-   "title": "SAP IS-U FICA Consultant",
-   "company": "EWGCS Inc",
-   "location": "",
-   "remote": false,
-   "posted_at": "",
-   "apply_url": "https://www.linkedin.com/jobs/view/4505838564",
-   "listing_url": "https://www.linkedin.com/jobs/view/4505838564",
-   "job_type": "",
-   "salary": "",
-   "description": "",
-   "query": "SAP Convergent Invoicing",
-   "id": "e21398d46a00de19",
-   "region": "Other",
-   "sources": [
-    "linkedin"
-   ],
-   "first_seen": "2026-12-30",
-   "repost_count": 0
-  },
-  {
-   "title": "SAP-BRIM Convergent Charging (CC)-Consultant",
-   "company": "Deloitte",
-   "location": "Pune Division, Maharashtra, India",
-   "remote": false,
-   "posted_at": "2026-12-26",
-   "apply_url": "https://www.linkedin.com/jobs/view/4497506836",
-   "listing_url": "https://www.linkedin.com/jobs/view/4497506836",
-   "job_type": "fulltime",
-   "salary": "",
-   "description": "**Summary**\n**Position Summary**\n Enterprise Performance\n   \n\n  \n\n Our Enterprise Performance team is at the forefront of enterprise technology, working across finance, supply chain, and IT operations to support the delivery of holistic performance improvement and digital transformation. We support Deloitte client service teams of strategic advisors and architects, differentiated by our industry depth to help collaborate with leading insights providers and leverage your experience in strategy, process design, technology enablement, and operational services to enable the heart of business solutions\n   \n\n  \n\n Position Summary :\n   \n\n  \n\n Level: SAP BRIM CC Consultant\n   \n\n  \n\n As an experienced Consultant at Deloitte Consulting, you will be responsible for individually delivering high\\-quality work products within due timelines. Need\\-basis you will be mentoring and/or directing junior team members/liaising with onsite/offshore teams to understand the functional requirements.\n   \n\n  \n\n Work you’ll do:\n   \n\n  \n\n As an SAP BRIM CC Consultant, you will develop programs across all RICEFW components and process areas, ensuring high\\-quality deliverables in line with our CMMI\\-certified standards. Responsibilities include preparing functional specifications and performing thorough functional unit testing. You will be accountable for maintaining comprehensive documentation throughout the build phase and actively participating in review processes, including self and peer reviews.\n   \n\n  \n\n* Collaborate with functional teams for issue resolution\n* Track timesheets accurately\n* Use project management tools as trained\n* Capture minutes of meetings (MOM) during technical reviews\n* Demonstrate strong attention to detail and commitment to quality\n* Work effectively within structured, process\\-driven environments\n\n\n The Team:\n   \n\n  \n\n Deloitte’s SAP Service Line is among the world’s largest, with 8,000 global practitioners and over 1,700 SAP implementation projects completed. More than half our consultants have 10\\+ years of experience, and Deloitte has been an SAP Global Partner — Services since 1989\\. We offer a full range of SAP services, from business case development to deployment, supported by nine solution centers and proprietary accelerators that enhance project delivery. Our CMMI Level 5 and SAS 70\\-certified practice covers S4 Hana, BRIM , NetWeaver, BO, Development, BASIS \\& Infrastructure, and serves all functional areas and industry sectors.\n   \n\n  \n\n Qualifications:\n   \n\n  \n\n Must have Skills:\n   \n\n  \n\n* 4\\- 6 years of hands\\-on Experience in SAP BRIM CC\n* Design and Configure rating and charging logic, including Charge Plans, Charges, Rate Tables, and Derivation Rules based on business requirements\n* Set up and maintain Provider Contracts, Subscriber Accounts, Allowances and Discounts\n* Configure Consumption Item properties, Mapping Rules and Business Configuration Rules for usage data processing.\n* Support Billable Items transfer from SAP CC to SAP CI and validate end\\-to\\-end billing flows\n* Coordination with cross functional team to design the SAP CC integrations with BRIM – SOM/CI/CM;\n* Experience in Cross\\-catalog mapping and SOAMANAGER Configuration.\n* Knowledge on Admin Tool and Cockpit for monitoring and administration\n* Performance tuning of SAP CC parameters .\n* Conduct Fit\\-Gap analysis between business requirements and SAP BRIM solutions\n* Good communication and stakeholder management skills .\n\n\n Good to Have.\n   \n\n  \n\n* SAP BRIM Certified .\n* Awareness of current industry trends and developments\n* Exposure to SAP Joule and AI tools like Claude, Copilot, including experience applying AI in day\\-to\\-day delivery activities.\n\n\n Education:\n   \n\n  \n\n* BE/ B.Tech /M.C.A./ M.Sc (CS) degree or equivalent from accredited university\n\n\n Location:\n   \n\n  \n\n* Bengaluru/Hyderabad/Pune/Chennai\n\n\n \\#EPOrganicNovFY27 \\#EPOrganicNovFY27SAP\n   \n\n  \n\n**\\#FY27ReferralCampaignDec**\n**Our purpose**\n Deloitte’s purpose is to make an impact that matters for our people, clients, and communities. At Deloitte, purpose is synonymous with how we work every day. It defines who we are. Our purpose comes through in our work with clients that enables impact and value in their organizations, as well as through our own investments, commitments, and actions across areas that help drive positive outcomes for our communities.\n   \n\n  \n\n**Our people and culture**\n Our inclusive culture empowers our people to be who they are, contribute their unique perspectives, and make a difference individually and collectively. It enables us to leverage different ways of thinking, ideas and perspectives, and bring more creativity and innovation to help solve our clients’ most complex challenges. This makes Deloitte one of the most rewarding places to work.\n   \n\n  \n\n**Professional development**\n At Deloitte, professionals have the opportunity to work with some of the best and discover what works best for them. Here, we prioritize professional growth, offering diverse learning and networking opportunities to help accelerate careers and enhance leadership skills. Our state\\-of\\-the\\-art DU: The Leadership Center in India, located in Hyderabad, represents a tangible symbol of our commitment to the holistic growth and development of our people. Explore DU: The Leadership Center in India .\n   \n\n  \n\n**Benefits To Help You Thrive**\n At Deloitte, we know that great people make a great organization. Our comprehensive rewards program helps us deliver a distinctly Deloitte experience that helps that empowers our professionals to thrive mentally, physically, and financially—and live their purpose. To support our professionals and their loved ones, we offer a broad range of benefits. Eligibility requirements may be based on role, tenure, type of employment and/ or other criteria. Learn more about what working at Deloitte can mean for you.\n   \n\n  \n\n**Recruiting tips**\n From developing a stand out resume to putting your best foot forward in the ",
-   "query": "SAP Hybris Billing",
-   "id": "b47b5858f0856a2e",
-   "region": "India",
-   "sources": [
-    "linkedin"
-   ],
-   "first_seen": "2026-12-30",
-   "repost_count": 0
-  },
-  {
-   "title": "SAP BRIM Subscription Order Management (SOM)-Senior Consultant",
-   "company": "Deloitte",
-   "location": "Hyderabad, Telangana, India",
-   "remote": false,
-   "posted_at": "2026-12-26",
-   "apply_url": "https://www.linkedin.com/jobs/view/4497523138",
-   "listing_url": "https://www.linkedin.com/jobs/view/4497523138",
-   "job_type": "",
-   "salary": "",
-   "description": "",
-   "query": "SAP Subscription Order Management",
-   "id": "b2351b42e3c0dee7",
-   "region": "India",
    "sources": [
     "linkedin"
    ],
@@ -335,26 +395,6 @@
    ],
    "first_seen": "2026-12-29",
    "repost_count": 0
-  },
-  {
-   "title": "SAP BRIM Subscription Order Management (SOM)-Senior Consultant",
-   "company": "Deloitte",
-   "location": "Pune Division, Maharashtra, India",
-   "remote": false,
-   "posted_at": "2026-12-26",
-   "apply_url": "https://www.linkedin.com/jobs/view/4497510701",
-   "listing_url": "https://www.linkedin.com/jobs/view/4497510701",
-   "job_type": "fulltime",
-   "salary": "",
-   "description": "**Summary**\n**Position Summary**\n Enterprise Performance\n   \n\n  \n\n Our Enterprise Performance team is at the forefront of enterprise technology, working across finance, supply chain, and IT operations to support the delivery of holistic performance improvement and digital transformation. We support Deloitte client service teams of strategic advisors and architects, differentiated by our industry depth to help collaborate with leading insights providers and leverage your experience in strategy, process design, technology enablement, and operational services to enable the heart of business solutions\n   \n\n  \n\n Position Summary:\n   \n\n  \n\n Level: SAP BRIM Subscription Order Management (SOM) Consultant\n   \n\n  \n\n As an experienced Consultant at Deloitte Consulting, you will be responsible for individually delivering high\\-quality work products within due timelines by managing the team and stakeholders. Need\\-basis you will be mentoring and/or directing junior team members/liaising with onsite/offshore teams to understand the functional requirements .\n   \n\n  \n\n Work you’ll do:\n   \n\n  \n\n As an SAP BRIM C I Senior Consultant, you will lead the design and build a solution across all RICEFW components and process areas, ensuring high\\-quality deliverables in line with our CMMI\\-certified standards. You will guide and manage a team of consultants, serve as a technical point of escalation, and uphold delivery governance across the build phase. Responsibilities include reviewing and challenging functional specifications, overseeing technical documentation, translating requirements into efficient and scalable solutions Collaborate with functional teams for issue resolution\n   \n\n  \n\n* Track time sheets accurately.\n* Lead, mentor, and coach a team of consultants and analysts, assigning work, tracking progress, and ensuring on\\-time, high\\-quality delivery\n* Perform and oversee C I Configuration and design reviews, ensuring adherence to development standards and best practices.\n* Use project management tools as trained\n* Prepare and present status updates, escalations, and governance reports to project managers and stakeholders\n* Demonstrate strong attention to detail and commitment to quality\n\n\n The Team:\n   \n\n  \n\n Deloitte’s SAP Service Line is among the world’s largest, with 8,000 global practitioners and over 1,700 SAP implementation projects completed. More than half our consultants have 10\\+ years of experience, and Deloitte has been an SAP Global Partner — Services since 1989\\. We offer a full range of SAP services, from business case development to deployment, supported by nine solution centers and proprietary accelerators that enhance project delivery. Our CMMI Level 5 and SAS 70\\-certified practice covers S4 Hana, BRIM, NetWeaver, BO, Development, BASIS \\& Infrastructure, and serves all functional areas and industry sectors.\n   \n\n  \n\n Qualifications:\n   \n\n  \n\n Must have Skills:\n   \n\n  \n\n* 6\\-10 years of hands\\-on Experience in SAP BRIM SOM along with E2E process of BRIM\n* Hands\\-on experience in at least 2 \\-3 full\\-life\\-lifecycle SAP BRIM implementations, from blueprint through hypercare and support\n* Analyze business requirements and translate them into SAP SOM functional and technical solutions.\n* Design \\& configure SAP Subscription Order Management (SOM) processes and OTC processes .\n* Design and manage service specifications, service orders , subscription contracts, provider contracts , fulfillment, and orchestration processes.\n* Support end\\-to\\-end subscription lifecycle management, including order capture, fulfilment, change management \\- renewals, upgrades, cancellations and other relevant change processes.\n* Integrate SAP SOM with SAP BRIM components such as SAP CC and CI .\n* Able to understand End to End business flow and interaction of SAP with Non – SAP systems.\n* Good communication and stakeholder management skills.\n* Prepare functional /technical documentation according to business requirements.\n\n\n Good to h ave skills\n   \n\n  \n\n* SAP BRIM Certified.\n* Awareness of current industry trends and developments\n* Exposure to SAP Joule and AI tools like Claude, Copilot, including experience applying AI in day\\-to\\-day delivery activities.\n\n\n Education:\n   \n\n  \n\n* BE/ B.Tech /M.C.A./ M.Sc (CS) degree or equivalent from accredited university\n\n\n Location:\n   \n\n  \n\n* Bengaluru/Hyderabad/Pune/Chennai\n\n\n \\#EPOrganicNovFY27 \\#EPOrganicNovFY27SAP\n   \n\n  \n\n**\\#FY27ReferralCampaignDec**\n**Our purpose**\n Deloitte’s purpose is to make an impact that matters for our people, clients, and communities. At Deloitte, purpose is synonymous with how we work every day. It defines who we are. Our purpose comes through in our work with clients that enables impact and value in their organizations, as well as through our own investments, commitments, and actions across areas that help drive positive outcomes for our communities.\n   \n\n  \n\n**Our people and culture**\n Our inclusive culture empowers our people to be who they are, contribute their unique perspectives, and make a difference individually and collectively. It enables us to leverage different ways of thinking, ideas and perspectives, and bring more creativity and innovation to help solve our clients’ most complex challenges. This makes Deloitte one of the most rewarding places to work.\n   \n\n  \n\n**Professional development**\n At Deloitte, professionals have the opportunity to work with some of the best and discover what works best for them. Here, we prioritize professional growth, offering diverse learning and networking opportunities to help accelerate careers and enhance leadership skills. Our state\\-of\\-the\\-art DU: The Leadership Center in India, located in Hyderabad, represents a tangible symbol of our commitment to the holistic growth and development of our people. Explore DU: The Leadership Center in India .\n   \n\n  \n\n**Benefits To Help You Thrive**\n At Deloitte, we know that great people make a great organization. Our comprehensive rewards program h",
-   "query": "SAP Subscription Order Management",
-   "id": "46185c50d2919e2e",
-   "region": "India",
-   "sources": [
-    "linkedin"
-   ],
-   "first_seen": "2026-12-28",
-   "repost_count": 0
   }
  ],
  "expired": [],
@@ -399,7 +439,7 @@
    "id": "554fd1977c3fc25e",
    "company": "Infosys",
    "title": "SAP ISU FICA Consultant",
-   "reposts": 3
+   "reposts": 4
   },
   {
    "id": "cbc4e0b4598128b6",
@@ -780,6 +820,12 @@
    "reposts": 1
   },
   {
+   "id": "a47ce1eb663ba956",
+   "company": "Infosys",
+   "title": "SAP ISU FICA Consultant",
+   "reposts": 1
+  },
+  {
    "id": "215a175374379ca3",
    "company": "Data-Core Systems Inc.",
    "title": "SAP BRIM Developer (SOM, CI, CC, FICA)",
@@ -795,7 +841,7 @@
    "id": "ad9ebb5d2c3fb144",
    "company": "Avangrid",
    "title": "Sr Manager - SAP Billing & FICA",
-   "reposts": 3
+   "reposts": 4
   },
   {
    "id": "660604f567309f89",
@@ -1143,6 +1189,18 @@
    "id": "75273405397a963c",
    "company": "Deloitte",
    "title": "SAP BRIM Subscription Order Management (SOM)-Senior Consultant",
+   "reposts": 1
+  },
+  {
+   "id": "470957d306677223",
+   "company": "Deloitte",
+   "title": "SAP BRIM Convergent Invoicing (CI) Consultant",
+   "reposts": 1
+  },
+  {
+   "id": "3bd65571bc90c9a8",
+   "company": "Deloitte",
+   "title": "SAP BRIM Convergent Invoicing (CI) Consultant",
    "reposts": 1
   },
   {

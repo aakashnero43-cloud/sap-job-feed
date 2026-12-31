@@ -1,12 +1,15 @@
-# Feed summary 2026-12-30
+# Feed summary 2026-12-31
 
-raw 317 · relevant 23 · new today 5 · emitted 17
+raw 216 · relevant 26 · new today 7 · emitted 19
 
-- 2026-12-30 · **ZoomInfo** — Principal Product Manager(SAP) · Vancouver, WA · linkedin
+- 2026-12-31 · **Talent Hallmark Solutions** — SAP S/4 HANA FICO Solution Architect · TS, IN · indeed
+- 2026-12-31 · **SARANSH SOFTWARE SOLUTIONS PRIVATE LIMITED** — SAP BRIM CM Consultant · Dublin, OH · linkedin
+- 2026-12-31 · **Mobolutions** — Senior FICA CI Consultant · TN, IN · indeed
+- 2026-12-31 · **Infosys** — SAP BRIM Convergent Charging Consultant ·  · linkedin
+- 2026-12-31 · **Infosys** — Principal SAP BRIM Convergent Mediation Consultant · US · indeed
+- 2026-12-31 · **Infosys** — Principal SAP BRIM Convergent Mediation Consultant ·  · linkedin
+- 2026-12-31 · **Deloitte** — Senior Consultant - SAP BRIM CM · New York, NY · linkedin
 - 2026-12-30 · **VMC Soft Technologies, Inc** — SAP BRIM Convergent Mediation (CM) Consultant · Ohio, United States · linkedin
-- 2026-12-30 · **EWGCS Inc** — SAP IS-U FICA Consultant ·  · linkedin
-- 2026-12-30 · **Deloitte** — SAP-BRIM Convergent Charging (CC)-Consultant · Pune Division, Maharashtra, India · linkedin
-- 2026-12-30 · **Deloitte** — SAP BRIM Subscription Order Management (SOM)-Senior Consultant · Hyderabad, Telangana, India · linkedin
 - 2026-12-29 · **KPMG** — SAP Consultant -BRIM SOM AMS · IN · indeed
 - 2026-12-29 · **KPMG** — SAP Consultant -BRIM CC AMS · IN · indeed
 - 2026-12-29 · **KPMG** — BRIM_AM-BRIM-SOM · MH, IN · indeed
@@ -18,4 +21,3 @@ raw 317 · relevant 23 · new today 5 · emitted 17
 - 2026-12-29 · **Apollo Technology Solutions LLC** — SAP BRIM Data Analysts / Developers with BODS and Emigal development experience Mid-Level · Middletown, PA, US · indeed
 - 2026-12-29 · **Apollo Technology Solutions LLC** — SAP ABAP Developer with SAP BRIM and FICA Development Experience · Middletown, PA, US · indeed
 - 2026-12-29 · **Apollo Technology Solutions LLC** — SAP ABAP Developer · Middletown, PA, US · indeed
-- 2026-12-28 · **Deloitte** — SAP BRIM Subscription Order Management (SOM)-Senior Consultant · Pune Division, Maharashtra, India · linkedin
