@@ -1,14 +1,13 @@
-# Feed summary 2026-12-31
+# Feed summary 2027-01-01
 
-raw 216 · relevant 26 · new today 7 · emitted 19
+raw 235 · relevant 22 · new today 4 · emitted 18
 
+- 2027-01-01 · **Mobolutions** — FICA CI Lead · TN, IN · indeed
+- 2027-01-01 · **Aspire Global Tech** — Senior SAP IS-U Retail Access / EDI Consultant · San Francisco, CA · linkedin
+- 2027-01-01 · **Aspire Global Tech** — Senior SAP IS-U Project Manager · San Francisco, CA · linkedin
+- 2027-01-01 · **Aspire Global Tech** — SAP IS-U FICA Consultant · San Francisco, CA · linkedin
 - 2026-12-31 · **Talent Hallmark Solutions** — SAP S/4 HANA FICO Solution Architect · TS, IN · indeed
-- 2026-12-31 · **SARANSH SOFTWARE SOLUTIONS PRIVATE LIMITED** — SAP BRIM CM Consultant · Dublin, OH · linkedin
-- 2026-12-31 · **Mobolutions** — Senior FICA CI Consultant · TN, IN · indeed
-- 2026-12-31 · **Infosys** — SAP BRIM Convergent Charging Consultant ·  · linkedin
 - 2026-12-31 · **Infosys** — Principal SAP BRIM Convergent Mediation Consultant · US · indeed
-- 2026-12-31 · **Infosys** — Principal SAP BRIM Convergent Mediation Consultant ·  · linkedin
-- 2026-12-31 · **Deloitte** — Senior Consultant - SAP BRIM CM · New York, NY · linkedin
 - 2026-12-30 · **VMC Soft Technologies, Inc** — SAP BRIM Convergent Mediation (CM) Consultant · Ohio, United States · linkedin
 - 2026-12-29 · **KPMG** — SAP Consultant -BRIM SOM AMS · IN · indeed
 - 2026-12-29 · **KPMG** — SAP Consultant -BRIM CC AMS · IN · indeed

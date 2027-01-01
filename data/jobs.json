@@ -1,21 +1,101 @@
 {
- "generated_at": "2026-12-31T01:29:11+00:00",
+ "generated_at": "2027-01-01T01:46:48+00:00",
  "window_days": 4,
  "counts": {
-  "raw": 216,
-  "relevant": 26,
-  "new_today": 7,
-  "emitted": 19,
+  "raw": 235,
+  "relevant": 22,
+  "new_today": 4,
+  "emitted": 18,
   "expired_today": 0,
   "liveness_checked": 60
  },
  "queries": {
   "planned": 66,
   "run": 66,
-  "failed": 1,
+  "failed": 0,
   "complete": true
  },
  "jobs": [
+  {
+   "title": "FICA CI Lead",
+   "company": "Mobolutions",
+   "location": "TN, IN",
+   "remote": false,
+   "posted_at": "2026-05-05",
+   "apply_url": "https://mobolutions.zohorecruit.com/jobs/Careers/670044000011101033/FICA-CI-Lead?source=CareerSite",
+   "listing_url": "https://in.indeed.com/viewjob?jk=8fd64b3793ec5fdc",
+   "job_type": "fulltime",
+   "salary": "",
+   "description": "**Job Information**\n-------------------\n\n\n* Date Opened 05/05/2026\n* Industry IT Services\n* Job Type Full time\n* Work Experience 8\\-12 years\n* City Chennai\n* State/Province Tamil Nadu\n* Country India\n* Zip/Postal Code 600096\n**Job Description**\n-------------------\n\n\nFICA CI Lead  \n\n\n8\\-12 years  \n\nSAP CI (Convergent Invoice) \\& FICA:  \n\nAt least two projects experience for implementation of BRIM Convergent Invoicing (CI) and Contract accounts (FICA).  \n\n\nMust have a strong understanding of SAP BRIM functionalities across SOM, CC and CI\\-Billable items management\\-Creating and monitoring billable items FICA\\- AP/AR and Dunning Processes.  \n\n\nMust have knowledge on Scheduling Billing and Invoicing, Billing process configuration for selection, grouping and aggregation, Invoicing process, Execution, Process configuration, invoicing and billing reversal, CC and CI integration, Customization of events in CI and FICA, Invoice outputs from CI.  \n\nPreference: Knowledge on SOM \\& CC, BRIM Certification.  \n\nJOB DESCRIPTION/RESPONSIBILITIES  \n\nSenior FICA/RMCA consultant with hands on experience in configuration and functional designing.  \n\n\nExperience in Convergent Invoicing implementation, integration and support.  \n\n\nAbility to communicate effectively with customers, end users and internal project teams.  \n\n\nShould also have good overall SAP FI skills.  \n\n\nCandidate must demonstrate through past project experiences solid knowledge gained in the specific areas indicated.  \n\n\nAbility to create clear and concise documentation.  \n\n\nCandidate should have proven track record of working across different phases of SAP implementation life cycle.  \n\n\nBack to Job List I'm interested",
+   "query": "SAP BRIM",
+   "id": "6220ca5c152fb8c6",
+   "region": "India",
+   "sources": [
+    "indeed"
+   ],
+   "first_seen": "2027-01-01",
+   "repost_count": 0
+  },
+  {
+   "title": "Senior SAP IS-U Retail Access / EDI Consultant",
+   "company": "Aspire Global Tech",
+   "location": "San Francisco, CA",
+   "remote": false,
+   "posted_at": "",
+   "apply_url": "https://www.linkedin.com/jobs/view/4505756043",
+   "listing_url": "https://www.linkedin.com/jobs/view/4505756043",
+   "job_type": "",
+   "salary": "",
+   "description": "",
+   "query": "SAP Convergent Charging",
+   "id": "af4a0f642e8adfe4",
+   "region": "US",
+   "sources": [
+    "linkedin"
+   ],
+   "first_seen": "2027-01-01",
+   "repost_count": 0
+  },
+  {
+   "title": "Senior SAP IS-U Project Manager",
+   "company": "Aspire Global Tech",
+   "location": "San Francisco, CA",
+   "remote": true,
+   "posted_at": "",
+   "apply_url": "https://www.linkedin.com/jobs/view/4505752193",
+   "listing_url": "https://www.linkedin.com/jobs/view/4505752193",
+   "job_type": "fulltime",
+   "salary": "",
+   "description": "**Job description:**\n Role : Senior SAP IS\\-U Project Manager (Consultant)\n   \n\n  \n\n Location : 100% remote\n   \n\n  \n\n**Experience required:**\n 10–15 years of overall SAP experience, including hands\\-on project management experience in SAP Utilities (IS\\-U) and responsibility for production support, enhancements, and project delivery.\n   \n\n  \n\n Role overview\n   \n\n  \n\n We are seeking a Senior SAP IS\\-U Project Manager to lead cross\\-functional teams supporting and delivering SAP Utilities solutions. The consultant will own project scope, schedule, budget, resources, and stakeholder communication. Working with utility operations and IT leadership, the Project Manager will coordinate changes across\n **Device Management, Billing and Invoicing, Customer Service, and Contract Accounts Receivable and Payable (FI\\-CA)** \n while protecting meter reading, billing, and payment operations.\n   \n\n  \n\n Key responsibilities\n   \n\n  \n\n Production support\n   \n\n  \n\n* Oversee L2 and L3 support delivery across SAP IS\\-U workstreams. Set incident priorities with business owners based on customer impact, billing deadlines, and service\\-level agreements (SLAs).\n* Lead major incident response for issues such as failed billing runs, delayed meter reading uploads, or payment posting errors. Coordinate recovery across teams, communicate business impact, and obtain business confirmation that processing has resumed.\n* Schedule production changes around meter reading cycles, mass billing runs, and financial close. Confirm support coverage, recovery plans, and escalation contacts before deployment.\n* Review SLA performance, aged incidents, and recurring defects with service owners. Assign corrective actions and track them through closure.\n\n\n Enhancements\n   \n\n  \n\n* Manage the enhancement backlog with metering, billing, customer service, and finance leaders. Prioritize requests based on regulatory deadlines, customer impact, operational value, and delivery capacity.\n* Coordinate scope, estimates, and dependencies across functional, development, integration, and testing teams. For a rate change, for example, align tariff approval, billing configuration, testing, and deployment with the effective date and first affected billing cycle.\n* Own the release plan and change\\-control process. Secure business acceptance, confirm training and support readiness, and verify the expected outcome after release.\n\n\n Project delivery\n   \n\n  \n\n* Lead SAP IS\\-U implementations, upgrades, and rollouts from initiation through hypercare. Build and maintain an integrated plan covering deliverables, milestones, budget, staffing, vendor commitments, and business dependencies.\n* Coordinate end\\-to\\-end meter\\-to\\-cash delivery across SAP IS\\-U and connected systems, including meter data management, field service, customer service platforms, and payment interfaces.\n* Direct system integration testing (SIT) and user acceptance testing (UAT). Ensure business owners validate complete scenarios such as a meter exchange through the first subsequent bill, or a customer payment through account posting and reconciliation.\n* Own cutover planning and the go\\-live readiness review. Present reconciliation results, open defects, operational risks, and recovery options so sponsors can make an informed go\\-live decision.\n* Lead steering committee meetings and executive reporting. Escalate decisions with a clear owner, due date, and impact on cost, schedule, or utility operations. Manage hypercare exit and handover to production support.\n\n\n Required qualifications\n   \n\n  \n\n* 10–15 years of SAP experience with demonstrated leadership of SAP IS\\-U projects and production support teams.\n* Working knowledge of utility meter\\-to\\-cash processes and the dependencies among Device Management, Billing and Invoicing, FI\\-CA, and Customer Service.\n* Proven ability to manage project financials, resource plans, vendors, risks, issues, dependencies, and scope changes.\n* Experience leading cross\\-functional teams through testing, cutover, go\\-live, hypercare, and transition to support.\n* Ability to translate technical issues into business impact and communicate decisions clearly to utility operations leaders, IT teams, and executive sponsors.\n\n\n Preferred qualifications\n   \n\n  \n\n* Experience leading an SAP S/4HANA Utilities transformation or an SAP IS\\-U modernization program in an electric, gas, water, or multi\\-service utility.\n* Experience coordinating advanced metering infrastructure (AMI), meter data management (MDM), or SAP Service Cloud integrations.\n* PMP, PRINCE2, or equivalent project management certification and practical experience with SAP Activate.\n\n\n This is a remote position.",
+   "query": "SAP Convergent Charging",
+   "id": "546fe98b80c7a4c3",
+   "region": "US",
+   "sources": [
+    "linkedin"
+   ],
+   "first_seen": "2027-01-01",
+   "repost_count": 0
+  },
+  {
+   "title": "SAP IS-U FICA Consultant",
+   "company": "Aspire Global Tech",
+   "location": "San Francisco, CA",
+   "remote": false,
+   "posted_at": "",
+   "apply_url": "https://www.linkedin.com/jobs/view/4505741648",
+   "listing_url": "https://www.linkedin.com/jobs/view/4505741648",
+   "job_type": "",
+   "salary": "",
+   "description": "",
+   "query": "SAP Convergent Charging",
+   "id": "2defcc249ce985b7",
+   "region": "US",
+   "sources": [
+    "linkedin"
+   ],
+   "first_seen": "2027-01-01",
+   "repost_count": 0
+  },
   {
    "title": "SAP S/4 HANA FICO Solution Architect",
    "company": "Talent Hallmark Solutions",
@@ -32,66 +112,6 @@
    "region": "India",
    "sources": [
     "indeed"
-   ],
-   "first_seen": "2026-12-31",
-   "repost_count": 0
-  },
-  {
-   "title": "SAP BRIM CM Consultant",
-   "company": "SARANSH SOFTWARE SOLUTIONS PRIVATE LIMITED",
-   "location": "Dublin, OH",
-   "remote": false,
-   "posted_at": "2026-12-29",
-   "apply_url": "https://www.linkedin.com/jobs/view/4506218847",
-   "listing_url": "https://www.linkedin.com/jobs/view/4506218847",
-   "job_type": "contract",
-   "salary": "",
-   "description": "Role Summary\n \n\n\n\n Seeking an experienced SAP BRIM Convergent Mediation (CM) Consultant with strong expertise in SAP BRIM, usage mediation, Java development, and high\\-volume transaction processing environments.\n \n\n\n\n  \n\n\n\n\n\n Key Responsibilities\n \n\n\n\n • Configure and support SAP BRIM Convergent Mediation (CM) including Mediation Zones, workflows, pipelines, routing, filtering, and event processing.\n \n\n\n\n • Develop Java\\-based mediation rules, validations, transformations, and data enrichment logic.\n \n\n\n\n • Manage usage/event data processing, normalization, aggregation, duplicate detection, and error handling.\n \n\n\n\n • Integrate CM with external systems using SFTP, APIs, EDI, and file\\-based interfaces.\n \n\n\n\n • Support end\\-to\\-end Quote\\-to\\-Cash processes across SAP BRIM components including CM, CC, CI, and FI\\-CA.\n \n\n\n\n • Perform troubleshooting, performance tuning, monitoring, and production support for mediation pipelines.\n \n\n\n\n  \n\n\n\n\n\n Required Skills\n \n\n\n\n • 7\\+ years of SAP BRIM experience with strong focus on Convergent Mediation (CM).\n \n\n\n\n • Hands\\-on expertise in Mediation Zones, Pipelines, Routing, Filtering, and Event Processing.\n \n\n\n\n • Strong Java development/scripting skills.\n \n\n\n\n • Experience with high\\-volume usage and billing data processing.\n \n\n\n\n • Knowledge of SAP Convergent Charging (CC), Convergent Invoicing (CI), and FI\\-CA.\n \n\n\n\n • Experience with SFTP, EDI, APIs, and system integrations.\n \n\n\n\n • Strong analytical, troubleshooting, and communication skills.\n \n\n\n\n Education\n \n\n\n\n • Bachelor's degree in Computer Science, Information Systems, Engineering, or related field.\n \n\n\n\n • Equivalent combination of education and relevant experience will be considered.\n \n\n\n\n Experience Level",
-   "query": "SAP BRIM",
-   "id": "0c946af07c53c42d",
-   "region": "US",
-   "sources": [
-    "linkedin"
-   ],
-   "first_seen": "2026-12-31",
-   "repost_count": 0
-  },
-  {
-   "title": "Senior FICA CI Consultant",
-   "company": "Mobolutions",
-   "location": "TN, IN",
-   "remote": false,
-   "posted_at": "2026-05-05",
-   "apply_url": "https://mobolutions.zohorecruit.com/jobs/Careers/670044000011101041/Senior-FICA-CI-Consultant?source=CareerSite",
-   "listing_url": "https://in.indeed.com/viewjob?jk=dda6a4e2e40093f5",
-   "job_type": "fulltime",
-   "salary": "",
-   "description": "**Job Information**\n-------------------\n\n\n* Date Opened 05/05/2026\n* Industry IT Services\n* Job Type Full time\n* Work Experience 5\\-8 years\n* City Chennai\n* State/Province Tamil Nadu\n* Country India\n* Zip/Postal Code 600096\n**Job Description**\n-------------------\n\n\nSenior FICA CI Consultant  \n\n  \n\n  \n\nSAP CI (Convergent Invoice) \\& FICA:  \n\nAt least two projects experience for implementation of BRIM Convergent Invoicing (CI) and Contract accounts (FICA).  \n\n\nMust have a strong understanding of SAP BRIM functionalities across SOM, CC and CI\\-Billable items management\\-Creating and monitoring billable items FICA\\- AP/AR and Dunning Processes.  \n\n\nMust have knowledge on Scheduling Billing and Invoicing, Billing process configuration for selection, grouping and aggregation, Invoicing process, Execution, Process configuration, invoicing and billing reversal, CC and CI integration, Customization of events in CI and FICA, Invoice outputs from CI.  \n\nPreference: Knowledge on SOM \\& CC, BRIM Certification.  \n\nJOB DESCRIPTION/RESPONSIBILITIES  \n\nSenior FICA/RMCA consultant with hands on experience in configuration and functional designing.  \n\n\nExperience in Convergent Invoicing implementation, integration and support.  \n\n\nAbility to communicate effectively with customers, end users and internal project teams.  \n\n\nShould also have good overall SAP FI skills.  \n\n\nCandidate must demonstrate through past project experiences solid knowledge gained in the specific areas indicated.  \n\n\nAbility to create clear and concise documentation.  \n\n\nCandidate should have proven track record of working across different phases of SAP implementation life cycle.  \n\n\nBack to Job List I'm interested",
-   "query": "SAP BRIM",
-   "id": "0ca09ff8515c6aef",
-   "region": "India",
-   "sources": [
-    "indeed"
-   ],
-   "first_seen": "2026-12-31",
-   "repost_count": 0
-  },
-  {
-   "title": "SAP BRIM Convergent Charging Consultant",
-   "company": "Infosys",
-   "location": "",
-   "remote": false,
-   "posted_at": "",
-   "apply_url": "https://www.linkedin.com/jobs/view/4505386725",
-   "listing_url": "https://www.linkedin.com/jobs/view/4505386725",
-   "job_type": "fulltime",
-   "salary": "",
-   "description": "**In the assigned Job Role of Package Consultant 3, your Area Of Responsibility will be as below:**\n* Analyze complex business processes to identify optimization opportunities and draft detailed requirement specifications that align with enterprise architecture standards\n* Define and develop solution architecture, steering customization and integration efforts based on thorough business analysis\n* Design and implement advanced customizations basis ERP platform's capabilities and limitations and develop critical software applications in collaboration with the development team\n* Develop and implement complex integration workflows to connect the ERP system with external applications, while leading large\\-scale data migration strategies to ensure data integrity\n* Implement advanced performance optimization strategies focused on scalability, reliability, and user experience, while leading compliance initiatives throughs audits, to uphold security protocols and industry standards\n* Develop detailed documentation for complex ERP customizations and lead training workshops tailored to various user groups, to ensure effective knowledge transfer\n\n\n**Your Contribution To The Team**\n* Expertise in ERP systems, architecture, and advanced customization techniques\n* Ability to design complex integration solutions and guide large\\-scale data migrations\n* Proactive problem\\-solving to streamline complex requirements\n* A strategic mindset to align technical solutions with business goals and market trends.\n* Deep understanding of compliance requirements, security protocols, and performance optimization methodologies\n* Sector specific expertise for high quality project delivery",
-   "query": "SAP BRIM",
-   "id": "61f244330ca9c917",
-   "region": "US",
-   "sources": [
-    "linkedin"
    ],
    "first_seen": "2026-12-31",
    "repost_count": 0
@@ -117,46 +137,6 @@
    "repost_count": 0
   },
   {
-   "title": "Principal SAP BRIM Convergent Mediation Consultant",
-   "company": "Infosys",
-   "location": "",
-   "remote": false,
-   "posted_at": "",
-   "apply_url": "https://www.linkedin.com/jobs/view/4505390426",
-   "listing_url": "https://www.linkedin.com/jobs/view/4505390426",
-   "job_type": "",
-   "salary": "",
-   "description": "",
-   "query": "SAP BRIM",
-   "id": "60da7e0bb9c3c6f1",
-   "region": "US",
-   "sources": [
-    "linkedin"
-   ],
-   "first_seen": "2026-12-31",
-   "repost_count": 0
-  },
-  {
-   "title": "Senior Consultant - SAP BRIM CM",
-   "company": "Deloitte",
-   "location": "New York, NY",
-   "remote": false,
-   "posted_at": "2026-12-27",
-   "apply_url": "https://www.linkedin.com/jobs/view/4497741650",
-   "listing_url": "https://www.linkedin.com/jobs/view/4497741650",
-   "job_type": "",
-   "salary": "",
-   "description": "",
-   "query": "SAP BRIM",
-   "id": "52b96b2eadfcc31d",
-   "region": "US",
-   "sources": [
-    "linkedin"
-   ],
-   "first_seen": "2026-12-31",
-   "repost_count": 0
-  },
-  {
    "title": "SAP BRIM Convergent Mediation (CM) Consultant",
    "company": "VMC Soft Technologies, Inc",
    "location": "Ohio, United States",
@@ -166,8 +146,8 @@
    "listing_url": "https://www.linkedin.com/jobs/view/4505097383",
    "job_type": "",
    "salary": "",
-   "description": "Job Title :\n **SAP BRIM Convergent Mediation (CM) Consultant** \n\n\n\n\n Location : Dublin, OH\n \n\n\n\n  \n\n\n\n\n\n JD :\n \n\n\n\n  \n\n\n\n\n\n SAP BRIM CM Consultant\n \n\n\n\n Role Summary\n \n\n\n\n Seeking an experienced SAP BRIM Convergent Mediation (CM) Consultant with strong expertise in SAP BRIM, usage mediation, Java development, and high\\-volume transaction processing environments.\n \n\n\n\n Key Responsibilities\n \n\n\n\n • Configure and support SAP BRIM Convergent Mediation (CM) including Mediation Zones, workflows, pipelines, routing, filtering, and event processing.\n \n\n\n\n • Develop Java\\-based mediation rules, validations, transformations, and data enrichment logic.\n \n\n\n\n • Manage usage/event data processing, normalization, aggregation, duplicate detection, and error handling.\n \n\n\n\n • Integrate CM with external systems using SFTP, APIs, EDI, and file\\-based interfaces.\n \n\n\n\n • Support end\\-to\\-end Quote\\-to\\-Cash processes across SAP BRIM components including CM, CC, CI, and FI\\-CA.\n \n\n\n\n • Perform troubleshooting, performance tuning, monitoring, and production support for mediation pipelines.\n \n\n\n\n Required Skills\n \n\n\n\n • 7\\+ years of SAP BRIM experience with strong focus on Convergent Mediation (CM).\n \n\n\n\n • Hands\\-on expertise in Mediation Zones, Pipelines, Routing, Filtering, and Event Processing.\n \n\n\n\n • Strong Java development/scripting skills.\n \n\n\n\n • Experience with high\\-volume usage and billing data processing.\n \n\n\n\n • Knowledge of SAP Convergent Charging (CC), Convergent Invoicing (CI), and FI\\-CA.\n \n\n\n\n • Experience with SFTP, EDI, APIs, and system integrations.\n \n\n\n\n • Strong analytical, troubleshooting, and communication skills.\n \n\n\n\n Education\n \n\n\n\n • Bachelor's degree in Computer Science, Information Systems, Engineering, or related field.\n \n\n\n\n • Equivalent combination of education and relevant experience will be considered.\n \n\n\n\n Experience Level\n \n\n\n\n 8\\+ Years\n \n\n\n\n Keywords: SAP BRIM, Convergent Mediation (CM), CC, CI, FI\\-CA, Java, Event Processing, Usage Mediation, Quote\\-to\\-Cash, SFTP, EDI, APIs, Billing, Production Support.",
-   "query": "SAP BRIM",
+   "description": "",
+   "query": "SAP Convergent Invoicing",
    "id": "430c6b6db1d0d824",
    "region": "US",
    "sources": [
@@ -853,7 +833,7 @@
    "id": "db85c9a57333e113",
    "company": "MSA - The Safety Company",
    "title": "SAP Subscription Billing & Revenue Accounting (RAR) Analyst",
-   "reposts": 2
+   "reposts": 3
   },
   {
    "id": "19e0d2616d075803",
@@ -1207,6 +1187,12 @@
    "id": "6c29096305f18993",
    "company": "Techwave",
    "title": "SAP S/4HANA OTC SME",
+   "reposts": 1
+  },
+  {
+   "id": "277f4a3bcfff9865",
+   "company": "Deloitte",
+   "title": "SAP BRIM Convergent Invoicing (CI) Consultant",
    "reposts": 1
   }
  ]
