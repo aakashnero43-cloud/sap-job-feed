@@ -1,11 +1,11 @@
 {
- "generated_at": "2027-01-01T01:46:48+00:00",
+ "generated_at": "2027-01-02T01:48:26+00:00",
  "window_days": 4,
  "counts": {
-  "raw": 235,
-  "relevant": 22,
-  "new_today": 4,
-  "emitted": 18,
+  "raw": 189,
+  "relevant": 18,
+  "new_today": 2,
+  "emitted": 11,
   "expired_today": 0,
   "liveness_checked": 60
  },
@@ -16,6 +16,46 @@
   "complete": true
  },
  "jobs": [
+  {
+   "title": "Manager, SAP Platform, Security & Controls",
+   "company": "Claritev",
+   "location": "",
+   "remote": false,
+   "posted_at": "2026-12-31",
+   "apply_url": "https://www.linkedin.com/jobs/view/4499394083",
+   "listing_url": "https://www.linkedin.com/jobs/view/4499394083",
+   "job_type": "fulltime",
+   "salary": "",
+   "description": "**Job Description**\n**Why This Role Matters**\n At Claritev, a stable, secure and audit\\-ready SAP platform is what allows Finance, Billing and the business to close the books, bill customers and operate with confidence. As Manager, SAP Platform, Security \\& Controls, you will own the platform that runs those processes and the controls that show it is run well.\n   \n\n  \n\n Your leadership will protect the integrity of SAP change management and user access, reduce operational disruption, and strengthen the confidence of executives, Internal Audit and external auditors. You will lead a team of Basis, security/GRC and architecture specialists, together with a managed\\-services provider, while maintaining strong operational and regulatory controls, including HIPAA.\n   \n\n  \n\n This opportunity combines hands\\-on accountability for control outcomes with strategic influence. You will be the named owner of SAP general IT controls, build a platform team without single points of failure, and shape the technical standards that guide SAP work across S/4HANA (RISE), BRIM, Ariba, Fiori and SAP BTP.\n   \n\n  \n\n**What You'll Do**\n In this role, you will have the opportunity to:\n   \n\n  \n\n* Own SAP general IT controls for program change management and user and privileged access, including control design, operation, evidence retention and remediation, to achieve clean external audit results.\n* Partner with Internal Audit, the ITGC Compliance Manager and external auditors to support walkthroughs and testing, and respond to any deficiency with root cause, fix and proof.\n* Direct SAP Basis and platform operations across S/4HANA, HANA and RISE, including patching, transports, monitoring, backup and recovery, to meet availability and performance commitments.\n* Improve service stability by overseeing incident and problem management, accelerating resolution, and reducing repeat disruptions, and stand up SAP Cloud ALM monitoring for jobs, interfaces and integration workflows.\n* Lead SAP security and GRC Access Control, including role design, SoD rulesets and mitigations, firefighter access and periodic access reviews, aligned with HIPAA and enterprise identity requirements.\n* Set platform and landscape standards, including clean\\-core guardrails and a transport path that keeps development, testing and production controls intact, and review architecture decisions for security, control and operability impact.\n* Manage SAP managed\\-services provider and other platform vendor resources and performance, including SLAs, scorecards, SOC report reliance, to improve service quality and cost effectiveness.\n* Develop and lead the platform team (Sr. SAP Basis / Platform Operations Lead, Basis Administrator, Solution Architect and Security/GRC Administrator), strengthening accountability, cross\\-training and succession.\n\n\n**Required Qualifications**\n**What You Will Bring**\n* Bachelor's degree in Information Technology, Computer Science or a related field; or a high school diploma and 10\\+ years of relevant experience.\n* Minimum 10 years of experience in SAP, including at least 5 years in post\\-go\\-live operations, platform, security or GRC roles.\n* Named ownership of SAP ITGC controls in a SOX\\-scoped public\\-company environment, including preparing evidence, supporting external audit testing and remediating a deficiency.\n* Working knowledge of SAP GRC Access Control (SoD, firefighter, access reviews) and of transport and change control (CTS\\+, ChaRM or Cloud Transport Management).\n* Hands\\-on understanding of S/4HANA and HANA operations and of the RISE shared\\-responsibility model, including reliance on provider SOC reports.\n* Demonstrated leadership of technical teams that include contractors and a managed\\-services provider.\n* Strong knowledge of ITSM tools (such as ServiceNow) for change, incident and problem management.\n* Excellent communication and stakeholder\\-management skills, including collaboration with executive leaders, auditors and vendors.\n* Experience in budgeting, vendor management and contract oversight.\n\n\n**Preferred Qualifications**\n* Experience in healthcare or other HIPAA\\-regulated environment.\n* Exposure to SAP Cloud ALM, BTP security, BRIM or Ariba.\n* CISA, CISSP, ITIL or SAP technical certifications.\n* Prior IT audit or risk\\-advisory experience.\n* Exposure to Signavio.\n\n\n**Compensation**\n The salary range for this position is $150\\-180K/year. Actual compensation is based on experience, skills, education, work location, and internal equity. This position may also be eligible for incentive compensation and the comprehensive benefits outlined in the My Total Value section.\n   \n\n  \n\n**About Us**\n**Why Claritev?**\n**Healthcare is complex. We help make it clearer.**\n At Claritev, you'll do work that matters. Together, we're helping make healthcare more transparent and affordable for all through the power of data, technology, and expertise. We offer meaningful opportunities to grow your career, collaborate with talented colleagues, and make an impact on the clients and communities we serve. If you're looking for purpose, growth, and a team that succeeds together, you'll find it here.\n   \n\n  \n\n**What Guides Us**\n At Claritev, innovation, agility, and a focus on results drive our success. We embrace bold thinking, work as one team, take ownership, and strive for excellence in everything we do — creating meaningful impact for our clients, communities, and each other.\n   \n\n  \n\n**About The Team**\n**My Total Value**\n Claritev’s Global Total Rewards Philosophy — My Total Value — Is Grounded In Investing In Our Associates And Rewarding Performance. This Includes\n   \n\n  \n\n* Competitive compensation and incentive opportunities (where eligible)\n* Medical, dental, and vision coverage\n* Life and disability coverage\n* 401(k) with company match\n* Employee stock purchase plan\n* Flexible spending accounts and health savings accounts\n* Paid time off and company holidays\n* Paid parental leave\n* Mental health resources\n* Tuition rei",
+   "query": "SAP BRIM",
+   "id": "0c680b3e8f0228ac",
+   "region": "US",
+   "sources": [
+    "linkedin"
+   ],
+   "first_seen": "2027-01-02",
+   "repost_count": 0
+  },
+  {
+   "title": "SAP IS-U Billing Consultant",
+   "company": "Aspire Global Tech",
+   "location": "San Francisco, CA",
+   "remote": false,
+   "posted_at": "2026-12-31",
+   "apply_url": "https://www.linkedin.com/jobs/view/4505743560",
+   "listing_url": "https://www.linkedin.com/jobs/view/4505743560",
+   "job_type": "",
+   "salary": "",
+   "description": "",
+   "query": "SAP BRIM",
+   "id": "d5f8ed463ff29e9c",
+   "region": "US",
+   "sources": [
+    "linkedin"
+   ],
+   "first_seen": "2027-01-02",
+   "repost_count": 0
+  },
   {
    "title": "FICA CI Lead",
    "company": "Mobolutions",
@@ -41,7 +81,7 @@
    "company": "Aspire Global Tech",
    "location": "San Francisco, CA",
    "remote": false,
-   "posted_at": "",
+   "posted_at": "2026-12-31",
    "apply_url": "https://www.linkedin.com/jobs/view/4505756043",
    "listing_url": "https://www.linkedin.com/jobs/view/4505756043",
    "job_type": "",
@@ -60,35 +100,15 @@
    "title": "Senior SAP IS-U Project Manager",
    "company": "Aspire Global Tech",
    "location": "San Francisco, CA",
-   "remote": true,
-   "posted_at": "",
+   "remote": false,
+   "posted_at": "2026-12-31",
    "apply_url": "https://www.linkedin.com/jobs/view/4505752193",
    "listing_url": "https://www.linkedin.com/jobs/view/4505752193",
-   "job_type": "fulltime",
-   "salary": "",
-   "description": "**Job description:**\n Role : Senior SAP IS\\-U Project Manager (Consultant)\n   \n\n  \n\n Location : 100% remote\n   \n\n  \n\n**Experience required:**\n 10–15 years of overall SAP experience, including hands\\-on project management experience in SAP Utilities (IS\\-U) and responsibility for production support, enhancements, and project delivery.\n   \n\n  \n\n Role overview\n   \n\n  \n\n We are seeking a Senior SAP IS\\-U Project Manager to lead cross\\-functional teams supporting and delivering SAP Utilities solutions. The consultant will own project scope, schedule, budget, resources, and stakeholder communication. Working with utility operations and IT leadership, the Project Manager will coordinate changes across\n **Device Management, Billing and Invoicing, Customer Service, and Contract Accounts Receivable and Payable (FI\\-CA)** \n while protecting meter reading, billing, and payment operations.\n   \n\n  \n\n Key responsibilities\n   \n\n  \n\n Production support\n   \n\n  \n\n* Oversee L2 and L3 support delivery across SAP IS\\-U workstreams. Set incident priorities with business owners based on customer impact, billing deadlines, and service\\-level agreements (SLAs).\n* Lead major incident response for issues such as failed billing runs, delayed meter reading uploads, or payment posting errors. Coordinate recovery across teams, communicate business impact, and obtain business confirmation that processing has resumed.\n* Schedule production changes around meter reading cycles, mass billing runs, and financial close. Confirm support coverage, recovery plans, and escalation contacts before deployment.\n* Review SLA performance, aged incidents, and recurring defects with service owners. Assign corrective actions and track them through closure.\n\n\n Enhancements\n   \n\n  \n\n* Manage the enhancement backlog with metering, billing, customer service, and finance leaders. Prioritize requests based on regulatory deadlines, customer impact, operational value, and delivery capacity.\n* Coordinate scope, estimates, and dependencies across functional, development, integration, and testing teams. For a rate change, for example, align tariff approval, billing configuration, testing, and deployment with the effective date and first affected billing cycle.\n* Own the release plan and change\\-control process. Secure business acceptance, confirm training and support readiness, and verify the expected outcome after release.\n\n\n Project delivery\n   \n\n  \n\n* Lead SAP IS\\-U implementations, upgrades, and rollouts from initiation through hypercare. Build and maintain an integrated plan covering deliverables, milestones, budget, staffing, vendor commitments, and business dependencies.\n* Coordinate end\\-to\\-end meter\\-to\\-cash delivery across SAP IS\\-U and connected systems, including meter data management, field service, customer service platforms, and payment interfaces.\n* Direct system integration testing (SIT) and user acceptance testing (UAT). Ensure business owners validate complete scenarios such as a meter exchange through the first subsequent bill, or a customer payment through account posting and reconciliation.\n* Own cutover planning and the go\\-live readiness review. Present reconciliation results, open defects, operational risks, and recovery options so sponsors can make an informed go\\-live decision.\n* Lead steering committee meetings and executive reporting. Escalate decisions with a clear owner, due date, and impact on cost, schedule, or utility operations. Manage hypercare exit and handover to production support.\n\n\n Required qualifications\n   \n\n  \n\n* 10–15 years of SAP experience with demonstrated leadership of SAP IS\\-U projects and production support teams.\n* Working knowledge of utility meter\\-to\\-cash processes and the dependencies among Device Management, Billing and Invoicing, FI\\-CA, and Customer Service.\n* Proven ability to manage project financials, resource plans, vendors, risks, issues, dependencies, and scope changes.\n* Experience leading cross\\-functional teams through testing, cutover, go\\-live, hypercare, and transition to support.\n* Ability to translate technical issues into business impact and communicate decisions clearly to utility operations leaders, IT teams, and executive sponsors.\n\n\n Preferred qualifications\n   \n\n  \n\n* Experience leading an SAP S/4HANA Utilities transformation or an SAP IS\\-U modernization program in an electric, gas, water, or multi\\-service utility.\n* Experience coordinating advanced metering infrastructure (AMI), meter data management (MDM), or SAP Service Cloud integrations.\n* PMP, PRINCE2, or equivalent project management certification and practical experience with SAP Activate.\n\n\n This is a remote position.",
-   "query": "SAP Convergent Charging",
-   "id": "546fe98b80c7a4c3",
-   "region": "US",
-   "sources": [
-    "linkedin"
-   ],
-   "first_seen": "2027-01-01",
-   "repost_count": 0
-  },
-  {
-   "title": "SAP IS-U FICA Consultant",
-   "company": "Aspire Global Tech",
-   "location": "San Francisco, CA",
-   "remote": false,
-   "posted_at": "",
-   "apply_url": "https://www.linkedin.com/jobs/view/4505741648",
-   "listing_url": "https://www.linkedin.com/jobs/view/4505741648",
    "job_type": "",
    "salary": "",
-   "description": "",
-   "query": "SAP Convergent Charging",
-   "id": "2defcc249ce985b7",
+   "description": "**Job description:**\n Role : Senior SAP IS\\-U Project Manager (Consultant)\n   \n\n  \n\n Location : 100% remote\n   \n\n  \n\n**Experience required:**\n 10–15 years of overall SAP experience, including hands\\-on project management experience in SAP Utilities (IS\\-U) and responsibility for production support, enhancements, and project delivery.\n   \n\n  \n\n Role overview\n   \n\n  \n\n We are seeking a Senior SAP IS\\-U Project Manager to lead cross\\-functional teams supporting and delivering SAP Utilities solutions. The consultant will own project scope, schedule, budget, resources, and stakeholder communication. Working with utility operations and IT leadership, the Project Manager will coordinate changes across\n **Device Management, Billing and Invoicing, Customer Service, and Contract Accounts Receivable and Payable (FI\\-CA)** \n while protecting meter reading, billing, and payment operations.\n   \n\n  \n\n Key responsibilities\n   \n\n  \n\n Production support\n   \n\n  \n\n* Oversee L2 and L3 support delivery across SAP IS\\-U workstreams. Set incident priorities with business owners based on customer impact, billing deadlines, and service\\-level agreements (SLAs).\n* Lead major incident response for issues such as failed billing runs, delayed meter reading uploads, or payment posting errors. Coordinate recovery across teams, communicate business impact, and obtain business confirmation that processing has resumed.\n* Schedule production changes around meter reading cycles, mass billing runs, and financial close. Confirm support coverage, recovery plans, and escalation contacts before deployment.\n* Review SLA performance, aged incidents, and recurring defects with service owners. Assign corrective actions and track them through closure.\n\n\n Enhancements\n   \n\n  \n\n* Manage the enhancement backlog with metering, billing, customer service, and finance leaders. Prioritize requests based on regulatory deadlines, customer impact, operational value, and delivery capacity.\n* Coordinate scope, estimates, and dependencies across functional, development, integration, and testing teams. For a rate change, for example, align tariff approval, billing configuration, testing, and deployment with the effective date and first affected billing cycle.\n* Own the release plan and change\\-control process. Secure business acceptance, confirm training and support readiness, and verify the expected outcome after release.\n\n\n Project delivery\n   \n\n  \n\n* Lead SAP IS\\-U implementations, upgrades, and rollouts from initiation through hypercare. Build and maintain an integrated plan covering deliverables, milestones, budget, staffing, vendor commitments, and business dependencies.\n* Coordinate end\\-to\\-end meter\\-to\\-cash delivery across SAP IS\\-U and connected systems, including meter data management, field service, customer service platforms, and payment interfaces.\n* Direct system integration testing (SIT) and user acceptance testing (UAT). Ensure business owners validate complete scenarios such as a meter exchange through the first subsequent bill, or a customer payment through account posting and reconciliation.\n* Own cutover planning and the go\\-live readiness review. Present reconciliation results, open defects, operational risks, and recovery options so sponsors can make an informed go\\-live decision.\n* Lead steering committee meetings and executive reporting. Escalate decisions with a clear owner, due date, and impact on cost, schedule, or utility operations. Manage hypercare exit and handover to production support.\n\n\n Required qualifications\n   \n\n  \n\n* 10–15 years of SAP experience with demonstrated leadership of SAP IS\\-U projects and production support teams.\n* Working knowledge of utility meter\\-to\\-cash processes and the dependencies among Device Management, Billing and Invoicing, FI\\-CA, and Customer Service.\n* Proven ability to manage project financials, resource plans, vendors, risks, issues, dependencies, and scope changes.\n* Experience leading cross\\-functional teams through testing, cutover, go\\-live, hypercare, and transition to support.\n* Ability to translate technical issues into business impact and communicate decisions clearly to utility operations leaders, IT teams, and executive sponsors.\n\n\n Preferred qualifications\n   \n\n  \n\n* Experience leading an SAP S/4HANA Utilities transformation or an SAP IS\\-U modernization program in an electric, gas, water, or multi\\-service utility.\n* Experience coordinating advanced metering infrastructure (AMI), meter data management (MDM), or SAP Service Cloud integrations.\n* PMP, PRINCE2, or equivalent project management certification and practical experience with SAP Activate.\n\n\n This is a remote position.",
+   "query": "SAP BRIM",
+   "id": "546fe98b80c7a4c3",
    "region": "US",
    "sources": [
     "linkedin"
@@ -117,6 +137,46 @@
    "repost_count": 0
   },
   {
+   "title": "SAP BRIM CM Consultant",
+   "company": "SARANSH SOFTWARE SOLUTIONS PRIVATE LIMITED",
+   "location": "Dublin, OH",
+   "remote": false,
+   "posted_at": "2026-12-29",
+   "apply_url": "https://www.linkedin.com/jobs/view/4506218847",
+   "listing_url": "https://www.linkedin.com/jobs/view/4506218847",
+   "job_type": "",
+   "salary": "",
+   "description": "",
+   "query": "SAP BRIM",
+   "id": "0c946af07c53c42d",
+   "region": "US",
+   "sources": [
+    "linkedin"
+   ],
+   "first_seen": "2026-12-31",
+   "repost_count": 0
+  },
+  {
+   "title": "SAP BRIM Convergent Charging Consultant",
+   "company": "Infosys",
+   "location": "",
+   "remote": false,
+   "posted_at": "2026-12-30",
+   "apply_url": "https://www.linkedin.com/jobs/view/4505386725",
+   "listing_url": "https://www.linkedin.com/jobs/view/4505386725",
+   "job_type": "",
+   "salary": "",
+   "description": "",
+   "query": "SAP BRIM",
+   "id": "61f244330ca9c917",
+   "region": "US",
+   "sources": [
+    "linkedin"
+   ],
+   "first_seen": "2026-12-31",
+   "repost_count": 0
+  },
+  {
    "title": "Principal SAP BRIM Convergent Mediation Consultant",
    "company": "Infosys",
    "location": "US",
@@ -137,6 +197,26 @@
    "repost_count": 0
   },
   {
+   "title": "Principal SAP BRIM Convergent Mediation Consultant",
+   "company": "Infosys",
+   "location": "",
+   "remote": false,
+   "posted_at": "2026-12-30",
+   "apply_url": "https://www.linkedin.com/jobs/view/4505390426",
+   "listing_url": "https://www.linkedin.com/jobs/view/4505390426",
+   "job_type": "fulltime",
+   "salary": "",
+   "description": "**In the assigned Job Role of Package Consultant 3, your Area Of Responsibility will be as below:**\n* Analyze complex business processes to identify optimization opportunities and draft detailed requirement specifications that align with enterprise architecture standards\n* Define and develop solution architecture, steering customization and integration efforts based on thorough business analysis\n* Design and implement advanced customizations basis ERP platform's capabilities and limitations and develop critical software applications in collaboration with the development team\n* Develop and implement complex integration workflows to connect the ERP system with external applications, while leading large\\-scale data migration strategies to ensure data integrity\n* Implement advanced performance optimization strategies focused on scalability, reliability, and user experience, while leading compliance initiatives throughs audits, to uphold security protocols and industry standards\n* Develop detailed documentation for complex ERP customizations and lead training workshops tailored to various user groups, to ensure effective knowledge transfer\n\n\n**Your Contribution To The Team**\n* Expertise in ERP systems, architecture, and advanced customization techniques\n* Ability to design complex integration solutions and guide large\\-scale data migrations\n* Proactive problem\\-solving to streamline complex requirements\n* A strategic mindset to align technical solutions with business goals and market trends.\n* Deep understanding of compliance requirements, security protocols, and performance optimization methodologies\n* Sector specific expertise for high quality project delivery",
+   "query": "SAP BRIM",
+   "id": "60da7e0bb9c3c6f1",
+   "region": "US",
+   "sources": [
+    "linkedin"
+   ],
+   "first_seen": "2026-12-31",
+   "repost_count": 0
+  },
+  {
    "title": "SAP BRIM Convergent Mediation (CM) Consultant",
    "company": "VMC Soft Technologies, Inc",
    "location": "Ohio, United States",
@@ -144,236 +224,16 @@
    "posted_at": "2026-12-29",
    "apply_url": "https://www.linkedin.com/jobs/view/4505097383",
    "listing_url": "https://www.linkedin.com/jobs/view/4505097383",
-   "job_type": "",
+   "job_type": "contract",
    "salary": "",
-   "description": "",
-   "query": "SAP Convergent Invoicing",
+   "description": "Job Title :\n **SAP BRIM Convergent Mediation (CM) Consultant** \n\n\n\n\n Location : Dublin, OH\n \n\n\n\n  \n\n\n\n\n\n JD :\n \n\n\n\n  \n\n\n\n\n\n SAP BRIM CM Consultant\n \n\n\n\n Role Summary\n \n\n\n\n Seeking an experienced SAP BRIM Convergent Mediation (CM) Consultant with strong expertise in SAP BRIM, usage mediation, Java development, and high\\-volume transaction processing environments.\n \n\n\n\n Key Responsibilities\n \n\n\n\n • Configure and support SAP BRIM Convergent Mediation (CM) including Mediation Zones, workflows, pipelines, routing, filtering, and event processing.\n \n\n\n\n • Develop Java\\-based mediation rules, validations, transformations, and data enrichment logic.\n \n\n\n\n • Manage usage/event data processing, normalization, aggregation, duplicate detection, and error handling.\n \n\n\n\n • Integrate CM with external systems using SFTP, APIs, EDI, and file\\-based interfaces.\n \n\n\n\n • Support end\\-to\\-end Quote\\-to\\-Cash processes across SAP BRIM components including CM, CC, CI, and FI\\-CA.\n \n\n\n\n • Perform troubleshooting, performance tuning, monitoring, and production support for mediation pipelines.\n \n\n\n\n Required Skills\n \n\n\n\n • 7\\+ years of SAP BRIM experience with strong focus on Convergent Mediation (CM).\n \n\n\n\n • Hands\\-on expertise in Mediation Zones, Pipelines, Routing, Filtering, and Event Processing.\n \n\n\n\n • Strong Java development/scripting skills.\n \n\n\n\n • Experience with high\\-volume usage and billing data processing.\n \n\n\n\n • Knowledge of SAP Convergent Charging (CC), Convergent Invoicing (CI), and FI\\-CA.\n \n\n\n\n • Experience with SFTP, EDI, APIs, and system integrations.\n \n\n\n\n • Strong analytical, troubleshooting, and communication skills.\n \n\n\n\n Education\n \n\n\n\n • Bachelor's degree in Computer Science, Information Systems, Engineering, or related field.\n \n\n\n\n • Equivalent combination of education and relevant experience will be considered.\n \n\n\n\n Experience Level\n \n\n\n\n 8\\+ Years\n \n\n\n\n Keywords: SAP BRIM, Convergent Mediation (CM), CC, CI, FI\\-CA, Java, Event Processing, Usage Mediation, Quote\\-to\\-Cash, SFTP, EDI, APIs, Billing, Production Support.",
+   "query": "SAP BRIM",
    "id": "430c6b6db1d0d824",
    "region": "US",
    "sources": [
     "linkedin"
    ],
    "first_seen": "2026-12-30",
-   "repost_count": 0
-  },
-  {
-   "title": "SAP Consultant -BRIM SOM AMS",
-   "company": "KPMG",
-   "location": "IN",
-   "remote": false,
-   "posted_at": "2026-11-17",
-   "apply_url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052049",
-   "listing_url": "https://in.indeed.com/viewjob?jk=9e4da3b5957e63c7",
-   "job_type": "fulltime",
-   "salary": "",
-   "description": "SAP BRIM SOM Consultant\n\n\n  \n**Roles and responsibilities**\n\nSAP BRIM Subscription Order Management (SOM) Managed Services professional is responsible for managing the complete lifecycle of subscription\\-based services within the SAP BRIM ecosystem. This role supports ongoing operations, enhancements, and issue resolution across SOM and its integrated components — including Convergent Charging (CC), Convergent Invoicing (CI), and Contract Accounting (FI\\-CA) — ensuring accurate billing, revenue optimization, and seamless order\\-to\\-cash processes for clients in industries such as telecommunications, utilities, and media  \n\n\n\n**Subscription Order \\& Contract Management**\n\n* Manage the end\\-to\\-end subscription order lifecycle: order capture, contract creation, modifications, renewals, and extensions using order types PRVO (Subscription Order), PRVC (Subscription Contract), PRPO (Pattern Agreement), and SRVP\n* Maintain and support provider contracts, including billing plan configuration, discount management, and contractual charge setup via transaction codes /nCAA1 (Contract Account) and /nFP\\_VT3 (Subscription Contract)\nHandle contract change processes, B2B master agreements, and partner agreements within the SOM system  \n* \n\n**Master Data \\& Configuration Support**\n\n* Maintain Business Partner master data with appropriate role assignments: FLCU01 (Customer Role), FLCU00 (FI Customer Role), and MKK (Contract Partner Role for FI\\-CA integration)\n* Support SPRO configuration under **Service Transactions Settings for Subscription Transactions** and **Service Master Data Settings for Subscription Master Data**\n\n**Integration \\& Billing Operations**\n\n* Support replication of SOM objects (Business Partners, Contract Accounts, Subscription Contracts) to FI\\-CA and SAP Convergent Charging (CC) via the common object layer\n* Monitor and troubleshoot ODI framework, cross\\-catalogue mapping, and provider contract replication processes\n\n**Production Support \\& Continuous Improvement**\n\n* Perform defect analysis, issue resolution, and root cause investigation across SOM, CC, CI, and FI\\-CA\n* Support system enhancements, upgrades, and regression testing including unit, integration, and user acceptance testing (UAT)\n* Prepare functional specifications, business process documentation, and knowledge transfer materials\n* Provide a 360° view of customer interactions across the order\\-to\\-cash process to support service agents and business stakeholders\n\n**Stakeholder Engagement**\n\nCollaborate with business stakeholders, functional consultants, technical teams, and BASIS administrators to deliver end\\-to\\-end managed services  \n\n* \n\n**Required Skills \\& Qualifications**\n\n**Mandatory Technical Skills**\n\n* Strong hands\\-on experience in SAP BRIM SOM, including subscription lifecycle management, order and contract management, and billing integration\n* Experience with product modelling, rate plan configuration, sales package setup, and combo product master data in SOM\n* Familiarity with B2B master agreements, partner agreements, and the ODI framework/common object layer\nUnderstanding of SPRO customizing paths for SOM configuration (IMG* Service)\n\n**Experience Requirements**\n\n* 3 to 6 years of overall SAP experience; 2\\+ years of direct SAP BRIM SOM experience\n* Participation in at least one full\\-lifecycle SAP BRIM implementation\n* Experience with requirement gathering, configuration, prototyping, architecture finalization, and functional/business role design \\[1]\n\n**Preferred Skills**\n\n* Industry experience in telecommunications, utilities, media, or subscription\\-based businesses\n* Exposure in Managed Services environment\n\n  \nGraduate",
-   "query": "SAP BRIM",
-   "id": "42be75d6e55678cf",
-   "region": "India",
-   "sources": [
-    "indeed"
-   ],
-   "first_seen": "2026-12-29",
-   "repost_count": 0
-  },
-  {
-   "title": "SAP Consultant -BRIM CC AMS",
-   "company": "KPMG",
-   "location": "IN",
-   "remote": false,
-   "posted_at": "2026-12-01",
-   "apply_url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052351",
-   "listing_url": "https://in.indeed.com/viewjob?jk=6dc118f16825d1e9",
-   "job_type": "fulltime",
-   "salary": "",
-   "description": "SAP BRIM CC Consultant\n\n\n  \nSAP BRIM – Consultant\n\n\n**Role Summary** \n\nSAP BRIM ( **Billing and Revenue Innovation Management** ) Functional Consultant is responsible for designing, configuring, and supporting SAP BRIM modules. This role acts as a bridge between business requirements and technical solutions, focusing on BRIM related activities including gathering business needs, configuring system settings and understand integration with OTC (Order to Cash / Sales \\& Distribution ) conducting testing, resolving issues, and training users throughout full\\-cycle implementations and support.\n\n\n**Main Responsibilities**\n\n**Configure and support Convergent Charging components: charge plans, rate plans, pricing models, usage\\-based and event\\-based charging scenarios, and balance management and charging rules**\n\n**Configure, test, and debug new and existing charge plans**\n\n**Configure and maintain core CC objects including BITs \\& CITs, Chargeable Item Classes, Allowance and balance management logic, Price Plans \\& Charge Plans, Cross\\-Catalog Mapping Tables, Translation Tables, Subscriber Tables, Range Tables, and Provider Contracts**\n\n**Support service pricing and modeling, online and offline rating, partner revenue share calculation, and online account balance management within SAP Convergent Charging**\n\n**Integration \\& End\\-to\\-End Process Support**\n\n**Support integration between SAP CC and other BRIM components: Convergent Mediation (CM), Convergent Invoicing (CI), FI\\-CA, and Subscription Order Management (SOM)**\n\n**Reconcile end\\-to\\-end usage\\-to\\-bill flows across Convergent Mediation, Convergent Charging, Convergent Invoicing, and FI\\-CA**\n\n**Design and manage integrations with external mediation systems and develop/maintain interfaces (REST APIs, SOAP web services)**\n\n**Support FI\\-CA posting simulations and bill run rehearsals**\n\n**Preferred Skills**\n\n* Industry experience in telecommunications, utilities, media, or subscription\\-based businesses\n* Exposure in Managed Services environment\n\n  \nGraduate",
-   "query": "SAP BRIM",
-   "id": "5d08d1a562bcd78e",
-   "region": "India",
-   "sources": [
-    "indeed"
-   ],
-   "first_seen": "2026-12-29",
-   "repost_count": 0
-  },
-  {
-   "title": "BRIM_AM-BRIM-SOM",
-   "company": "KPMG",
-   "location": "MH, IN",
-   "remote": false,
-   "posted_at": "2026-11-20",
-   "apply_url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052051",
-   "listing_url": "https://in.indeed.com/viewjob?jk=37b354de9ca02e1c",
-   "job_type": "fulltime",
-   "salary": "",
-   "description": "About us\n\n\nKPMG is a leading professional services firm comprising over 200,000 professionals who work together to deliver value in more than 155 countries through in\\-depth industry insights in Audit, Tax \\& Advisory. The firm recorded more than USD 28\\.9 billion in revenues in 2018\\.\n\n\nKPMG Global Services (KGS) is a strategic global delivery organization that engages with KPMG member firms to provide innovative, scalable and customized Advisory, Tax and Audit services to more than 50 member firms worldwide. KGS Management Consulting (MC) provides advisory services to member firms on business transformation journeys across various functions – Finance, Operations, Procurement, Supply Chain, Sales \\& Marketing, Human Resources \\& Information Technology. Some of our priority sectors are Financial Services, Healthcare \\& Life Sciences, Industrial Manufacturing, Consumer Markets, Telecom, Media \\& Technology, and Energy \\& Natural Resources.\n\n\n  \n**Roles and responsibilities**\n\nSAP BRIM Subscription Order Management (SOM) Managed Services professional is responsible for managing the complete lifecycle of subscription\\-based services within the SAP BRIM ecosystem. This role supports ongoing operations, enhancements, and issue resolution across SOM and its integrated components — including Convergent Charging (CC), Convergent Invoicing (CI), and Contract Accounting (FI\\-CA) — ensuring accurate billing, revenue optimization, and seamless order\\-to\\-cash processes for clients in industries such as telecommunications, utilities, and media  \n\n\n\n**Subscription Order \\& Contract Management**\n\n* Manage the end\\-to\\-end subscription order lifecycle: order capture, contract creation, modifications, renewals, and extensions using order types PRVO (Subscription Order), PRVC (Subscription Contract), PRPO (Pattern Agreement), and SRVP\n* Maintain and support provider contracts, including billing plan configuration, discount management, and contractual charge setup via transaction codes /nCAA1 (Contract Account) and /nFP\\_VT3 (Subscription Contract)\nHandle contract change processes, B2B master agreements, and partner agreements within the SOM system  \n* \n\n**Master Data \\& Configuration Support**\n\n* Maintain Business Partner master data with appropriate role assignments: FLCU01 (Customer Role), FLCU00 (FI Customer Role), and MKK (Contract Partner Role for FI\\-CA integration)\n* Support SPRO configuration under **Service Transactions Settings for Subscription Transactions** and **Service Master Data Settings for Subscription Master Data**\n\n**Integration \\& Billing Operations**\n\n* Support replication of SOM objects (Business Partners, Contract Accounts, Subscription Contracts) to FI\\-CA and SAP Convergent Charging (CC) via the common object layer\n* Monitor and troubleshoot ODI framework, cross\\-catalogue mapping, and provider contract replication processes\n\n**Production Support \\& Continuous Improvement**\n\n* Perform defect analysis, issue resolution, and root cause investigation across SOM, CC, CI, and FI\\-CA\n* Support system enhancements, upgrades, and regression testing including unit, integration, and user acceptance testing (UAT)\n* Prepare functional specifications, business process documentation, and knowledge transfer materials\n* Provide a 360° view of customer interactions across the order\\-to\\-cash process to support service agents and business stakeholders\n\n**Stakeholder Engagement**\n\nCollaborate with business stakeholders, functional consultants, technical teams, and BASIS administrators to deliver end\\-to\\-end managed services  \n\n* \n\n**Required Skills \\& Qualifications**\n\n**Mandatory Technical Skills**\n\n* Strong hands\\-on experience in SAP BRIM SOM, including subscription lifecycle management, order and contract management, and billing integration\n* Experience with product modelling, rate plan configuration, sales package setup, and combo product master data in SOM\n* Familiarity with B2B master agreements, partner agreements, and the ODI framework/common object layer\nUnderstanding of SPRO customizing paths for SOM configuration (IMG* Service)\n\n**Experience Requirements**\n\n* 8\\+ years of overall SAP experience; 2\\+ years of direct SAP BRIM SOM experience\n* Participation in at least one full\\-lifecycle SAP BRIM implementation\n* Experience with requirement gathering, configuration, prototyping, architecture finalization, and functional/business role design \\[1]\n\n**Preferred Skills**\n\n* Industry experience in telecommunications, utilities, media, or subscription\\-based businesses\n* Exposure in Managed Services environment\n\n  \nGraduation",
-   "query": "SAP BRIM",
-   "id": "9589a6e82aa63846",
-   "region": "India",
-   "sources": [
-    "indeed"
-   ],
-   "first_seen": "2026-12-29",
-   "repost_count": 0
-  },
-  {
-   "title": "Senior SAP Functional Consultant - Business Rule Framework Plus (BRF+) with FICA",
-   "company": "Apollo Technology Solutions LLC",
-   "location": "Middletown, PA, US",
-   "remote": false,
-   "posted_at": "2026-07-10",
-   "apply_url": "https://www1.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=iyjdnw3o16hqalo3ydkrzkh4gqnom80a73zzl9pic0od0iumi1utoqe14ax5ug4k&SearchString=&StatesString=&source=indeed.com&id=32646643&compid=1,",
-   "listing_url": "https://www.indeed.com/viewjob?jk=caaf08e951d074c8",
-   "job_type": "contract",
-   "salary": "",
-   "description": "**Job Title: SAP Functional Consultant \\- Business Rule Framework Plus (BRF\\+) with FICA (Senior)**  \n\n**Location: Middletown, PA**  \n\n**Duration: Long Term**  \n\n  \n\n**Job Description:**\n* 3\\-7 years of SAP functional consulting experience.\n* 3\\+ years of hands\\-on SAP FICA experience.\n* 2\\+ years of experience working with SAP BRF\\+ business rules and workflow configurations.\n\n  \n\n**Required Qualifications**\n* Proven experience supporting enterprise SAP implementations or transformation programs.\n* Strong understanding of SAP FICA processes including:\n* Customer financial management.\n* Payments and collections.\n* Dunning and correspondence.\n* Account determination.\n* Financial postings and reconciliation.\n* Experience designing and managing:\n* BRF\\+ decision tables.\n* Rulesets.\n* Expressions.\n* Validation logic.\n* Workflow integrations.\n* Experience writing:\n* Functional specifications.\n* Configuration documents.\n* Test scripts and business process documentation.\n* Familiarity with:\n* SAP BRIM.\n* SAP S/4HANA.\n* SAP integration concepts.\n* APIs and middleware solutions.\n* Strong analytical and problem\\-solving skills.\n* Excellent verbal and written communication abilities.\n* Strong business process analysis capabilities.\n* Ability to facilitate workshops and stakeholder discussions.\n* Strong organizational and documentation skills.\n* Ability to work independently and collaboratively in fast\\-paced environments.\n* Strong attention to detail and commitment to quality.\n\n  \n\n**Preferred Qualifications**\n* Experience in utilities, telecommunications, transportation, finance, or subscription\\-based industries.\n* Experience with SAP BRIM environments and integrated billing processes.\n* Experience supporting Agile and hybrid delivery methodologies.\n* Prior consulting or contractor experience in enterprise SAP environments.\n\n  \n\n**Required Certifications**\n* Preferred certifications include one or more of the following:\n* SAP Certified Application Associate \\- Financial Contract Accounting (FI\\-CA).\n* SAP Certified Application Associate \\- SAP S/4HANA Financial Accounting.\n* SAP BRIM\\-related certifications preferred.\n* SAP Business Process Integration certification is preferred.\n* SAP S/4HANA certifications preferred.\n\n  \n\n**Education**\n* Bachelor's degree in:\n* Information Systems.\n* Computer Science.\n* Accounting.\n* Finance.\n* Business Administration.\n* Related discipline.\n* Equivalent combination of education and relevant experience may be considered.",
-   "query": "SAP BRIM",
-   "id": "0f38b844b9015ce1",
-   "region": "US",
-   "sources": [
-    "indeed"
-   ],
-   "first_seen": "2026-12-29",
-   "repost_count": 0
-  },
-  {
-   "title": "SAP Functional BRIM Specialist - FICA (Contract Accounts Receivable & Payable) Mid Level",
-   "company": "Apollo Technology Solutions LLC",
-   "location": "Middletown, PA, US",
-   "remote": false,
-   "posted_at": "2026-07-10",
-   "apply_url": "https://www1.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=iyjdnw3o16hqalo3ydkrzkh4gqnom80a73zzl9pic0od0iumi1utoqe14ax5ug4k&SearchString=&StatesString=&source=indeed.com&id=32654856&compid=1,",
-   "listing_url": "https://www.indeed.com/viewjob?jk=32886799be795f6a",
-   "job_type": "contract",
-   "salary": "",
-   "description": "**Job Title: SAP Functional BRIM Specialist \\- FICA (Contract Accounts Receivable \\& Payable) Mid Level**  \n\n**Location: Middletown, PA**  \n\n**Duration: Long Term**  \n\n  \n\n**Job Description:**\n* 3\\-7 years of SAP BRIM experience with a strong focus on FI\\-CA.\n* At least one full\\-cycle SAP S/4HANA BRIM implementation.\n\n  \n\n**Required Qualifications**\n* Hands\\-on experience with FICA processes: payments, dunning, collections, and account management.\n* Experience integrating FICA with Convergent Invoicing (CI) and SAP Finance (GL).\n* Experience supporting high\\-volume transaction environments.\n* Familiarity with data migration, testing (SIT/UAT), and production support.\n* Experience with ALM tools such as Azure DevOps (ADO) or JIRA.\n\n  \n\n**Preferred Qualifications**\n* Experience with BRF\\+, event framework, and correspondence configuration.\n* Experience with financial integrations (lockbox, ACH, bank statements, payment gateways).\n* Experience in utilities, tolling, telecommunications, or other usage\\-based billing environments.\n* Familiarity with ServiceNow and ITIL/ITSM practices.\n\n  \n\n**Education \\& Certifications.**\n* Bachelor's degree in Business, Information Systems, or related field (or equivalent experience).\n* SAP S/4HANA BRIM or FICA certifications preferred.\n* Equivalent combination of education and relevant experience may be considered.",
-   "query": "SAP BRIM",
-   "id": "00a3933ed002f7b5",
-   "region": "US",
-   "sources": [
-    "indeed"
-   ],
-   "first_seen": "2026-12-29",
-   "repost_count": 0
-  },
-  {
-   "title": "SAP Data Migration Consultant",
-   "company": "Apollo Technology Solutions LLC",
-   "location": "Middletown, PA, US",
-   "remote": false,
-   "posted_at": "2026-10-21",
-   "apply_url": "https://www1.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=iyjdnw3o16hqalo3ydkrzkh4gqnom80a73zzl9pic0od0iumi1utoqe14ax5ug4k&SearchString=&StatesString=&source=indeed.com&id=33278838&compid=1,",
-   "listing_url": "https://www.indeed.com/viewjob?jk=c1e80fa98812a3b4",
-   "job_type": "contract",
-   "salary": "",
-   "description": "**Job Title: SAP Data Migration Consultant**\n**Location: Middletown, PA (Hybrid)**\n\n\n**Duration: Long Term**\n\n\nNote: Candidates are required to travel to the client location one week every month.\n\n\n**Job Description:**\n\n\n* 8\\+ years of SAP experience with at least\n* 5 years leading enterprise data migration initiatives.\n\n\n**Qualifications :**\n\n\n* Proven experience architecting and executing SAP BRIM data migrations in large\\-scale enterprise environments.\n* Hands\\-on experience with:\n* SAP FI\\-CA.\n* SOM.\n* Convergent Charging.\n* Convergent Invoicing.\n* Strong experience with SAP migration tools and methodologies.\n* Experience with:\n* SAP Data Services (BODS).\n* SAP Migration Cockpit.\n* ETL/Data integration tools.\n* SQL and data analysis.\n* Data modeling and mapping.\n* Experience integrating SAP BRIM with:\n* SAP S/4HANA.\n* CRM.\n* CI/CD and middleware platforms.\n* Third\\-party billing or subscription systems.\n* Strong understanding of:\n* Data governance.\n* Data quality management.\n* Reconciliation and audit controls.\n* Strong analytical and problem\\-solving abilities.\n* Excellent verbal and written communication skills.\n* Ability to lead technical workshops and stakeholder discussions.\n* Strong organizational and project coordination skills.\n* Ability to work independently in fast\\-paced environments.\n* Experience managing multiple priorities and deadlines.\n\n\n**Preferred Qualifications**\n\n\n* Experience in utility, telecommunications, subscription, or high\\-volume billing environments.\n* Experience with cloud\\-based SAP environments (RISE with SAP, Azure, AWS, GCP).\n* Experience supporting Agile and hybrid project delivery methodologies.\n* Previous consulting or contractor experience on enterprise transformation programs.\n\n\n**Required Certifications**\n\n\nOne or more of the following preferred:\n\n\n* SAP Certified Application Associate \\- SAP Billing and Revenue Innovation Management.\n* SAP Certified Technology Associate.\n* SAP S/4HANA certifications.\n* SAP Data Services certification.\n* SAP Activate Project Manager certification.\n* AWS, Azure, or cloud architecture certifications (preferred).\n\n\n**Education**\n\n\n* Bachelor's degree in Computer Science, Information Systems, Engineering, Business Technology, or a related technical discipline.\n* Equivalent combination of education and relevant experience may be considered",
-   "query": "SAP BRIM",
-   "id": "d2abe37d7e19d053",
-   "region": "US",
-   "sources": [
-    "indeed"
-   ],
-   "first_seen": "2026-12-29",
-   "repost_count": 0
-  },
-  {
-   "title": "SAP BRIM Functional Consultant FICA",
-   "company": "Apollo Technology Solutions LLC",
-   "location": "Middletown, PA, US",
-   "remote": true,
-   "posted_at": "2026-05-07",
-   "apply_url": "https://www1.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=iyjdnw3o16hqalo3ydkrzkh4gqnom80a73zzl9pic0od0iumi1utoqe14ax5ug4k&SearchString=&StatesString=&source=indeed.com&id=32274926&compid=1,",
-   "listing_url": "https://www.indeed.com/viewjob?jk=3efa92e9a7c80f23",
-   "job_type": "contract",
-   "salary": "",
-   "description": "**Job Title: SAP BRIM Functional Consultant – FICA**  \n\n**Location: Middletown, PA (Hybrid)**  \n\n**Duration: 12\\+ Months**  \n\n  \n\n**Note:** Hybrid work environment is expected to be primarily remote off\\-site; however, this position will require on\\-site reporting during key phases of the project, and/or as required.(One week onsite per month)  \n\n  \n\n**Description of Duties:**\n* Support PTC's solution delivery team in coordinating SAP BRIM activities within the UBOS program\n* Deliver functional designs and configurations for BRIM and FICA capabilities, including payments, dunnings, collections, account determinations, and CI/GL integrations.\n* Lead functional testing efforts, review test scripts, validate results, and resolve defects across BRIM/FICA processes.\n* Assist BRIM architects with configuration tasks, including business partner/contract account setup, correspondence, and event framework updates.\n* Provide BRIM/FICA process expertise to the testing team for scenario design and test data creation.\n* Support the data team with BRIM/FICA data mapping, translation rules, cross reference maintenance, and open item conversion.\n* Contribute to cutover planning, readiness activities, and FICA related migration tasks.\n* Maintain Azure DevOps work items, documentation, and progress tracking for BRIM/FICA deliverables.\n* Provide post go live support for FICA processes, including monitoring payment interfaces, dunning runs, settlement jobs, and issue resolution.\n* Collaborate with technical teams on enhancements, Business Rule Framework plus (BRF\\+) rules, correspondence forms, and integration with external payment providers.\n* Support audit and compliance activities by ensuring FICA configuration aligns with financial controls and reporting requirements.\n* Fully document all created work associated with this position, including technical and functional designs and diagrams, test plans, test scripts, impact analysis reports, lessons learned, best practices for others to follow, plus any other documentation as required by the Commission. This documentation shall follow the format and / or templates as instructed by the Commission.\n* Develop and maintain a productive working relationship with technology staff, business owners, project sponsors, vendors, and key clients.\n* Lead and participate in project team activities for system work efforts related to enterprise systems.\n* Work independently to accomplish the tasks and duties assigned.\n* Adhere to and follow all The Commission standards, policies, and procedures.\n* Utilize various software and/or technology tools to perform job duties.\n* Perform tasks and other duties as related to this position and role and assigned by the Commission.\n\n\n  \n\n**Minimum Experience/Skillset:**\n* Experience with at least one full cycle SAP S/4HANA implementation required.\n* 5\\+ years as a BRIM Functional Analyst with CI and/or FICA expertise (8\\+ years preferred).\n* Strong understanding of FICA processes: payments, dunning, collections, interest, open item management, and integration with CI/GL.\n* Experience with BRF\\+, event framework, and FICA related enhancements is a plus.\n* Familiarity with Azure DevOps or similar ALM tools.\n* Proficient in the Microsoft Office 365 suite of business software including Teams, Word, Excel, and PowerPoint, plus proficient in Microsoft ADO Testing Module.\n\n\n  \n\n**Desired Skillset:**\n* 3\\+ years of SAP BRIM experience preferred.\n* Additional beneficial skills include:\n* Enterprise Business Solutions, specifically SAP projects.\n* ITIL / ITSM practices and methodologies.\n\n\n  \n\n**Certifications / Education:**\n* SAP S/4HANA BRIM certifications (BR230/BR234\\) preferred.\n* Bachelor's degree in business management or information systems.\n* Equivalent combination of education and/or experience may be accepted.\n\n\n  \n\n**Required Skills:**\n* BRIM Functional Analyst with CI and/or FICA expertise (8\\+ years preferred).\n* Experience with at least one full cycle SAP S/4HANA implementation.\n* Strong understanding of FICA processes: payments, dunning, collections, interest, open item management, and integration with CI/GL.\n* Experience with BRF\\+, event framework, and FICA related enhancements is a plus.\n* Familiarity with Azure DevOps or similar ALM tools.\n* Bachelor's degree in business management or information systems.\n* SAP BRIM experience.\n* SAP S/4HANA BRIM certifications (BR230/BR234\\).",
-   "query": "SAP BRIM",
-   "id": "b54e943859fef8d9",
-   "region": "US",
-   "sources": [
-    "indeed"
-   ],
-   "first_seen": "2026-12-29",
-   "repost_count": 0
-  },
-  {
-   "title": "SAP BRIM Developer (SOM, CI, CC, FICA) Mid Level",
-   "company": "Apollo Technology Solutions LLC",
-   "location": "Middletown, PA, US",
-   "remote": false,
-   "posted_at": "2026-07-10",
-   "apply_url": "https://www1.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=iyjdnw3o16hqalo3ydkrzkh4gqnom80a73zzl9pic0od0iumi1utoqe14ax5ug4k&SearchString=&StatesString=&source=indeed.com&id=32659461&compid=1,",
-   "listing_url": "https://www.indeed.com/viewjob?jk=c55f6bf0b68bb479",
-   "job_type": "contract",
-   "salary": "",
-   "description": "**Job Title: SAP BRIM Developer (SOM, CI, CC, FICA) Mid Level**  \n\n**Location: Middletown, PA**  \n\n**Duration: Long Term**  \n\n  \n\n**Job Description:**\n* 3\\-7 years of SAP technical development experience.\n* 2\\+ years of direct SAP BRIM development experience.\n\n**Required Qualifications**\n* Proven experience supporting enterprise billing and revenue management solutions.\n* Strong understanding of subscription\\-based and usage\\-based billing processes.\n* Hands\\-on experience developing and supporting SAP SOM, SAP CI, SAP CC, SAP FI\\-CA.\n* Strong ABAP development experience including Enhancements, User exits, BADIs, APIs, OData services, Workflow integrations.\n* Experience with SAP HANA, SAP S/4HANA integrations, Middleware and API integrations, Performance tuning and troubleshooting.\n* Strong understanding of SAP architecture, Billing and invoicing processes, Financial integration concepts, Enterprise integration patterns.\n* Strong analytical and technical problem\\-solving abilities.\n* Excellent communication and collaboration skills.\n* Strong software development and debugging capabilities.\n* Ability to translate business requirements into technical solutions.\n* Strong organizational and documentation skills.\n* Ability to manage multiple priorities and deadlines.\n* Strong attention to detail and commitment to solution quality.\n\n**Preferred Qualifications**  \n\nExperience with:\n* SAP BTP.\n* SAP Integration Suite.\n* SAP Fiori.\n* SAP Datasphere.\n* Cloud\\-native SAP deployments.\n* DevOps and CI/CD methodologies.\n* Experience in utilities, telecommunications, transportation, finance, or subscription\\-based industries.\n* Experience supporting large\\-scale enterprise transformation programs.\n* Experience supporting Agile and hybrid delivery methodologies.\n* Prior consulting or contractor experience in enterprise SAP environments.\n\n**Required Certifications**  \n\n**Preferred certifications include one or more of the following:**  \n\n**SAP Certifications:**\n* SAP Certified Development Associate \\- ABAP with SAP NetWeaver.\n* SAP Certified Application Associate \\- SAP Billing and Revenue Innovation Management.\n* SAP Certified Technology Associate \\- SAP HANA.\n* SAP S/4HANA technical certifications are preferred.\n\n**Additional Certifications.**\n* SAP BTP certifications preferred.\n* Cloud certifications (Azure, AWS, or Google Cloud) preferred.\n\n**Education**\n* Bachelor's degree in:\n* Computer Science.\n* Information Technology.\n* Information Systems.\n* Engineering.\n* Related technical discipline.\n* Equivalent combination of education and relevant experience may be considered.",
-   "query": "SAP BRIM",
-   "id": "5ca20401747921ec",
-   "region": "US",
-   "sources": [
-    "indeed"
-   ],
-   "first_seen": "2026-12-29",
-   "repost_count": 0
-  },
-  {
-   "title": "SAP BRIM Data Analysts / Developers with BODS and Emigal development experience Mid-Level",
-   "company": "Apollo Technology Solutions LLC",
-   "location": "Middletown, PA, US",
-   "remote": false,
-   "posted_at": "2026-07-20",
-   "apply_url": "https://www1.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=iyjdnw3o16hqalo3ydkrzkh4gqnom80a73zzl9pic0od0iumi1utoqe14ax5ug4k&SearchString=&StatesString=&source=indeed.com&id=32727463&compid=1,",
-   "listing_url": "https://www.indeed.com/viewjob?jk=d2ec7699001e5605",
-   "job_type": "contract",
-   "salary": "",
-   "description": "**Job Title: SAP BRIM Data Analysts / Developers with BODS and Emigal development experience – Mid\\-Level**  \n\n**Location: Middletown, PA**  \n\n**Duration: Long Term**  \n\n  \n\n**Job Description:**  \n\n**Experience for Analyst / Developer Role*** 3\\-7years of SAP data migration or data development experience.\n* 3\\+ years of direct SAP BODS development experience.\n* 2\\+ years of SAP EMIGALL development and migration experience.\n\n  \n\n**Required Qualifications*** Proven experience supporting enterprise SAP BRIM or FICA migration initiatives.\n* Hands\\-on experience developing:\n* SAP BODS ETL jobs and workflows.\n* Data mappings and transformation logic.\n* EMIGALL migration objects and load processes.\n* SQL queries and reconciliation reports.\n* Strong understanding of:\n* SAP BRIM data structures.\n* SAP FICA migration concepts.\n* Data migration methodologies.\n* Data quality and reconciliation practices.\n* Enterprise ETL and integration concepts.\n* Experience with:\n* SAP S/4HANA integrations.\n* Database technologies.\n* APIs and middleware platforms.\n* Performance optimization and troubleshooting.\n* Strong analytical and technical problem\\-solving abilities.\n* Excellent communication and collaboration skills.\n* Strong ETL development and data analysis capabilities.\n* Ability to translate business requirements into technical migration solutions.\n* Strong organizational and documentation skills.\n* Ability to manage multiple priorities and deadlines.\n* Strong attention to detail and commitment to data quality.\n\n  \n\n**Preferred Qualifications*** Experience with:\n* SAP Data Migration Cockpit.\n* SAP HANA.\n* SAP Datasphere.\n* SAP Analytics Cloud (SAC).\n* Cloud\\-based SAP environments.\n* Experience in utilities, telecommunications, transportation, finance, or subscription\\-based industries.\n* Experience supporting large\\-scale digital transformation programs.\n* Experience supporting Agile and hybrid delivery methodologies.\n* Prior consulting or contractor experience in enterprise SAP environments.\n\n  \n\n**Required Certifications**  \n\nPreferred certifications include one or more of the following:\n* SAP Certified Application Associate \\- SAP Billing and Revenue Innovation Management.\n* SAP Certified Development Associate \\- SAP Data Services.\n* SAP Certified Technology Associate \\- SAP HANA.\n* SAP S/4HANA certifications preferred.\n* Data integration or ETL certifications preferred.\n\n  \n\n**Required Education**  \n\nBachelor's degree in:\n* Computer Science.\n* Information Technology.\n* Information Systems.\n* Data Analytics.\n* Engineering.\n* Related technical discipline.\n\nEquivalent combination of education and relevant experience may be considered.",
-   "query": "SAP BRIM",
-   "id": "8ac3c80eb89ff963",
-   "region": "US",
-   "sources": [
-    "indeed"
-   ],
-   "first_seen": "2026-12-29",
-   "repost_count": 0
-  },
-  {
-   "title": "SAP ABAP Developer with SAP BRIM and FICA Development Experience",
-   "company": "Apollo Technology Solutions LLC",
-   "location": "Middletown, PA, US",
-   "remote": true,
-   "posted_at": "2026-02-12",
-   "apply_url": "https://www1.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=iyjdnw3o16hqalo3ydkrzkh4gqnom80a73zzl9pic0od0iumi1utoqe14ax5ug4k&SearchString=&StatesString=&source=indeed.com&id=31868585&compid=1,",
-   "listing_url": "https://www.indeed.com/viewjob?jk=f2620f606f4746ba",
-   "job_type": "contract",
-   "salary": "",
-   "description": "**Job Title: SAP ABAP Developer with SAP BRIM and FICA Development Experience**  \n\n**Location:****Middletown, PA**  \n\n**Duration: 12\\+ months**  \n\n  \n\n**Note: \\*\\*Currently Remote but can change to hybrid.\\*\\*\\***  \n\n**\\*\\* This position is primarily remote, but you needs to be one week onsite per month in Middletown, PA\\*\\***  \n\n  \n\n**Job Description of Duties**  \n\nDevelop, test, and deploy ABAP programs and enhancements within the SAP BRIM FICA module.  \n\nCustomize and extend standard SAP functionalities to meet Commission\\-specific billing, invoicing, discounts, collections and revenue recognition requirements.  \n\nCollaborate with functional teams to gather requirements and translate them into technical specifications.  \n\nSupport integration between SAP BRIM and other retail systems such as POS, CRM, and e\\-commerce portal and mobile app platforms.  \n\nTroubleshoot and resolve technical issues related to FICA processes including invoicing, dunning, payments, revenue recognition, and account determination.  \n\nOptimize performance of custom ABAP code and ensure compliance with SAP best practices.  \n\nParticipate in SAP upgrades, patching, and system migrations as needed.  \n\nDocument technical designs, unit test results, and deployment procedures.  \n\nDesign, develop, and enhance custom SAP applications using ABAP, OData, SAP Fiori/UI5, and SAP S/4HANA extensibility frameworks.  \n\nDevelop objects across the SAP landscape including WRICEF (reports, interfaces, conversions, enhancements, forms) ensuring alignment with clean\\-core and upgrade\\-safe principles.  \n\nDebug, troubleshoot, and optimize existing ABAP code, integrations, BRIM/SOM processes, and related applications for performance and reliability.  \n\nParticipate in design and technical specification creation, code reviews, transport management, and adherence to SAP development standards.  \n\nConfigure, support, and maintain RFC, web service, authentication protocols (OAuth2, Basic Auth, SSL Certificates), and external system communication.  \n\nDevelop and enhance solutions in SAP CRM Web UI / CRM\\_UI, including GENIL/BOL programming and One Order framework enhancements.  \n\nCollaborate with functional teams (FI/CO, MM, BRIM/SOM/CI/CC) to translate business requirements into scalable technical solutions.  \n\nDocument all technical designs, test plans, impact assessments, functional specs, and implementation deliverables in accordance with organizational standards.  \n\nEnsure proper deployment, performance, and security setup in coordination with Basis and Security teams.  \n\nSupport testing cycles, user training, production deployment, and provide post\\-go\\-live operational support.  \n\nStay current with SAP innovations across ABAP, Fiori, S/4HANA, BRIM, BTP, and integration technologies.  \n\nFully document all created work associated with this position, including technical and functional designs and diagrams, test plans, test scripts, impact analysis reports, lessons learned, best practices for others to follow, plus any other documentation as required by the Commission. This documentation shall follow the format and / or templates as instructed by the Commission.  \n\nDevelop and maintain a productive working relationship with technology staff, business owners, project sponsors, vendors, and key clients.  \n\nLead and participate in project team activities for system work efforts related to enterprise systems.  \n\nWork independently to accomplish tasks and duties assigned.  \n\nAdhere to and follow all Commission standards, policies, and procedures.  \n\nUtilize various software and/or technology tools to perform job duties.  \n\nPerform tasks and other duties as related to this position and role and assigned by the Commission.  \n\n  \n\n**Desired Skillset**  \n\nStrong understanding of FICA processes including contract accounts, payment processing, and account reconciliation.  \n\nStrong understanding of SAP ABAP including ABAP Objects, BAPIs, OO\\-ABAP, BADIs, User Exits, and Enhancement Framework, CDS Views, AMDP, and RAP\\-based development.  \n\nHands\\-on experience with SAP Fiori/UI5, SAP Fiori Elements, Launchpad configuration, catalogs, groups, and tiles.  \n\nProficiency with OData service creation, SAP Gateway, REST APIs, JSON/XML structures, and SAP\\-to\\-ServiceNow integrations.  \n\nExperience with SAP CRM Web UI and CRM\\_UI framework including GENIL/BOL development and One Order model.  \n\nExperience integrating SAP with external systems using RFC, SOAP, REST, Web Services, and secure authentication models (OAuth2, SSL).  \n\nFamiliarity with ServiceNow MID Server integrations and end\\-to\\-end flow between SAP and ServiceNow platform.  \n\nExposure to cross\\-functional SAP BRIM components (SOM, CI, CC), Subscription Orders, Contracts, and BTMF processes.  \n\nExperience developing SAP OData via RAP, BTP, and modern SAP cloud\\-aligned development tools (Client).  \n\nExperience with UX/UI concepts, responsive design, and building intuitive front\\-end experiences.  \n\nAbility to analyze complex business problems, propose technical solutions, and collaborate effectively across technical and functional teams.  \n\no Strong communication, documentation, teamwork, and stakeholder engagement skills.  \n\nExperience with SAP S/4HANA and Fiori applications.  \n\nExposure to Agile development methodologies and DevOps tools.  \n\nExperience working in a multi\\-brand or omnichannel retail environment.  \n\nFamiliarity with retail business processes and customer billing cycles.  \n\nExcellent problem\\-solving and communication skills.  \n\n  \n\n**Required Technical Experience**  \n\n7 to 10\\+ years of experience in SAP ABAP development, with at least 5 years in SAP BRIM and FICA.  \n\nAt least 2 implementation project delivery experience delivering FICA customizations and enhancements for high volume, high usage, SAP BRIM projects  \n\n7 to 10\\+ years of SAP ABAP development experience including S/4HANA.  \n\nHands\\-on development experience with:  \n\no SAP CRM Web UI / CRM\\_UI.  \n\no GENIL/BOL progra",
-   "query": "SAP BRIM",
-   "id": "c43677ad65ccb5b7",
-   "region": "US",
-   "sources": [
-    "indeed"
-   ],
-   "first_seen": "2026-12-29",
-   "repost_count": 0
-  },
-  {
-   "title": "SAP ABAP Developer",
-   "company": "Apollo Technology Solutions LLC",
-   "location": "Middletown, PA, US",
-   "remote": true,
-   "posted_at": "2026-10-29",
-   "apply_url": "https://www1.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=iyjdnw3o16hqalo3ydkrzkh4gqnom80a73zzl9pic0od0iumi1utoqe14ax5ug4k&SearchString=&StatesString=&source=indeed.com&id=33313453&compid=1,",
-   "listing_url": "https://www.indeed.com/viewjob?jk=c970c2df69414c9f",
-   "job_type": "contract",
-   "salary": "",
-   "description": "**Job Title: SAP ABAP Developer**  \n\n**Location: Middletown, PA**  \n\n**Duration: 12\\+ months**  \n\n  \n\n\\*\\*Hybrid (One week onsite and 3 weeks remote every month) – Harrisburg, PA, And additional travel to onsite during critical phases of the project\\*\\*\n\n  \n\n  \n\n**Job Description of Duties**\n\n\n* Design, develop, and enhance custom SAP applications using ABAP, OData, SAP Fiori/UI5, and SAP S/4HANA extensibility frameworks.\n* Develop objects across the SAP landscape including WRICEF (reports, interfaces, conversions, enhancements, forms) ensuring alignment with clean\\-core and upgrade\\-safe principles.\n* Develop integrations and connectivity between SAP Charm and ServiceNow for change management.\n* Support full\\-stack development for SAP Fiori applications, including UI5 front\\-end, backend logic, OData service modeling, and performance optimization.\n* Build an SAP Fiori app that can be deployed on a Zebra Handheld inventory scanning device and be integrated with SAP S/4 HANA in real time.\n* Debug, troubleshoot, and optimize existing ABAP code, integrations, BRIM/SOM processes, and related applications for performance and reliability.\n* Participate in design and technical specification creation, code reviews, transport management, and adherence to SAP development standards.\n* Integrate SAP with ServiceNow and other external systems via REST/SOAP APIs, JSON/XML structures, SAP Web Services, RFCs, and ServiceNow MID Server communications.\n* Configure, support, and maintain RFC, web service, authentication protocols (OAuth2, Basic Auth, SSL Certificates), and external system communication.\n* Develop and enhance solutions in SAP CRM Web UI / CRM\\_UI, including GENIL/BOL programming and One Order framework enhancements.\n* Collaborate with functional teams (FI/CO, MM, BRIM/SOM/CI/CC) to translate business requirements into scalable technical solutions.\n* Document all technical designs, test plans, impact assessments, functional specs, and implementation deliverables in accordance with organizational standards.\n* Ensure proper deployment, performance, and security setup in coordination with Basis and Security teams.\n* Support testing cycles, user training, production deployment, and provide post\\-go\\-live operational support.\n* Stay current with SAP innovations across ABAP, Fiori, S/4HANA, BRIM, BTP, and integration technologies.\n* Fully document all created work associated with this position, including technical and functional designs and diagrams, test plans, test scripts, impact analysis reports, lessons learned, best practices for others to follow, plus any other documentation as required by the Commission. This documentation shall follow the format and / or templates as instructed by the Commission.\n* Develop and maintain a productive working relationship with technology staff, business owners, project sponsors, vendors, and key clients.\n* Lead and participate in project team activities for system work efforts related to enterprise systems.\n* Work independently to accomplish tasks and duties assigned.\n* Adhere to and follow all Commission standards, policies, and procedures.\n* Utilize various software and/or technology tools to perform job duties.\n* Perform tasks and other duties as related to this position and role and assigned by the Commission.\n\n\n**Desired Skillset**\n\n\n* Strong understanding of SAP ABAP including OO\\-ABAP, BADIs, user exits, enhancement frameworks, CDS Views, AMDP, and RAP\\-based development.\n* Experience customizing and integrating SAP Solution Manager or SAP Charm with ServiceNow or other ITSM tool.\n* Hands\\-on experience with SAP Fiori/UI5, SAP Fiori Elements, Launchpad configuration, catalogs, groups, and tiles.\n* Experience in building and deploying a Fiori App on a handheld inventory scanning device.\n* Proficiency with OData service creation, SAP Gateway, REST APIs, JSON/XML structures, and SAP\\-to\\-ServiceNow integrations.\n* Experience with SAP CRM Web UI and CRM\\_UI framework including GENIL/BOL development and One Order model.\n* Experience integrating SAP with external systems using RFC, SOAP, REST, Web Services, and secure authentication models (OAuth2, SSL).\n* Familiarity with ServiceNow MID Server integrations and end\\-to\\-end flow between SAP and ServiceNow platform.\n* Exposure to cross\\-functional SAP BRIM components (SOM, CI, CC), Subscription Orders, Contracts, and BTMF processes.\n* Experience developing SAP OData via RAP, BTP, and modern SAP cloud\\-aligned development tools (Client).\n* Experience with UX/UI concepts, responsive design, and building intuitive front\\-end experiences.\n* Ability to analyze complex business problems, propose technical solutions, and collaborate effectively across technical and functional teams.\n* Strong communication, documentation, teamwork, and stakeholder engagement skills.\n\n\n**Technical Experience**\n\n\n* 7 to 10\\+ years of SAP ABAP development experience including S/4HANA.\n\n\nHands\\-on development experience with:\n\n\n* SAP CRM Web UI / CRM\\_UI.\n* GENIL/BOL programming / One Order Framework\n* OData service development (classical \\+ RAP)\n* REST/SOAP APIs, JSON/XML, and external integrations\n* RFC and Web Service configuration\n* Authentication protocols (OAuth2, Basic Auth, SSL Certificates)\n* SAP BTP (Business Application Studio, Cloud services)\n* SAP UI5 / JavaScript / HTML5\n* Experience with 2\\+ full lifecycle SAP implementations or major system upgrades.\n\n\n**Preferred Certifications**\n\n\n* SAP Certified Development Associate – ABAP for SAP HANA.\n* SAP Fiori Application Developer Certification.\n* SAP S/4HANA Development Certification.\n\n\n**Education**\n\n\n* Bachelor's degree in Computer Science, Information Systems, Engineering, or related field (or equivalent experience).",
-   "query": "SAP BRIM",
-   "id": "c5fe3a50a0501734",
-   "region": "US",
-   "sources": [
-    "indeed"
-   ],
-   "first_seen": "2026-12-29",
    "repost_count": 0
   }
  ],
@@ -455,7 +315,7 @@
    "id": "dd7f7d4ff189d18b",
    "company": "Avangrid",
    "title": "SAP Senior Manager Architect",
-   "reposts": 3
+   "reposts": 4
   },
   {
    "id": "02fc66e43116bb89",
